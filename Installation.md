@@ -9,6 +9,7 @@ This software is yet in a Beta version. You have been warned. It's very probable
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
 
 **Compatibility**
+
 * It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**.
 * PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly.
 * PKC is not and never will be compatible to Kodi **MySQL databases**
@@ -20,7 +21,11 @@ This software is yet in a Beta version. You have been warned. It's very probable
     * [plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows/releases)
     * The main plugin [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
 2. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
-3. Within a few seconds you should be prompted to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. If you are not prompted to log into plex.tv, try to restart Kodi
+3. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
+
+**How to configure PKC on the first run**
+
+1. PKC first prompts you to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. 
 4. PKC lists all Plex servers that it could find in the local LAN and (if you signed in to plex.tv) remotely outside your LAN. Pick yours. If your PMS is not listed, you may cancel. PKC will take you to the settings where you can enter your PMS' IP address manually
 5. 
 4. Once you have succesfully authenticated, the initial sync will start. Be patient, this can take a long time, depending on the size of your library, the power of your PMS server and your network speed.
