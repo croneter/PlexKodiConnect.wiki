@@ -7,6 +7,7 @@ Deactivate the Kodi plugin 'Video Extras'
 Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
 
 **Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?**
+No. PKC is not and never will be compatible to a MySQL Kodi setup. In fact, PKC in junction with Plex is solving the problem MySQL tries to solve.
 
 **What can I do if my 'Web server failed to start'?**  
 You have another service running on the same port on your machine, effectively blocking it. Follow [these steps](http://kodi.wiki/view/Settings/Services#Webserver) to set the Kodi web server to another port. 
