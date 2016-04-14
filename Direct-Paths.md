@@ -24,6 +24,8 @@ Plex Server            | PMS needs a static IP     | PMS does not need a static,
 
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
 
+* Move your Plex library from your old local path like `C:\Users\Dude\Documents\Movies` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
+
 * On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
 ```
 Path used by Plex on Windows
@@ -33,7 +35,7 @@ PKC path after toggling Replace Plex UNC paths
 smb://myNas/movies
 ```
 
-* If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to it with the path you specified. It will also replace any backslashes with slashes.
+* If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to replace it with the path you specified. It will also **replace any backslashes** with slashes automatically.
 
 ```
 Paths used by Plex
