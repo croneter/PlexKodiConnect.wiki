@@ -68,9 +68,9 @@ smb://myNas/movies/Cartoons
 * Once your Plex libraries point to smb paths, choose **Native (direct paths)** as playback method in the [settings](PKC-settings#sync-options) under Sync Options
 
 * You will need to do a full resync by going to Advanced - **Partial or full reset of Database and PKC** in the [settings](PKC-settings#advanced). 
-    * Choose Yes if asked to reset the database
-    * Choose Yes if asked to delete the cached artwork
-    *Choose No if asked whether you want to completely reset the PKC plugin.
+  * Choose Yes if asked to reset the database
+  * Choose Yes if asked to delete the cached artwork
+  * Choose No if asked whether you want to completely reset the PKC plugin.
 
 ### Troubleshooting
 
