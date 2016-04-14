@@ -1,14 +1,14 @@
 Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Each Kodi profile will have their own set of settings.
 
 
-[**Connection**](PKC-settings#connection)
-[**plex.tv**](PKC-settings#plextv)
-[**Sync Options**](PKC-settings#sync-options)
-[**Customize Paths**](PKC-settings#customize-paths)
-[**Playback**](PKC-settings#playback)
-[**Plex Companion**](PKC-settings#plex-companion)
-[**Appearance Tweaks**](PKC-settings#appearance-tweaks)
-[**Advanced**](PKC-settings#advanced)
+* [**Connection**](PKC-settings#connection)
+* [**plex.tv**](PKC-settings#plextv)
+* [**Sync Options**](PKC-settings#sync-options)
+* [**Customize Paths**](PKC-settings#customize-paths)
+* [**Playback**](PKC-settings#playback)
+* [**Plex Companion**](PKC-settings#plex-companion)
+* [**Appearance Tweaks**](PKC-settings#appearance-tweaks)
+* [**Advanced**](PKC-settings#advanced)
 
 ***
 
