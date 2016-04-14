@@ -7,13 +7,13 @@ This software is yet in a Beta version. You have been warned. It's very probable
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
 
-**Compatibility**
+### Compatibility
 
 * It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**.
 * PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly.
 * PKC is not and never will be compatible to Kodi **MySQL databases**
 
-**How to install**
+### How to install
 
 1. Download the following Kodi plugin ZIP files and put them somewhere where you can access them from Kodi:
     * [plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies/releases)
@@ -22,7 +22,7 @@ This software is yet in a Beta version. You have been warned. It's very probable
 2. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
 3. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
-**How to configure PKC on the first run**
+### How to configure PKC on the first run
 
 You may change any of these settings later. However, it might be necessary to resync your entire Plex library.
 
@@ -34,3 +34,8 @@ You may change any of these settings later. However, it might be necessary to re
 6. If you have several Plex users, PKC will ask you to pick one.
 6. Once you have successfully authenticated, the initial sync will start. Be patient, this can take a long time depending on the size of your library, the power of your PMS server and your network speed.
 
+### Further tweaking and settings
+
+Be sure to check out the following:
+* Kodi skins and Plex libraries
+* PKC Settings
