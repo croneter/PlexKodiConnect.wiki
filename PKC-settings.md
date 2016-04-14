@@ -30,6 +30,10 @@ All changes in this section require you to restart Kodi.
     * You might need quite a lot of disk space for Kodi
 * **Limit artwork cache threads:** Mostly for Raspberry Pi or other low-power Kodi hardware. Lower this setting if you experience Kodi issues or crashes during sync.
 * **Limit download sync threads:** Mostly for Raspberry Pi or other low-power Kodi hardware. Lower this setting if you experience Kodi issues or crashes during sync. 
+* **Enable constant background sync:** PKC is constantly connected to your PMS to quickly pick up on new/changed Plex items and to sync playstates from Plex to Kodi. If you disable this option, only full library syncs will pick up on these changes.
+* **Wait before sync new/changed PMS item**: The Plex server tells others immediately if it added or changed an item. However, Plex then still needs to download metadata and artwork. By waiting for a while longer (30 seconds by defaul), PKC ensures that it will only sync completed items
+    * If you experience missing artwork or even missing metadata on Kodi, you have to raise this time limit
+* **Do a full library sync every x minutes:** 
 * **Playback mode:** Add-on|Native - This determines the type of playback used for your files. Changing mode requires a database reset.
     * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled. This is the only mode that will allow for remote playback.
     * _**Native**(direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. You will only be able to direct play. This mode will import actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options prior to syncing your content.
