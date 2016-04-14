@@ -9,8 +9,8 @@ Currently, only installation from Zip is supported. Automatic installation and u
 
 **How to install**
 
-* Download following Kodi plugin ZIP files:
+* Download the following Kodi plugin ZIP files and put them somewhere where you can access them from Kodi:
     * [plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies/releases)
     * [plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows/releases)
     * The main plugin [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
-* Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main Plugin last!
+* Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
