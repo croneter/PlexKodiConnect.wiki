@@ -25,8 +25,13 @@ This software is yet in a Beta version. You have been warned. It's very probable
 
 **How to configure PKC on the first run**
 
-1. PKC first prompts you to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. 
-4. PKC lists all Plex servers that it could find in the local LAN and (if you signed in to plex.tv) remotely outside your LAN. Pick yours. If your PMS is not listed, you may cancel. PKC will take you to the settings where you can enter your PMS' IP address manually
-5. 
-4. Once you have succesfully authenticated, the initial sync will start. Be patient, this can take a long time, depending on the size of your library, the power of your PMS server and your network speed.
+You may change any of these settings later. However, it might be necessary to resync your entire Plex library.
+
+1. PKC first prompts you to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. If PKC needs credentials to connect to your PMS, it will automatically take you back to log into plex.tv
+2. PKC lists all Plex servers that it could find in the local LAN and remote PMS outside your LAN (if you signed in to plex.tv). Pick yours. If your PMS is not listed, you may cancel. PKC will then take you to the settings where you can enter your PMS' IP address manually
+3. PKC will ask you whether you want to use **Addon (Default)** or **Native (direct paths)**. See **Direct Paths** for further information and how to set it up. If you are unsure, pick Addon (Default).
+4. PKC will ask whether you would like to disable Plex Music. If you choose Yes, no music at all will be synched to Kodi. See **Plex Music**
+5. PKC will then take you to the settings, if you want to make additional changes. In that case, you will need to restart Kodi.
+6. If you have several Plex users, PKC will ask you to pick one.
+6. Once you have successfully authenticated, the initial sync will start. Be patient, this can take a long time depending on the size of your library, the power of your PMS server and your network speed.
 
