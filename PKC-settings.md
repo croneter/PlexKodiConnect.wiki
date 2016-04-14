@@ -10,8 +10,14 @@ Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Eac
 * **Enable HTTPS:** Enable to use secure SSL connections. PKC automatically prefers SSL over unencrypted.
 * ​**Verify Host SSL Certificate**: This is the same as when you access via browser (bypass the SSL warning). This should be left disabled if you are using a self-signed certificate or connecting to a local PMS. 
 * **Client SSL certificate**: Point to your SSL client certificate's path. With a "normal" Plex SSL setup, this is not required.
-* **Use alternate Device Name:** By default, the add-on uses the Kodi device name (under settings > services). Enable to specify an alternate name which is referenced in your Emby server.
-* **Reset login attempts:** This option is to retry authenticating yourself in Emby for Kodi. If you fail to enter the correct password twice, you can use this option to try again or simply restart Kodi.
+* **Reset login attempts:** This option is to retry authenticating yourself in PKC. If you fail to enter the correct password twice, you can use this option to try again or simply restart Kodi.
+* **Enter network credentials:** This will take you through the process of setting up your Samba(SMB) access credentials for your network. Samba is the protocol used by Windows file sharing.
+* **Reset PMS and plex.tv connections to re-login**: Resets all connection infos and starts up connecting as if you had just freshly installed PKC on Kodi.
+
+### plex.tv
+* **Automatically log into plex.tv on startup**: If you disable this, PKC will not bug you to log into plex.tv every single time you startup Kodi
+* **Log-in to plex.tv**: PKC will use the PIN method to connect to plex.tv. If you already were logged in, this resets the login.
+    * plex.tv login is mainly used to get credentials to connect to a PMS that requires credentials, e.g. when you have several Plex users set up.
 
 ### Sync Options
 * **Enable fast startup:** Requires the Emby Kodi Sync Queue server plugin to be installed, which keeps track of events while your Kodi is offline. Enable this setting and install the server plugin to improve the Emby for Kodi add-on startup sync speed.
@@ -37,7 +43,7 @@ The current conversion will apply:
 * **Allow rating in song files to be updated:** Changes to the rating of a song will be written to the song file. _**Warning!** Enable this setting only for one Kodi device in your setup to prevent multiple write instances to the same file._
 
 ### Playback
-* **Network credentials:** This will take you through the process of setting up your Samba(SMB) access credentials for your network. Samba is the protocol used by Windows file sharing.
+
 * **Enable emby cinema mode:** This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.
     * Ask to play trailers: Makes the trailers optional at playback time.
 * **Offer delete after playback:** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
@@ -65,3 +71,7 @@ The current conversion will apply:
 * **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
 * **Startup delay:** Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
 * **Reset Local Kodi database:** Wipe your Kodi database clean and other Emby files created by the add-on. This option will also allow you to reset your Emby add-on settings.
+
+
+
+* **Use alternate Device Name:** By default, the add-on uses the Kodi device name (under settings > services). Enable to specify an alternate name which is referenced in your Emby server.
