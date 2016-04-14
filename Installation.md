@@ -5,7 +5,7 @@ This software is yet in a Beta version. You have been warned. It's very probable
 
 **Requirements**
 
-* A [Plex Media Server](https://plex.tv/downloads)
+* A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
 
 **Compatibility**
