@@ -2,6 +2,8 @@
 
 With PlexKodiConnect (PKC), you are now able to import your Plex library into Kodi. This allows you to use all the native functionalities of Kodi while using your Plex server to manage your media. It's the best of both world and you will see a great boost in performance while using Kodi. You will experience ultra smooth navigation, beautiful UIs and be able to playback any file under the sun. So let's get started!
 
+* [How to get started - Installation of PKC](Installation)
+
 
 ### Important links
 
