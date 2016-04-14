@@ -4,6 +4,7 @@ With PlexKodiConnect (PKC), you are now able to import your Plex library into Ko
 
 * [How to get started - Installation of PKC](Installation)
 * [Customize your Kodi homescreen and have a separate shortcut per Plex library](Video-Nodes-and-Skins)
+* [Setup Kodi for several users](Several-Plex-Users)
 
 
 ### Important links
