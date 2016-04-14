@@ -51,15 +51,22 @@ Customized path settings are used for both Native (direct path) playback mode as
 
 ### Playback
 
-* **Enable Plex trailers:** This enables playback of trailers before a new movie starts. You will need a PlexPass for this feature. Also see the [Plex homepage on Extras](https://support.plex.tv/hc/en-us/articles/202920803-Extras)
-    * Ask to play trailers: Makes the trailers optional at playback time.
-* **Offer delete after playback:** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
-    * For Episodes Offer to delete after viewing an episode
-    * For Movies: Offer to delete after viewing a movie
+* **Enable Plex trailers:** This enables playback of trailers before a new movie starts. Also see the [Plex homepage on Extras](https://support.plex.tv/hc/en-us/articles/202920803-Extras)
+    * You will need a PlexPass for this to work
+    * Plex trailers before a movie are not available if you chose Native (direct paths) playback method
+* **Ask to play trailers:** Asks every time before a new movie starts whether trailers should be played.
+* **Number of trailers to play before a movie:** Take your pick
+* **Ignore Specials in next episodes:** Specials don't show up in views that show the next upcoming episode
 * **Jump back on resume:** When resuming content, jumps back playback by x seconds.
-* **Play from HTTP instead of SMB:** Enable this option to direct stream/transcode. If you are connected to your Emby server remotely, this option will need to be enabled.
-    * Video quality: Leave the default value or the highest possible to avoid transcoding.
-* **Force transcode H265:** Only available when the playback mode is set to Add-on. Transcode the content to H264 for playback.
+* **Prefered playback method:** Only applies if you chose Add-on as playback method. Also see **Direct Play**
+    * **Direct Play (default):** PKC will first try to access a video file directly (e.g. through smb://myNas/movies/movie.mkv) using the **Customize Paths** options as well as your **network credentials**. If that fails, Direct Streaming kicks in
+    * **Direct Stream:** Kodi streams video through http without transcoding. If you chose a video quality _below_ the video's quality, the video will get transcoded
+    * **Force Transcode:** PKC forces the PMS to transcode the video to the Video quality settings below
+* **Video quality:** Leave the default value of 1920x1080, 20Mbps or the highest possible to avoid transcoding.
+    * If you have a slow network connection and Kodi gets stuck on playback, try lowering the quality here
+* **Force transcode H265:** Only applies if you chose Add-on as playback method. Transcode the content to H264 for playback.
+* **Boost audio when transcoding:** Changes the audio volume when the video is transcoding
+* **Subtitle size when transcoding:** Changes the size of burnt-in subtitles when the video is transcoding
 
 ### Extras
 * **Enable enhanced images:** Enable special image treatment such as Emby CoverArt.
