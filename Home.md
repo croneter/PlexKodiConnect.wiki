@@ -26,6 +26,6 @@ Currently these features are working:
 * Transcoding
 
 
-### Important note about MySQL database in kodi
+### Important note about MySQL Database in Kodi
 
-The addon is not (and will not be) compatible with the MySQL database replacement in Kodi. In fact, PlexKodiConnect takes over the point of having a MySQL database because it acts as a "man in the middle" for your entire media library.
+The addon is not and never will be compatible with the MySQL database replacement in Kodi. In fact, PlexKodiConnect takes over the point of having a MySQL database because it acts as a "man in the middle" for your entire media library.
