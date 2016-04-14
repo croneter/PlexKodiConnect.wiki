@@ -31,14 +31,14 @@ All changes in this section require you to restart Kodi.
 * **Limit artwork cache threads:** Mostly for Raspberry Pi or other low-power Kodi hardware. Lower this setting if you experience Kodi issues or crashes during sync.
 * **Limit download sync threads:** Mostly for Raspberry Pi or other low-power Kodi hardware. Lower this setting if you experience Kodi issues or crashes during sync. 
 * **Enable constant background sync:** PKC is constantly connected to your PMS to quickly pick up on new/changed Plex items and to sync playstates from Plex to Kodi. If you disable this option, only full library syncs will pick up on these changes.
-* **Wait before sync new/changed PMS item**: The Plex server tells others immediately if it added or changed an item. However, Plex then still needs to download metadata and artwork. By waiting for a while longer (30 seconds by defaul), PKC ensures that it will only sync completed items
+* **Wait before sync new/changed PMS item**: The Plex server tells others immediately if it added or changed an item. However, Plex then still needs to download metadata and artwork. By waiting for a while longer (30 seconds by default), PKC ensures that it will only sync completed items
     * If you experience missing artwork or even missing metadata on Kodi, you have to raise this time limit
-* **Do a full library sync every x minutes:** 
-* **Playback mode:** Add-on|Native - This determines the type of playback used for your files. Changing mode requires a database reset.
+* **Do a full library sync every x minutes:** By default, PKC starts an incremential full library sync every 30 minutes (except if you're playing a video). This usually takes only a couple of seconds and picks up on changes that the PMS did not communicate using background sync. 
+    * If you worry about putting too much strain on your PMS, raise this time limit
+* **Enable Music library:** PKC will not start or stop to sync Plex music to Kodi.
+* **Playback mode:** This determines the type of playback used for your files. Changing mode requires a complete Kodi database reset. Only pick **Native (direct paths)** if you know what you are doing! See **Direct Paths** for more information
     * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled. This is the only mode that will allow for remote playback.
     * _**Native**(direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. You will only be able to direct play. This mode will import actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options prior to syncing your content.
-* **Enable Music library:** Sync your Emby music library to Kodi. A reset is required if you modify either of these settings.
-    * Direct stream the music library: Enable this setting only if you plan to listen to music outside the server's network.
 
 ##### Music metadata options (not compatible with direct stream)
 * **Import music song rating directly from files:** This will scrape the song rating from your music files ID3 tags into the Kodi library. This will slow down the initial sync during the songs processing.
