@@ -1,7 +1,6 @@
 # How to get started
 
-Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later.  
-This software is yet in a Beta version. You have been warned. It's very probable that you will need to fully resync and reset your setup on a regular basis.
+This software is yet in a Beta version. You have been warned. It's very probable that you will need to fully resync and reset your setup on a regular basis. Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later.  
 
 **Requirements**
 
