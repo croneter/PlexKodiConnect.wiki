@@ -1,7 +1,7 @@
 ## Frequently Asked Questions
 
 **Kodi randomly starts to play random items without me doing anything. What's up?**  
-Deactivate the Kodi plugin Video Extras
+Deactivate the Kodi plugin 'Video Extras'
 
 **My Raspberry Pi (or other low-powered device) crashes!**  
 Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'.
