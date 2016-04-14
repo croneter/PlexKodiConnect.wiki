@@ -2,9 +2,9 @@ When first installing PKC, you are asked whether you would like to use **Addon (
 
 ### Advantages and Disadvantages
 
-      | Direct Paths              | Addon Paths (default)
-------|---------------------------|------------------------------------
-Setup | Complicated               | Easier, works out-of-the-box
-
+                       | Direct Paths              | Addon Paths (default)
+-----------------------|---------------------------|------------------------------------
+Setup and installation | Complicated               | Easier, works out-of-the-box
+Speed                  | Kodi starts playing almost instantly | Kodi needs some time to start the stream. **Except** if you enabled Direct Play
 
 ### How-to
