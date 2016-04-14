@@ -5,7 +5,8 @@ Also check out the [Plex article on Direct Play and Direct Stream](https://suppo
   * Starting a movie is much faster than using Direct Streaming and almost as fast as using [Direct Paths](Direct-Paths)
   * Kodi knows the video's exact filename and path, which is useful for 3rd party Kodi plugins (e.g. subtitle download)
 * If the path is not accessible to Kodi, PKC will fall back to HTTP **Direct Streaming** and use paths like `https://192.168.1.2:32400/library/parts/987.mkv`
-* If the media to play has higher quality than you specified under Playback in the [settings](PKC-settings#playback), the Plex server will transcode the video down to the quality you chose.
+* If the media to play has higher quality than you specified under Playback in the [settings](PKC-settings#playback), the Plex server will transcode the video down to the quality you chose. Or you can choose to force transcode.
+  * Transcoding can be useful if you have low network bandwidth and playback gets stuck frequently
 
 
 ### How to set everything up
