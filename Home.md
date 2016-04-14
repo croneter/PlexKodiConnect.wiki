@@ -12,3 +12,20 @@ With PlexKodiConnect (PKC), you are now able to import your Plex library into Ko
 
 * [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-supercharge-your-plex-kodi-connection)
 * [How to report a problem/bug](How-to-Report-A-Bug)
+
+
+### What is currently supported?
+
+Currently these features are working:
+* Movies
+* TV Shows
+* Full sync at first run, then periodic delta syncs every 30min (customizable)
+* Instant watched state/resume status sync: This is a 2-way synchronisation. Any watched state or resume status will be instantly (within seconds) reflected to or from Kodi and the server
+* Plex Companion: fling Plex media (or anything else) from other Plex devices to PlexKodiConnect
+* Play directly from network paths (e.g. "\\\\server\\Plex\\movie.mkv" or "smb://server/Plex/movie.mkv") instead of slow HTTP (e.g. "192.168.1.1:32400"). You have to setup all your Plex libraries to point to such network paths
+* Transcoding
+
+
+### Important note about MySQL database in kodi
+
+The addon is not (and will not be) compatible with the MySQL database replacement in Kodi. In fact, PlexKodiConnect takes over the point of having a MySQL database because it acts as a "man in the middle" for your entire media library.
