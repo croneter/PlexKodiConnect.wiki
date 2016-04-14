@@ -1,5 +1,5 @@
-Below is a description of each setting for the Emby for Kodi add-on. Each Kodi profile will have their own set of settings.
- 
+Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Each Kodi profile will have their own set of settings.
+
 ### Emby
 * **Primary Server Address:** IP or URL to your Emby server. It works for local or remote servers.
 * **Use Alternate Address:** Specify an External IP address for when you are away from home.  Only to be used to point to the same server as the Primary address.  Use in conjunction with "Play from HTTP" option and specify max bitrate to enable transcoding.
