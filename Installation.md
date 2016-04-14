@@ -2,7 +2,7 @@
 
 This software is yet in a Beta version. You have been warned. It's very probable that you will need to fully resync and reset your setup on a regular basis. Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later.  
 
-**Requirements**
+### Requirements
 
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
