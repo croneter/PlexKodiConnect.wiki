@@ -40,15 +40,14 @@ All changes in this section require you to restart Kodi.
     * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled. This is the only mode that will allow for remote playback.
     * _**Native**(direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. You will only be able to direct play. This mode will import actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options prior to syncing your content.
 
-##### Music metadata options (not compatible with direct stream)
-* **Import music song rating directly from files:** This will scrape the song rating from your music files ID3 tags into the Kodi library. This will slow down the initial sync during the songs processing.
-* **Convert music song rating to Emby rating:** Update your Emby rating, such as like, dislike and favourite for songs based on the ID3 song rating (Emby doesn't support the 5 star rating).
-The current conversion will apply:
-    * Rating 0: Emby dislike
-    * Rating 1,2: Emby neutral (no like, favourite or dislike)
-    * Rating 3,4: Emby like
-    * Rating 5: Emby favourite
-* **Allow rating in song files to be updated:** Changes to the rating of a song will be written to the song file. _**Warning!** Enable this setting only for one Kodi device in your setup to prevent multiple write instances to the same file._
+### Customize Paths
+
+Customized path settings are used for both Native (direct path) playback mode as well as Kodi Direct Play mode.
+
+* **Replace Plex UNC paths \\myNas with smb://myNas**: see **Direct Paths**
+* **Replace Plex paths /volume1/media or \\myserver\media with custom SMB paths smb://mystuff:** see **Direct Paths**
+    * **Original Plex path to replace:** Text string that the Plex paths for Movie, TV Shows and Music starts with. PKC will search for these strings to replace them.
+    * **Replace Plex path with:** String to replace with. Also, any backslashes \ will be automatically replaced by forward slashes /
 
 ### Playback
 
