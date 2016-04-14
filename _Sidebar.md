@@ -1,6 +1,6 @@
 ### Home
 * [Installation](Installation)
-* [Settings](PKC-settings)
+* [PKC Settings](PKC-settings)
 
 ### Additional info
 * Skins and home menus
