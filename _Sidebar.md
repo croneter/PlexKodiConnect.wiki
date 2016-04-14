@@ -6,6 +6,7 @@
 * [Direct Paths](Direct-Paths)
 * [Direct Play](Direct-Play)
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
+* [Several users](Several-Plex-Users)
 * Cache your artwork
 * Web client remote control
 * Using several Plex users
