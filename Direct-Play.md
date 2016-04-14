@@ -14,3 +14,4 @@ Also check out the [Plex article on Direct Play and Direct Stream](https://suppo
 Follow the [guide for Direct Paths](Direct-Paths#how-to-set-everything-up) to set-up the Plex libraries to point to a path that is accessible for Kodi. Then do the following:
 * Choose **Addon (default)** as playback method in the [settings](PKC-settings#sync-options) under Sync Options, if you have not already done so
 * Choose **Direct Play (default)** under Prefered playback method in the [settings](PKC-settings#playback)
+* Check with the Kodi [On-Screen Video Diagnostics](http://kodi.wiki/view/Video_playback#On-Screen_Video_Diagnostics) that you were successful
