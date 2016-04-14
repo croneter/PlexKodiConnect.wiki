@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/croneter/PlexKodiConnect/wiki)
 * [Installation](Installation)
 * [PKC Settings](PKC-settings)
 
