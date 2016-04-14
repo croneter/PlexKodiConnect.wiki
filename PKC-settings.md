@@ -1,5 +1,11 @@
 Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Each Kodi profile will have their own set of settings.
 
+'
+[Connection](Connection)
+'
+
+***
+
 ### Connection
 * **Choose Plex Server from a list:** Searches the local LAN and plex.tv (if you're logged in) for Plex servers and asks you to connect to one.
     * If you pick the same PMS that you were connected to, a really quick incremential sync takes place (even if e.g. the IP changed)
