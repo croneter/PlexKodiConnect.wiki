@@ -3,7 +3,8 @@
 ### Help yourself
 * Have you checked the [Frequently Asked Questions](faq)?
 * Try to restart Kodi
-* If that does not help: try resetting the Addon: `Settings -> Advanced -> "Partial or Full Reset of Database and PKC"`. Then choose 3x Yes  
+* If that does not help: try resetting the Addon: `Settings -> Advanced -> "Partial or Full Reset of Database and PKC"`. Then choose 3x Yes
+
 If you're still having problems, let me know. Without your log files, I can't help you
 
 ### Report using a log file
