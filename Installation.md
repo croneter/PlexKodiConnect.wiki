@@ -1,4 +1,4 @@
-# Installation
+# How to get started
 
 Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later.  
 This software is yet in a Beta version. You have been warned. It's very probable that you will need to fully resync and reset your setup on a regular basis.
@@ -21,5 +21,7 @@ This software is yet in a Beta version. You have been warned. It's very probable
     * The main plugin [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
 2. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
 3. Within a few seconds you should be prompted to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. If you are not prompted to log into plex.tv, try to restart Kodi
+4. PKC lists all Plex servers that it could find in the local LAN and (if you signed in to plex.tv) remotely outside your LAN. Pick yours. If your PMS is not listed, you may cancel. PKC will take you to the settings where you can enter your PMS' IP address manually
+5. 
 4. Once you have succesfully authenticated, the initial sync will start. Be patient, this can take a long time, depending on the size of your library, the power of your PMS server and your network speed.
 
