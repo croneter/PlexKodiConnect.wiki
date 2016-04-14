@@ -68,18 +68,21 @@ Customized path settings are used for both Native (direct path) playback mode as
 * **Boost audio when transcoding:** Changes the audio volume when the video is transcoding
 * **Subtitle size when transcoding:** Changes the size of burnt-in subtitles when the video is transcoding
 
-### Extras
-* **Enable enhanced images:** Enable special image treatment such as Emby CoverArt.
-* **Ignore specials in next episodes:** Do not display specials episodes in NextUp.
-* **Skip Emby delete confirmation for the context menu:** Use this setting at your own risk. Disables the Emby confirmation prompt when deleting via the Emby options context menu. This is only available for Kodi Isengard and higher.
-* **Permanent users to add to the session:** Start the Kodi session with additional Emby users. You should follow this format for multiple users: "Emby Username,Emby Username"
+### Plex Companion
 
-##### Server messages
-* **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
-* **Enable server restart message:** This displays when the Emby server is restarting.
-* **Enable new content notification:** This displays a quick notification when new content is added to Kodi. Setting the time value to 0 will disable the notification for the media type.
-    * Duration of the video library: Controls the duration of the movies, music videos and tv shows pop up (in seconds).
-    * Duration of the music library: Controls the duration of the songs pop up (in seconds).
+Kodi will show up as a Plex device on other Plex devices. You can use e.g. your Android Plex to navigate through Kodi, start and control Kodi playback ('flinging' videos to Kodi).
+
+* **Enable Plex Companion:** If you wish to do so, here you can disable Plex Companion
+* **Use alternate Device Name:** By default, PKC uses the Kodi device name (under settings > services). Enable to specify another, customized name which will be visible in your other Plex devices in the network.
+* **Plex Companion Port:** Only change this if you have another service running on the default 3005 port
+
+### Appearance Tweaks
+
+* **Enable server connection message on startup:** This displays the welcome message you see when loading a Kodi profile.
+* **TV Shows On Deck: Append Show Title to episode:** In the PKC video node _On Deck_, the TV show title is added to the episodes title.
+    * Example: 'Opening Doors' will become 'Desperate Housewives: Opening Doors'
+* **TV Shows On Deck: Append season- and episode-number:** In the PKC video node _On Deck_, the season number and episode number is added to the episodes title.
+    * Example: 'Opening Doors' will become 'S4E14: Opening Doors'
 
 ### Advanced
 * **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
@@ -87,5 +90,3 @@ Customized path settings are used for both Native (direct path) playback mode as
 * **Reset Local Kodi database:** Wipe your Kodi database clean and other Emby files created by the add-on. This option will also allow you to reset your Emby add-on settings.
 
 
-
-* **Use alternate Device Name:** By default, the add-on uses the Kodi device name (under settings > services). Enable to specify an alternate name which is referenced in your Emby server.
