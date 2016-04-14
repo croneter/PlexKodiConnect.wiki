@@ -85,8 +85,11 @@ Kodi will show up as a Plex device on other Plex devices. You can use e.g. your 
     * Example: 'Opening Doors' will become 'S4E14: Opening Doors'
 
 ### Advanced
-* **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
+
+* **Log level:** Turn on Debug for troubleshooting and reporting bugs. Having this set to Debug may slow the add-on down considerably.
 * **Startup delay:** Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
-* **Reset Local Kodi database:** Wipe your Kodi database clean and other Emby files created by the add-on. This option will also allow you to reset your Emby add-on settings.
-
-
+* **Repair local database (force update all content):** Useful to try to quickly repair your Plex library in Kodi.
+* **Cache all images to Kodi texture cache:** Will trigger a run through your Kodi database to cache every Plex image to Kodi. This is unnecessary if you chose "Force artwork caching" above.
+* **Generate a new unique device Id:** Every PKC instance needs a unique Plex Id. If you've cloned Kodi, get a new unique Id for every single device here.
+* **Partial or full reset of Database and PKC:** Wipe your entire Kodi database clean. Optionally delete all files created by PKC. Optionally delete all artwork that was cached by Kodi.
+    * This option will allow you to completely reset your PKC add-on settings - useful if something is not working or if things don't work out after a PKC update.
