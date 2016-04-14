@@ -1,5 +1,9 @@
 When first installing PKC, you are asked whether you would like to use **Addon (Default)** paths or **Native (Direct Paths)**. This option may be changed later in the [PKC settings](PKC-settings#sync-options).
 
+* [**What are Direc Paths?**](Direct-Paths#what-are-direct-paths)
+* [**Advantages and Disadvantages**](Direct-Paths#advantages-and-disadvantages)
+* []()
+
 ### What are Direct Paths?
 
 * If you choose to use **Direct Paths**, PKC will sync the Plex filename of a Plex item to Kodi, e.g. `smb://myNas/movies/myMovie.mkv`. If you play an item in Kodi, Kodi will instantly use that path.
@@ -20,7 +24,7 @@ Transcoding            | Transcoding is not possible | You can choose to transco
 Plex Server            | PMS needs a static IP     | PMS does not need a static, permanent IP
 
 
-### How-to
+### How-to set everything up
 
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
 
