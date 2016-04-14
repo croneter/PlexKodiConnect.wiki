@@ -8,3 +8,4 @@
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
 * [Multiple users](Several-Plex-Users)
 * [FAQ](faq)
+* [Report a Bug](How-to-Report-A-Bug)
