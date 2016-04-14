@@ -4,6 +4,7 @@
 
 ### Additional info
 * [Direct Paths](Direct-Paths)
+* [Direct Play](Direct-Play)
 * Skins and home menus
 * Cache your artwork
 * Web client remote control
