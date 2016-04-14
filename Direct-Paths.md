@@ -23,3 +23,9 @@ Plex Server            | PMS needs a static IP     | PMS does not need a static,
 ### How-to
 
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
+* If you have several e.g. movie libraries, move them to the same smb path. E.g.
+`
+smb://myNas/movies/Kids
+smb://myNas/movies/Action
+smb://myNas/movies/Cartoons
+`
