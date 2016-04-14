@@ -6,7 +6,7 @@ Deactivate the Kodi plugin 'Video Extras'
 **My Raspberry Pi (or other low-powered device) crashes!**  
 Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
 
-**What can I do if my 'Web server Failed to start'?
+**What can I do if my 'Web server Failed to start'?**  
 You have another service running on the same port on your machine, effectively blocking it. Follow [these steps](http://kodi.wiki/view/Settings/Services#Webserver) to set the Kodi Web server to another port. 
 
 **What Kodi skin can I use?**  
