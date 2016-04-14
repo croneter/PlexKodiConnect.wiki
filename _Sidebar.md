@@ -3,6 +3,7 @@
 * [PKC Settings](PKC-settings)
 
 ### Additional info
+* [Direct Paths](Direct-Paths)
 * Skins and home menus
 * Cache your artwork
 * Web client remote control
