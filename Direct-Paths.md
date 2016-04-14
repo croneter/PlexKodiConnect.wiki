@@ -65,6 +65,8 @@ smb://myNas/movies/Action
 smb://myNas/movies/Cartoons
 ```
 
+* You will probably need credentials to connect to your network share, a username and password. Go to Connection in the [settings](PKC-settings#connection), then **Enter network credentials**. Mind that everything is case sensitive!
+
 * Once your Plex libraries point to smb paths, choose **Native (direct paths)** as playback method in the [settings](PKC-settings#sync-options) under Sync Options
 
 * You will need to do a full resync by going to Advanced - **Partial or full reset of Database and PKC** in the [settings](PKC-settings#advanced). 
