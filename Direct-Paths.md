@@ -36,7 +36,7 @@ smb://myNas/movies
 * If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to it with the path you specified. It will also replace any backslashes with slashes.
 
 ```
-Path used by Plex
+Paths used by Plex
 /volume1/myData/media/movies
 /volume1/myData/media/movies/Kids
 /volume1/myData/media/movies/Kids/Cartoons
@@ -45,7 +45,7 @@ PKC Settings
 Original Plex Movie path to replace: /volume1/myData/media/movies
 Replace Plex Movie with: smb://myNas/movie
 
-PKC path after 
+PKC paths after 
 smb://myNas/movie
 smb://myNas/movie/Kids
 smb://myNas/movie/Kids/Cartoons
