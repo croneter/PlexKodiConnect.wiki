@@ -1,10 +1,14 @@
 # Installation
 
+Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later. 
+
 **Requirements**
 
-Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later. 
 * A [Plex Media Server](https://plex.tv/downloads)
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
+
+**How to install**
+
 * Download following Kodi plugin ZIP files:
     * [plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies/releases)
     * [plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows/releases)
