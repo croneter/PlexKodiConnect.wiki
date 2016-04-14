@@ -2,7 +2,7 @@ Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Eac
 
 ### Connection
 * **Choose Plex Server from a list:** Searches the local LAN and plex.tv (if you're logged in) for Plex servers and asks you to connect to one.
-    * If you pick the same PMS that you were connected to, a really quick incremential sync takes place
+    * If you pick the same PMS that you were connected to, a really quick incremential sync takes place (even if e.g. the IP changed)
     * If you connect to another PMS, your Kodi database gets purged and a complete resync is triggered
     * Using this option, it is unnecessary to manually specify IP and port of your PMS
 * **Server Address (IP):** IP or URL to your Plex server. It works for local or remote servers.
@@ -20,12 +20,16 @@ Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Eac
     * plex.tv login is mainly used to get credentials to connect to a PMS that requires credentials, e.g. when you have several Plex users set up.
 
 ### Sync Options
-* **Enable fast startup:** Requires the Emby Kodi Sync Queue server plugin to be installed, which keeps track of events while your Kodi is offline. Enable this setting and install the server plugin to improve the Emby for Kodi add-on startup sync speed.
+
+All changes in this section require you to restart Kodi. 
+
 * **Show syncing progress:** Enable to display a visual dialog when the incremental sync runs.
-* **Maximum items to request from the server at once:** Requires the Emby Kodi Sync Queue server plugin to be installed, which keeps track of events while your Kodi is offline. Enable this setting and install the server plugin to improve the Emby for Kodi add-on startup sync speed.
-* **Force artwork caching:** Caches artwork immediately during sync processes. This helps artwork display faster without having to wait for Kodi to update cache in the background.
-* **Limit artwork cache threads:** Mostly for rpi artwork syncing improvements. Enable this setting if you experience a loop during the initial sync. You can start with the highest thread number and decrease as needed.
-* **Sync empty TV Shows:** Does exactly what it says.
+* **Maximum items to request from the server at once:** You could ask your PMS for thousands of items at once, which might crash your PMS. If you experience issues with your PMS, try lowering this setting from the standard 200.
+* **Force artwork caching:** Caches all Plex artwork immediately to Kodi during sync processes.
+    * This helps artwork display faster without having to wait for Kodi to update cache in the background.
+    * You might need quite a lot of disk space for Kodi
+* **Limit artwork cache threads:** Mostly for Raspberry Pi or other low-power Kodi hardware. Lower this setting if you experience Kodi issues or crashes during sync.
+* **Limit download sync threads:** Mostly for Raspberry Pi or other low-power Kodi hardware. Lower this setting if you experience Kodi issues or crashes during sync. 
 * **Playback mode:** Add-on|Native - This determines the type of playback used for your files. Changing mode requires a database reset.
     * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled. This is the only mode that will allow for remote playback.
     * _**Native**(direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. You will only be able to direct play. This mode will import actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options prior to syncing your content.
