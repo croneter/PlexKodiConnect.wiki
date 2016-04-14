@@ -47,11 +47,11 @@ Customized path settings are used for both Native (direct path) playback mode as
 * **Replace Plex UNC paths \\myNas with smb://myNas**: see **Direct Paths**
 * **Replace Plex paths /volume1/media or \\myserver\media with custom SMB paths smb://mystuff:** see **Direct Paths**
     * **Original Plex path to replace:** Text string that the Plex paths for Movie, TV Shows and Music starts with. PKC will search for these strings to replace them.
-    * **Replace Plex path with:** String to replace with. Also, any backslashes \ will be automatically replaced by forward slashes /
+    * **Replace Plex path with:** String to replace with. Also, any backslashes '\' in the _remaining_ string will be automatically replaced by slashes '/'
 
 ### Playback
 
-* **Enable emby cinema mode:** This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.
+* **Enable Plex trailers:** This enables playback of trailers before a new movie starts. You will need a PlexPass for this feature. Also see the [Plex homepage on Extras](https://support.plex.tv/hc/en-us/articles/202920803-Extras)
     * Ask to play trailers: Makes the trailers optional at playback time.
 * **Offer delete after playback:** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
     * For Episodes Offer to delete after viewing an episode
