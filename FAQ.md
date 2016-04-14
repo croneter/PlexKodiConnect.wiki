@@ -6,6 +6,9 @@ Deactivate the Kodi plugin 'Video Extras'
 **My Raspberry Pi (or other low-powered device) crashes!**  
 Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
 
+**My Kodi addon/plugin XYZ does not work!**  
+Try setting up PKC with [Direct Paths](Direct-Paths) and try again
+
 **PKC and Kodi show all my different movie libraries jumbled together!**  
 Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
 
