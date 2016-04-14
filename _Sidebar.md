@@ -5,7 +5,7 @@
 ### Additional info
 * [Direct Paths](Direct-Paths)
 * [Direct Play](Direct-Play)
-* Skins and home menus
+* [Skins and Video Nodes](Video-Nodes-and-Skins)
 * Cache your artwork
 * Web client remote control
 * Using several Plex users
