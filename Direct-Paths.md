@@ -24,7 +24,7 @@ Plex Server            | PMS needs a static IP     | PMS does not need a static,
 
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
 
-* On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace the backslashes with slashes and add the smb piece.
+* On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
 ```
 Path used by Plex on Windows
 \\myNas\movies
@@ -32,7 +32,24 @@ Path used by Plex on Windows
 PKC path after toggling Replace Plex UNC paths
 smb://myNas/movies
 ```
- 
+
+* If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to it with the path you specified. It will also replace any backslashes with slashes.
+
+```
+Path used by Plex
+/volume1/myData/media/movies
+/volume1/myData/media/movies/Kids
+/volume1/myData/media/movies/Kids/Cartoons
+
+Original Plex Movie path to replace: '/volume1/myData/media/movies'
+Replace Plex Movie with: 'smb://myNas/movie'
+
+PKC path after 
+smb://myNas/movie
+smb://myNas/movie/Kids
+smb://myNas/movie/Kids/Cartoons
+```
+
 * If you have several e.g. movie libraries, move them to the same smb path. E.g.
 ```
 smb://myNas/movies/Kids
