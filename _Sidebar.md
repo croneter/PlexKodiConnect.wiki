@@ -1,5 +1,5 @@
 ### Home
-* [Get started](home)
+* [Installation](Installation)
 * [Install Kodi Emby repository](Emby-Repository)
 * [Settings](Emby-for-kodi-settings)
 
