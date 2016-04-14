@@ -41,8 +41,9 @@ Path used by Plex
 /volume1/myData/media/movies/Kids
 /volume1/myData/media/movies/Kids/Cartoons
 
-Original Plex Movie path to replace: '/volume1/myData/media/movies'
-Replace Plex Movie with: 'smb://myNas/movie'
+PKC Settings
+**Original Plex Movie path to replace:** '/volume1/myData/media/movies'
+**Replace Plex Movie with:** 'smb://myNas/movie'
 
 PKC path after 
 smb://myNas/movie
