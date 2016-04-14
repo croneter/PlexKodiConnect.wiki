@@ -15,6 +15,9 @@ Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi
 **Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?**  
 No, never. PKC is not and never will be compatible to a MySQL Kodi setup. In fact, PKC in junction with Plex is solving the problem MySQL tries to solve.
 
+**Does PKC change anything on my Plex Media Server?**  
+No, PKC never changes anything on your PMS.
+
 **What can I do if my 'Web server failed to start'?**  
 You have another service running on the same port on your machine, effectively blocking it. Follow [these steps](http://kodi.wiki/view/Settings/Services#Webserver) to set the Kodi web server to another port. 
 
