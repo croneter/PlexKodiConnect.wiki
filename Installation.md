@@ -1,6 +1,7 @@
 # Installation
 
-Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later. 
+Currently, only installation from Zip is supported. Automatic installation and updates via a dedicated repository is planned for later.  
+This software is yet in a Beta version. You have been warned. It's very probable that you will need to fully resync and reset your setup on a regular basis.
 
 **Requirements**
 
@@ -22,4 +23,3 @@ Currently, only installation from Zip is supported. Automatic installation and u
 3. Within a few seconds you should be prompted to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. If you are not prompted to log into plex.tv, try to restart Kodi
 4. Once you have succesfully authenticated, the initial sync will start. Be patient, this can take a long time, depending on the size of your library, the power of your PMS server and your network speed.
 
-This software is yet in a Beta version. You have been warned. It's very probable that you will need to fully resync and reset your setup on a regular basis.
