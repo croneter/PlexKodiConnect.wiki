@@ -3,14 +3,13 @@ Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Eac
 ### Connection
 * **Choose Plex Server from a list:** Searches the local LAN and plex.tv (if you're logged in) for Plex servers and asks you to connect to one.
     * If you pick the same PMS that you were connected to, a really quick incremential sync takes place
-    * If you connect to another PMS, your Kodi database gets purged and a complete resync takes place
-* **Primary Server Address:** IP or URL to your Emby server. It works for local or remote servers.
-* **Use Alternate Address:** Specify an External IP address for when you are away from home.  Only to be used to point to the same server as the Primary address.  Use in conjunction with "Play from HTTP" option and specify max bitrate to enable transcoding.
-* **Port Number:** Port to your Emby server - By default, it is 8096 (HTTP) or 8920 (HTTPS), unless you manually changed it.
-* **Username:** Your Emby username
-* **Enable HTTPS:**
-    * ​Verify Host SSL Certificate: This is the same as when you access via browser (bypass the SSL warning). This should be left disabled if you are using a self-signed certificate.
-    * Client SSL certificate: Takes a .pem certificate. This is not required if you are using a self-signed certificate.
+    * If you connect to another PMS, your Kodi database gets purged and a complete resync is triggered
+    * Using this option, it is unnecessary to manually specify IP and port of your PMS
+* **Server Address (IP):** IP or URL to your Plex server. It works for local or remote servers.
+* **Port Number:** Port to your Plex server - by default, it is 32400, unless you manually changed it.
+* **Enable HTTPS:** Enable to use secure SSL connections. PKC automatically prefers SSL over unencrypted.
+* ​**Verify Host SSL Certificate**: This is the same as when you access via browser (bypass the SSL warning). This should be left disabled if you are using a self-signed certificate or connecting to a local PMS. 
+* **Client SSL certificate**: Point to your SSL client certificate's path. With a "normal" Plex SSL setup, this is not required.
 * **Use alternate Device Name:** By default, the add-on uses the Kodi device name (under settings > services). Enable to specify an alternate name which is referenced in your Emby server.
 * **Reset login attempts:** This option is to retry authenticating yourself in Emby for Kodi. If you fail to enter the correct password twice, you can use this option to try again or simply restart Kodi.
 
