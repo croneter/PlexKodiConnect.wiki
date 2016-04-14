@@ -6,5 +6,7 @@ When first installing PKC, you are asked whether you would like to use **Addon (
 -----------------------|---------------------------|------------------------------------
 Setup and installation | Complicated               | Easier, works out-of-the-box
 Speed                  | Kodi starts playing almost instantly | Kodi needs some time to start the stream. **Except** if you enabled Direct Play
+Plex trailers          | No PlexPass trailers before a movie | PlexPass trailers can be played before a movie
+Metadata               | More metadata available for 3rd party plugins because Kodi knows the filename | The exact filename remains unknown to Kodi
 
 ### How-to
