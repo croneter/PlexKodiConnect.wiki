@@ -6,7 +6,11 @@ Currently, only installation from Zip is supported. Automatic installation and u
 
 * A [Plex Media Server](https://plex.tv/downloads)
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
-* Uninstall everything else Plex related first, e.g. PlexBMC and PlexBMC Helper.
+
+**Compatibility**
+* It is highly advisable to uninstall everything else Plex-related first, e.g. PlexBMC and PlexBMC Helper.
+* PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly.
+* PKC is not and never will be compatible to Kodi MySQL databases
 
 **How to install**
 
