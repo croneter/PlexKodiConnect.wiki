@@ -1,7 +1,7 @@
 Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Each Kodi profile will have their own set of settings.
 
 '
-[Connection](Connection)
+[Connection](PKC-settings#connection)
 '
 
 ***
