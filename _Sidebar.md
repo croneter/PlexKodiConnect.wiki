@@ -1,6 +1,6 @@
 ### Home
 * [Installation](Installation)
-* [Settings](Emby-for-kodi-settings)
+* [Settings](PKC-settings)
 
 ### Additional info
 * Skins and home menus
