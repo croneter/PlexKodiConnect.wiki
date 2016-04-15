@@ -47,6 +47,7 @@ smb://myNas/movies/Kids/Cartoons
 ```
 
 * If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to replace it with the path you specified. It will also **replace any backslashes** with slashes automatically. You could also use this option to skip moving your Plex library to another folder.  
+
 This is how it looks like on a Linux system:
 
 ```
