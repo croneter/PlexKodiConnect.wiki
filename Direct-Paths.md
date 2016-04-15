@@ -11,20 +11,21 @@ When first installing PKC, you are asked whether you would like to use **Addon (
 * On the other hand, **Addon Paths** sync an URL to Kodi, e.g. `https://192.168.1.2:32400/library/metadata/1234`, where `1234` is the Plex id of your item.  
 If you play an item in Kodi, PKC will first ask the Plex server for the item's metadata. It will then try to access the file directly using e.g. `smb://myNas/movies/myMovie.mkv` (Direct Play). If that does not work, PKC will fall back to Direct Streaming and will play your media from an URL like `https://192.168.1.2:32400/library/parts/9876.mkv`
 * Direct Paths (and Direct Play) are independant of any Plex users you might be using
+* Just to be clear - PKC **never** changes anything on your Plex Media Server!
 
 ### Advantages and Disadvantages
 
 If you are unsure, choose Addon Paths!
 
-                        | Direct Paths               | Addon Paths (default)
-:-----------------------|:---------------------------|:------------------------------------
-Setup and installation | Complicated               | Easy, works out-of-the-box
-Compatibility          | Maximum compatibility: hopefully all Kodi addons work  | Limited compatibility: chances are that a specific Kodi addon will not work
-Speed                  | Kodi starts playing almost instantly | Kodi needs time to start the stream, **except** if you enabled Direct Play
-Plex trailers          | No PlexPass trailers before a movie | PlexPass trailers can be played before a movie
-Metadata               | More metadata available for 3rd party plugins because Kodi knows filename and path | The exact filename and path remains unknown to Kodi, **except** if you enable Direct Play
-Transcoding            | Transcoding is not possible | You can choose to transcode
-Plex Server            | PMS needs a static IP     | PMS does not need a static, permanent IP
+                        | Direct Paths                | Addon Paths (default)
+:-----------------------|:----------------------- ----|:------------------------------------
+Setup and installation  | Complicated                 | Easy, works out-of-the-box
+Compatibility           | Maximum compatibility: hopefully all Kodi addons work  | Limited compatibility: chances are that a specific Kodi addon will not work
+Speed                   | Kodi starts playing almost instantly | Kodi needs time to start the stream, **except** if you enabled Direct Play
+Plex trailers           | No PlexPass trailers before a movie | PlexPass trailers can be played before a movie
+Metadata                | More metadata available for 3rd party plugins because Kodi knows filename and path | The exact filename and path remains unknown to Kodi, **except** if you enable Direct Play
+Transcoding             | Transcoding is not possible | You can choose to transcode
+Plex Server             | PMS needs a static IP     | PMS does not need a static, permanent IP
 
 
 ### How-to set everything up
@@ -35,14 +36,19 @@ Plex Server            | PMS needs a static IP     | PMS does not need a static,
 
 * On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
 ```
-Path used by Plex on Windows
+Paths used by Plex on Windows
 \\myNas\movies
+\\myNas\movies\Kids
+\\myNas\movies\Kids\Cartoons
 
-PKC path after toggling Replace Plex UNC paths
+PKC paths after toggling Replace Plex UNC paths
 smb://myNas/movies
+smb://myNas/movies/Kids
+smb://myNas/movies/Kids/Cartoons
 ```
 
-* If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to replace it with the path you specified. It will also **replace any backslashes** with slashes automatically.
+* If you have a more complicated setup, you can choose to even _Replace Plex paths with custom SMB paths_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). You can do this for movies, tv shows and music separately. PKC will then search for your original path in order to replace it with the path you specified. It will also **replace any backslashes** with slashes automatically. You could also use this option to skip moving your Plex library to another folder.  
+This is how it looks like on a Linux system:
 
 ```
 Paths used by Plex
@@ -54,7 +60,24 @@ PKC Settings
 Original Plex Movie path to replace: /volume1/myData/media/movies
 Replace Plex Movie with: smb://myNas/movie
 
-PKC paths after 
+PKC paths after replacement
+smb://myNas/movie
+smb://myNas/movie/Kids
+smb://myNas/movie/Kids/Cartoons
+```
+On Windows, it would look very similar:
+
+```
+Paths used by Plex
+C:\Users\Dude\myData\media\movies
+C:\Users\Dude\myData\media\movies\Kids
+C:\Users\Dude\myData\media\movies\Cartoons
+
+PKC Settings
+Original Plex Movie path to replace: C:\Users\Dude\myData\media\movies
+Replace Plex Movie with: smb://myNas/movie
+
+PKC paths after replacement
 smb://myNas/movie
 smb://myNas/movie/Kids
 smb://myNas/movie/Kids/Cartoons
