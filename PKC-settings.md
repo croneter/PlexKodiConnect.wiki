@@ -19,6 +19,9 @@ Below is a description of each setting for the PlexKodiConnect (PKC) add-on. Eac
     * Using this option, it is unnecessary to manually specify IP and port of your PMS
 * **Server Address (IP):** IP or URL to your Plex server. It works for local or remote servers.
 * **Port Number:** Port to your Plex server - by default, it is 32400, unless you manually changed it.
+* **I own this Plex Media Server**: toggle this to True if the PMS is yours, False if the PMS is your friend's
+    * This setting gets populated automatically, **except** if you entered your PMS' IP manually
+    * This setting is important to choose the correct background sync technique. Try changing it if the background sync does not seem to work or if you get signed out of your PMS repeately (unauthorized for PMS)
 * **Enable HTTPS:** Enable to use secure SSL connections. PKC automatically prefers SSL over unencrypted.
 * ​**Verify Host SSL Certificate**: This is the same as when you access via browser (bypass the SSL warning). This should be left disabled if you are using a self-signed certificate or connecting to a local PMS. 
 * **Client SSL certificate**: Point to your SSL client certificate's path. With a "normal" Plex SSL setup, this is not required.
