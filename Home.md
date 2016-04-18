@@ -10,7 +10,7 @@ With PlexKodiConnect (PKC), you are now able to import your Plex library into Ko
 
 ### Important links
 
-* [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-supercharge-your-plex-kodi-connection)
+* [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * [How to report a problem/bug](How-to-Report-A-Bug)
 
 
