@@ -7,7 +7,7 @@ This software is yet in a Beta version. You have been warned. It's very probable
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
 
-### Note on low-CPU devices (e.g. Raspberry Pi)
+### Note on low-CPU devices (e.g. Raspberry Pi, CuBox)
 
 * If your low-power device crashes or becomes instable, go to the [PKC settings, Sync Options](PKC-settings#sync-options):
     - Limit artwork cache threads: choose 5
