@@ -9,9 +9,9 @@ This software is yet in a Beta version. You have been warned. It's very probable
 
 ### Note on low-CPU devices (e.g. Raspberry Pi, CuBox)
 
-* If your low-power device crashes or becomes instable, go to the [PKC settings, Sync Options](PKC-settings#sync-options):
-    - Limit artwork cache threads: choose 5
-    - Limit download sync threads: choose 1
+If your low-power device crashes or becomes instable, go to the [PKC settings, Sync Options](PKC-settings#sync-options):
+* Limit artwork cache threads: choose 5
+* Limit download sync threads: choose 1
 
 ### Compatibility
 
