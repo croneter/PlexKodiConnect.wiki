@@ -12,6 +12,7 @@ If you're still having problems, let me know. However, without your log files, n
 ### Report your problem
 
 If the above did **not** help, first make sure that your bug is yet unheard of:
+
 1. Check the [known Issues](https://github.com/croneter/PlexKodiConnect/issues) whether you have discovered a new bug
 2. If you did indeed discover a new bug: Activate a more detailed logging for KodiPlexConnect: `Settings -> Advanced -> Choose "Debug"`
 3. Follow the [Kodi instructions](http://kodi.wiki/view/Log_file/Easy) and try to reproduce the bug so you can catch it in your logs
