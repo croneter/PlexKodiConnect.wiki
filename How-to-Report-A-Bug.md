@@ -1,14 +1,23 @@
 **Having Problems? Then thanks for your log files!**
 
 ### Help yourself
-* Have you checked the [Frequently Asked Questions](faq)?
+* Have you checked the [Frequently Asked Questions](faq)? Chances are the solution to your problem is already there
 * Try to restart Kodi
-* If that does not help: try resetting the Addon: `Settings -> Advanced -> "Partial or Full Reset of Database and PKC"`. Then choose 3x Yes
+* If that did not help, try to completely reset your PKC Addon:
+    * `Settings -> Advanced -> "Partial or Full Reset of Database and PKC"`. 
+    * Then choose 3x Yes
 
-If you're still having problems, let me know. Without your log files, I can't help you
+If you're still having problems, let me know. However, without your log files, no-one can help you
 
-### Report using a log file
-1. Activate a more detailed logging for KodiPlexConnect: `Settings -> Advanced -> "Debug"`
-2. Follow the [Kodi instructions](http://kodi.wiki/view/Log_file/Easy) and try to reproduce the bug so you can catch it in the logs
-3. Don't forget to **delete all references to any of your Plex tokens**!! You don't want others to have access to your Plex installation
-4. Post the link to your log (that you posted e.g. here: http://xbmclogs.com/) on the [Plex forums](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex). Or even better and more secure: send a private message to prevent your Plex keys from leaking
+### Report your problem
+
+If the above did **not** help, first make sure that your bug is yet unheard of:
+1. Check the [known Issues](https://github.com/croneter/PlexKodiConnect/issues) whether you have discovered a new bug
+2. If you did indeed discover a new bug: Activate a more detailed logging for KodiPlexConnect: `Settings -> Advanced -> Choose "Debug"`
+3. Follow the [Kodi instructions](http://kodi.wiki/view/Log_file/Easy) and try to reproduce the bug so you can catch it in your logs
+4. Don't forget to **delete all references to any of your Plex tokens**!! You don't want others to have access to your Plex installation
+5. Open a [new issue on Github](https://github.com/croneter/PlexKodiConnect/issues/new)
+    * Describe the problem and be as specific and detailed as possible 
+    * Include your log or the link to your log (that you posted e.g. here: http://xbmclogs.com/)
+
+**No-one can help you without your log files**
