@@ -94,15 +94,17 @@ Kodi will show up as a Plex device on other Plex devices. You can use e.g. your 
 ### Appearance Tweaks
 
 * **Enable server connection message on startup:** This displays the welcome message you see when loading a Kodi profile.
+
+Tweaks for PKC video nodes for TV Shows:
 * **Extend Plex TV Series "On Deck" view to all shows:** Plex has a weird logic to display in-progress TV shows and next-up episodes.
     * **Set to ON (default)**: PKC "fixes" this by showing **all** TV shows that are in progress, even very old ones
     * **Set to OFF**: See the standard Plex On Deck episodes
-* **TV Shows On Deck: Append Show Title to episode:** In the PKC video node _On Deck_, the TV show title is added to the episodes title.
+* **On Deck: Append Show Title to episode:** In the PKC video node _On Deck_, the TV show title is added to the episodes title.
     * Example: 'Opening Doors' will become 'Desperate Housewives: Opening Doors'
-* **TV Shows On Deck: Append season- and episode-number:** In the PKC video node _On Deck_, the season number and episode number is added to the episodes title.
+* **On Deck: Append season- and episode-number:** In the PKC video node _On Deck_, the season number and episode number is added to the episodes title.
     * Example: 'Opening Doors' will become 'S4E14: Opening Doors'
-* **TV Shows Recently Added: Append Show Title to episode:** Same as above, but for the video node _Recently Added_
-* **TV Shows On Deck: Append season- and episode-number:** Same as above, but for the video node _Recently Added_
+* **Recently Added: Append Show Title to episode:** Same as above, but for the video node _Recently Added_
+* **On Deck: Append season- and episode-number:** Same as above, but for the video node _Recently Added_
 
 ### Advanced
 
