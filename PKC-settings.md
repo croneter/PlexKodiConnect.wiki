@@ -104,7 +104,7 @@ Tweaks for PKC video nodes for TV Shows:
 * **On Deck: Append season- and episode-number:** In the PKC video node _On Deck_, the season number and episode number is added to the episodes title.
     * Example: 'Opening Doors' will become 'S4E14: Opening Doors'
 * **Recently Added: Append Show Title to episode:** Same as above, but for the video node _Recently Added_
-* **On Deck: Append season- and episode-number:** Same as above, but for the video node _Recently Added_
+* **Recently Added: Append season- and episode-number:** Same as above, but for the video node _Recently Added_
 
 ### Advanced
 
