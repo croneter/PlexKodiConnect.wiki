@@ -101,6 +101,8 @@ Kodi will show up as a Plex device on other Plex devices. You can use e.g. your 
     * Example: 'Opening Doors' will become 'Desperate Housewives: Opening Doors'
 * **TV Shows On Deck: Append season- and episode-number:** In the PKC video node _On Deck_, the season number and episode number is added to the episodes title.
     * Example: 'Opening Doors' will become 'S4E14: Opening Doors'
+* **TV Shows Recently Added: Append Show Title to episode:** Same as above, but for the video node _Recently Added_
+* **TV Shows On Deck: Append season- and episode-number:** Same as above, but for the video node _Recently Added_
 
 ### Advanced
 
