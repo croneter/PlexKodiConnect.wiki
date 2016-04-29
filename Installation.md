@@ -21,7 +21,20 @@ I personally use a Raspberry Pi 2 that works flawless with 25 artwork and 5 down
 * PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly.
 * PKC is not and never will be compatible to Kodi **MySQL databases**
 
-### How to install
+### Installation from Repository (recommended)
+
+This method allows an easier installation and - above all - automatic updates. 
+
+1. Download the PlexKodiConnect Repository for Kodi from here [ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect.zip)
+2. Follow this [guideline to install the file you just downloaded from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)
+3. In Helix: Navigate to Add-ons > Get Add-ons > PlexKodiConnect Addons. In Isengard or higher: Add-ons > Install from repository > PlexKodiConnect Addons.
+The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on PKC repository and select "Force Refresh"
+4. Install PKC by entering the PlexKodiConnect repo and selecting Video Add-ons > PlexKodiConnect.
+5. Configure PKC: see below
+
+## Manual Installation (not recommended)
+
+You will **not** receive automatic updates of PlexKodiConnect.
 
 1. Download the following Kodi plugin ZIP files and put them somewhere where you can access them from Kodi:
     * [plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies/releases)
