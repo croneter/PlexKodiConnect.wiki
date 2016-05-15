@@ -54,7 +54,7 @@ All changes in this section require you to restart Kodi.
     * Especially useful if you're using Kodi for Android: Android will frequently put Kodi into a special "sleep" that won't otherwise be registered
 * **Download additional art from FanArtTV:** PKC can download additional or missing art like posters, banners, CD/DVD covers from [FanArt.tv](https://fanart.tv/)
     * Activating this option will slow your synchronisation speed!
-    * Download speed seems to depend heavily on the exact point of time. It's not a good idea to do an initial full sync on a Saturday evenening, for example
+    * Download speed seems to depend heavily on the exact point of time. It's not a good idea to do an initial full sync on a Saturday evening, for example
     * If your sync is really slow, consider deactivating this option. Instead, you can use another Kodi plugin offering the same functionality: [Artwork Downloader](http://kodi.wiki/view/Add-on:Artwork_Downloader)
 * **Enable Music library:** PKC will not start or stop to sync Plex music to Kodi.
 * **Playback mode:** This determines the type of playback used for your files. Changing mode requires a complete Kodi database reset. Only pick **Native (direct paths)** if you know what you are doing! See [Direct Paths](Direct-Paths) for more information
@@ -111,6 +111,7 @@ Tweaks for PKC video nodes for TV Shows:
     * Example: 'Opening Doors' will become 'S4E14: Opening Doors'
 * **Recently Added: Append Show Title to episode:** Same as above, but for the video node _Recently Added_
 * **Recently Added: Append season- and episode-number:** Same as above, but for the video node _Recently Added_
+* **Recently Added: Also show already watched episodes:** Choose whether or not to display recently downloaded episodes that you have already watched
 
 ### Advanced
 
