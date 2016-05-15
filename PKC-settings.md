@@ -50,6 +50,12 @@ All changes in this section require you to restart Kodi.
     * If you experience missing artwork or even missing metadata on Kodi, you have to raise this time limit
 * **Do a full library sync every x minutes:** By default, PKC starts an incremential full library sync every 30 minutes (except if you're playing a video). This usually takes only a couple of seconds and picks up on changes that the PMS did not communicate using background sync. 
     * If you worry about putting too much strain on your PMS, raise this time limit
+* **Sync when screensaver is deactivated:** Triggers a library scan if the Kodi/PKC wake up from screensaver. This will pick-up any Plex items that were added/changed and hence missed by PKC when Kodi/PKC was asleep.
+    * Especially useful if you're using Kodi for Android: Android will frequently put Kodi into a special "sleep" that won't otherwise be registered
+* **Download additional art from FanArtTV:** PKC can download additional or missing art like posters, banners, CD/DVD covers from [FanArt.tv](https://fanart.tv/)
+    * Activating this option will slow your synchronisation speed!
+    * Download speed seems to depend heavily on the exact point of time. It's not a good idea to do an initial full sync on a Saturday evenening, for example
+    * If your sync is really slow, consider deactivating this option. Instead, you can use another Kodi plugin offering the same functionality: [Artwork Downloader](http://kodi.wiki/view/Add-on:Artwork_Downloader)
 * **Enable Music library:** PKC will not start or stop to sync Plex music to Kodi.
 * **Playback mode:** This determines the type of playback used for your files. Changing mode requires a complete Kodi database reset. Only pick **Native (direct paths)** if you know what you are doing! See [Direct Paths](Direct-Paths) for more information
     * _**Add-on** (default)_: This playback mode is controlled by the add-on. You can Direct Play, Direct Stream, Transcode and use the Plex trailers. This is the only mode that will allow for remote playback outside your LAN
