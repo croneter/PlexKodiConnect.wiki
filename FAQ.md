@@ -27,5 +27,5 @@ Any Kodi skin you want. It is advisable to use one where you can customize homes
 **How can I open the movie/episode information screen in a Kodi widget instead of starting playback immediately?**
 Some skins have added an OnInfo action - depending on the skin you may be able to press info to view the movie details. However, the click action for widgets is always set to play the item (this is a Kodi limitation).
 
-**It takes a couple of seconds till my media plays. How can I speed up playback?**
+**It takes a couple of seconds till my media plays. How can I speed up playback?**  
 Use [direct paths](https://github.com/croneter/PlexKodiConnect/wiki/Direct-Paths).
