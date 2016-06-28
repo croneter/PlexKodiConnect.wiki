@@ -42,8 +42,12 @@ You will **not** receive automatic updates of PlexKodiConnect.
     * [plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies/releases)
     * [plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows/releases)
     * The main plugin [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
-2. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
-3. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
+2. Open each ZIP file you downloaded and make sure that the folders they contain are named exactly like this:
+    * plugin.video.plexkodiconnect.movies
+    * plugin.video.plexkodiconnect.tvshows
+    * plugin.video.plexkodiconnect
+3. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
+4. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
 ### How to configure PKC on the first run
 
