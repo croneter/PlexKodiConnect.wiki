@@ -19,6 +19,7 @@ I personally use a Raspberry Pi 2 that works flawless with 25 artwork and 5 down
 
 * It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**.
 * PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly.
+* Don't use PKC together with Emby for Kodi.
 * PKC is not and never will be compatible to Kodi **MySQL databases**
 
 ### Installation from Repository (recommended)
