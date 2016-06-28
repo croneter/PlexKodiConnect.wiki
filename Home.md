@@ -13,7 +13,7 @@ This allows you to use all the native functionalities of Kodi while using your P
 ### Important links
 
 * [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
-* [How to report a problem/bug](How-to-Report-A-Bug)
+* How to get help and [how to report a problem/bug](How-to-Report-A-Bug)
 
 
 ### What is currently supported?
