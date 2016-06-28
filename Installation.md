@@ -5,7 +5,7 @@ This software is yet under development. It's probable that you will need to full
 ### Requirements
 
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
-* [Kodi](https://kodi.tv/) or a derivative like [Openelec](http://openelec.tv/) for the Raspberry Pi
+* [Kodi](https://kodi.tv/) or a derivative like [LibreELEC](https://libreelec.tv/) for the Raspberry Pi
 
 ### Use of Low-Power/Low-CPU devices (Raspberry Pi, CuBox)
 
