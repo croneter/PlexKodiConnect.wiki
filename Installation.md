@@ -34,6 +34,8 @@ The listing might not appear at first. Simply press "c" on your keyboard or open
 4. Install PKC by entering the PlexKodiConnect repo and selecting Video Add-ons > PlexKodiConnect.
 5. Configure PKC: keep reading and see below!!
 
+Why is PKC not "officially" available via the standard Kodi repository? PKC messes with your Kodi databases, something the Kodi devs don't want to support. 
+
 ### Manual Installation (not recommended)
 
 You will **not** receive automatic updates of PlexKodiConnect.
