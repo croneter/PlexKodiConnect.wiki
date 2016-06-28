@@ -1,5 +1,7 @@
 Kodi can be much more customized than Plex. A key element when using PKC are [Video Nodes](http://kodi.wiki/view/Video_nodes). PKC automatically sets up video nodes for each of your libraries that you can use to access your media more conveniently. 
 
+If your Plex media libraries are jumpled and mixed together, this is what you need to do!
+
 ### Customize your homescreen
 
 1. The default Kodi skin Confluence does not support customized homescreen shortcuts. You will first need to install a skin that does. Follow [this Kodi tutorial](http://kodi.wiki/view/HOW-TO:Change_skins). I personally like Titan or Aeon Nox. The sky is the limit
