@@ -32,7 +32,7 @@ This method allows an easier installation and - above all - automatic updates.
 3. Navigate to Add-ons > Install from repository > PlexKodiConnect Addons.
 The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on PKC repository and select "Force Refresh"
 4. Install PKC by entering the PlexKodiConnect repo and selecting Video Add-ons > PlexKodiConnect.
-5. Configure PKC: see below
+5. Configure PKC: keep reading and see below!!
 
 ## Manual Installation (not recommended)
 
