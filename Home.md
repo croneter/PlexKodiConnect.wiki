@@ -1,6 +1,6 @@
 # Welcome to PlexKodiConnect (PKC)
 
-**With PKC, you can combine the best frontend media client Kodi with the best multimedia backend server: Plex**
+**Combine the best frontend media client Kodi with the best multimedia backend server: Plex**
 
 This allows you to use all the native functionalities of Kodi while using your Plex server to manage your media. It's the best of both world and you will see a great boost in performance while using Kodi. You will experience ultra smooth navigation, beautiful UIs and be able to playback any file under the sun. So let's get started!
 
