@@ -1,4 +1,4 @@
-### How to configure PKC on the first run
+# How to configure PKC on the first run
 
 You may change any of these settings later. However, it might be necessary to resync your entire Plex library.
 
