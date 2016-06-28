@@ -1,6 +1,6 @@
 # How to get started
 
-This software is yet under development. It's probable that you will need to fully resync and reset your setup because of a PKC update.
+This software is yet under development. It's probable that you will need to fully resync and reset your setup because of a  future PKC update.
 
 ### Requirements
 
