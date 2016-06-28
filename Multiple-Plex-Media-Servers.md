@@ -1,4 +1,4 @@
-PKC can only connect to one Plex Media Server (PMS) at any point of time. Due to the way PKC works, it does not make sense to be connected to several simultaneously. How should PKC decide whether *How I Met Your Mother S02E03* should be marked as played on your PMS number 1 or PMS number 2?
+PKC can only connect to one Plex Media Server (PMS) at any point of time. Due to the way PKC works, it does not make sense to be connected to several simultaneously. How should PKC decide whether *How I Met Your Mother S02E03* should be marked as played on your PMS number 1 or your PMS number 2, or even your friend's PMS?
 
 However, there is a solution. 
 
