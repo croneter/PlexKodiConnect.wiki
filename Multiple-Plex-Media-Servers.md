@@ -2,7 +2,7 @@ PKC can only connect to one Plex Media Server (PMS) at any point of time. Due to
 
 However, there is a solution. 
 
-### Setup a dedicated PMS per Kodi profile
+### Setup a dedicated Kodi Profile per PMS
 
 * Setup a dedicated Kodi profile for each PMS you want to connect. Follow [this Kodi guide](http://kodi.wiki/view/Profiles) to setup new profiles.
 * Simply choose another Plex Media Server on each profile once PKC asks you to. Or switch the PMS in the [PKC settings](PKC-settings#connection). 
