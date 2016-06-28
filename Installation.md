@@ -56,10 +56,12 @@ You may change any of these settings later. However, it might be necessary to re
 1. PKC first prompts you to log into plex.tv. This is mandatory if you have several Plex users, otherwise you can skip. If PKC needs credentials to connect to your PMS, it will automatically take you back to log into plex.tv
 2. PKC lists all Plex servers that it could find in the local LAN and remote PMS outside your LAN (if you signed in to plex.tv). Pick yours. If your PMS is not listed, you may cancel. PKC will then take you to the settings where you can enter your PMS' IP address manually
 3. PKC will ask you whether you want to use **Addon (Default)** or **Native (direct paths)**. See [Direct Paths](Direct-Paths) for further information and how to set it up. If you are unsure, pick Addon (Default)!
-4. PKC will ask whether you would like to disable Plex Music. If you choose Yes, no music at all will be synched to Kodi. If you choose Plex Music, be aware that Kodi treats music differently and that there are [still some issues](https://github.com/croneter/PlexKodiConnect/issues?utf8=%E2%9C%93&q=is%3Aissue%20music)
-5. PKC will then take you to the settings, if you want to make additional changes. In that case, you will need to restart Kodi.
-6. If you have several Plex users, PKC will ask you to pick one.
-6. Once you have successfully authenticated, the initial sync will start. Be patient, this can take a long time depending on the size of your library, the power of your PMS server and your network speed.
+4. PKC will ask whether you would like to disable Plex Music. If you choose Yes, no music at all will be synched to Kodi. If you choose to enable Plex Music, be aware that Kodi treats music differently and that there are [still some PKC issues](https://github.com/croneter/PlexKodiConnect/issues?utf8=%E2%9C%93&q=is%3Aissue%20music)
+5. PKC will ask you whether you would like to download additional fanart from [Fanart.tv](https://fanart.tv) like CD art and banners (stuff Plex does not have). Be aware that enabling this will increase sync duration. Alternatively, you can use the Kodi plugin [Artwork Downloader](kodi.wiki/view/Add-on:Artwork_Downloader).
+6. PKC will then take you to the settings, if you want to make additional changes. In that case, you will need to restart Kodi manually.
+7. Kodi will restart to apply the changes.
+8. If you have several Plex users, PKC will ask you to pick one.
+9. Once you have successfully authenticated, the initial sync will start. Be patient, this can take a long time depending on the size of your library, the power of your PMS server and your network speed.
 
 ### Further tweaking and settings
 
