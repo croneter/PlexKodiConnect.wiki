@@ -26,7 +26,8 @@ I personally use a Raspberry Pi 2 that works flawless with 25 artwork and 5 down
 
 This method allows an easier installation and - above all - automatic updates. 
 
-1. Download the PlexKodiConnect Repository for Kodi from here   [ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
+1. Download the PlexKodiConnect Repository for Kodi from here   
+[ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
 2. Follow this [guideline to install the file you just downloaded from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)
 3. In Helix: Navigate to Add-ons > Get Add-ons > PlexKodiConnect Addons. In Isengard or higher: Add-ons > Install from repository > PlexKodiConnect Addons.
 The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on PKC repository and select "Force Refresh"
