@@ -49,6 +49,6 @@ You will **not** receive automatic updates of PlexKodiConnect.
 3. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
 4. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
-### Continue to Configure PKC
+### [Configure your PKC!](Configure-PKC-on-the-First-Run)
 
-It is **important to customize** your PKC setup. See [How to configure PKC on the first run](Configure-PKC-on-the-First-Run) how you can get started.
+It is **important to customize** your PKC setup so that it works like you want it to. See [how to configure PKC on the first run](Configure-PKC-on-the-First-Run) to get you started.
