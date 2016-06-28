@@ -8,5 +8,6 @@
 * [Direct Play](Direct-Play)
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
 * [Multiple users](Several-Plex-Users)
+* [Multiple Plex Media Servers](Multiple-Plex-Media-Servers)
 * [FAQ](faq)
 * [Report a Bug](How-to-Report-A-Bug)
