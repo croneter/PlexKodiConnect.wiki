@@ -1,5 +1,6 @@
 ### [Home](https://github.com/croneter/PlexKodiConnect/wiki)
 * [Installation](Installation)
+* [Configure PKC on first run](Configure-PKC-on-the-First-Run)
 * [PKC Settings](PKC-settings)
 
 ### Additional info
