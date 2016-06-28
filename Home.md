@@ -21,6 +21,7 @@ This allows you to use all the native functionalities of Kodi while using your P
 Currently these features are working:
 * Movies and Home Videos
 * TV Shows
+* Pictures and Photos
 * [Plex Watch Later / Plex It!](https://support.plex.tv/hc/en-us/sections/200211783-Plex-It-)
 * Full sync at first run, then periodic delta syncs every 60min (customizable)
 * Instant watched state/resume status sync: This is a 2-way synchronisation. Any watched state or resume status will be instantly (within seconds) reflected to or from Kodi and the server
