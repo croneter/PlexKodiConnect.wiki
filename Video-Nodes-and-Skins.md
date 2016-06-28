@@ -1,8 +1,9 @@
 **Your Plex media libraries are mixed together? Your home videos are movies?**
 
-Kodi can be much more customized than Plex. A key element when using PKC are [Video Nodes](http://kodi.wiki/view/Video_nodes). PKC automatically sets up video nodes for each of your libraries that you can use to access your media more conveniently. 
+This is what you need to do to separate your Plex libraries if they are mixed together. Kodi does not support several e.g. movies sections natively.
 
-This is what you need to do if your Plex libraries are mixed together. Kodi natively does not support several e.g. movies sections.
+Kodi can be much more customized than Plex. A key element when using PKC are [Video Nodes](http://kodi.wiki/view/Video_nodes). PKC automatically sets up video nodes for each of your libraries that you can use to access your media more conveniently and especially separate your Plex libraries again.
+
 
 ### Customize your homescreen
 
