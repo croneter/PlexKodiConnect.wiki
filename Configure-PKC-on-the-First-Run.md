@@ -17,4 +17,5 @@ You may change any of these settings later. However, it might be necessary to re
 Be sure to check out the following:
 * [Kodi skins and Plex libraries](Video-Nodes-and-Skins); split your Plex libraries apart if they are jumbled together.
 * Check [how to use several Plex users](Several-Plex-Users)
+* Check [how to connect to several Plex Media Servers](Multiple-Plex-Media-Servers) almost simultaneously
 * [PKC Settings](PKC-settings) for an explanation what the settings mean.
