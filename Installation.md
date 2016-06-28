@@ -51,4 +51,4 @@ You will **not** receive automatic updates of PlexKodiConnect.
 
 ### Continue to Configure PKC
 
-It is **important to customize** your PKC setup. See (How to configure PKC on the first run)[Configure-PKC-on-the-First-Run] how you can get started.
+It is **important to customize** your PKC setup. See [How to configure PKC on the first run](Configure-PKC-on-the-First-Run) how you can get started.
