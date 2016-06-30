@@ -12,7 +12,7 @@ You may change any of these settings later. However, it might be necessary to re
 8. If you have several **Plex users**, PKC will ask you to pick one. See [how to set PKC for several users](Several-Plex-Users).
 9. Once you have successfully authenticated, the initial sync will start. Be patient, this can take a long time depending on the size of your library, the power of your PMS server and your network speed.
 
-### Deactivate frequent PMS updates
+### Deactivate frequent updates
 Every time your Plex Media Server changes a media item, this item needs to be re-synced by PKC to Kodi. You probably don't want to re-sync your entire media daily, hence:
 1. Go to your [Plex Media Server settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library)
 2. Deactivate the following setting: `Update my library periodically` 
