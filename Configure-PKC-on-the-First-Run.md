@@ -14,6 +14,7 @@ You may change any of these settings later. However, it might be necessary to re
 
 ### Deactivate frequent updates
 Every time your Plex Media Server changes a media item, this item needs to be re-synced by PKC to Kodi. You probably don't want to re-sync your entire media daily, hence:
+
 1. Go to your [Plex Media Server settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library)
 2. Deactivate the following setting: `Update my library periodically` 
 
