@@ -12,6 +12,9 @@ Try setting up PKC with [Direct Paths](Direct-Paths) and try again
 **PKC and Kodi show all my different movie libraries jumbled together!**  
 Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
 
+**When I startup Kodi, PKC starts to sync many items from my Plex Media Server**   
+This is caused by your PMS scanning and changing your media often. Go to your [PMS settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library). Deactivate `Update my library periodically.
+
 **Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?**  
 No, never. PKC is not and never will be compatible to a MySQL Kodi setup. In fact, PKC in junction with Plex is solving the problem MySQL tries to solve.
 
@@ -30,5 +33,5 @@ Some skins have added an OnInfo action - depending on the skin you may be able t
 **It takes a couple of seconds till my media starts playing. How can I speed up playback?**  
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
 
-**If I download additional subtitles in Kodi, they are not saved to my media folder**
+**If I download additional subtitles in Kodi, they are not saved to my media folder**   
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
