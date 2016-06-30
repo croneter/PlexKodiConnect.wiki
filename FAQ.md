@@ -13,7 +13,7 @@ Try setting up PKC with [Direct Paths](Direct-Paths) and try again
 Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
 
 **When I startup Kodi, PKC starts to sync many items from my Plex Media Server**   
-This is caused by your PMS scanning and changing your media often. Go to your [PMS settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library). Deactivate `Update my library periodically.
+This is caused by your PMS scanning and changing your media often. Go to your [PMS settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library). Deactivate `Update my library periodically`.
 
 **Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?**  
 No, never. PKC is not and never will be compatible to a MySQL Kodi setup. In fact, PKC in junction with Plex is solving the problem MySQL tries to solve.
