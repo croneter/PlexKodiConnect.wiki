@@ -35,3 +35,8 @@ Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
 
 **If I download additional subtitles in Kodi, they are not saved to my media folder**   
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
+
+**Is it possible for PKC to *NOT* sync my Plex media to Kodi?**   
+No. This syncing is precisely the reason why PKC is fast, stable and compatible with any skin and Kodi plugin. You may have two options: 
+* Deactivate the automatic syncing of art, maybe that's enough for you. Go to the [PKC settings, Sync options](PKC-settings#sync-options), and deactivate `Force artwork caching`
+* Use PlexBMC if you don't want to sync at all
