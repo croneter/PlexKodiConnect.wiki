@@ -18,7 +18,7 @@ This allows you to use all the native functionalities of Kodi while using your P
 
 ### Languages
 
-PKC supports the following languages (just set the Kodi language accordingly):
+PKC supports the following languages (just set the [Kodi language accordingly](http://kodi.wiki/view/Settings/Appearance#International)):
 * English
 * German
 
