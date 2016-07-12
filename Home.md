@@ -16,6 +16,11 @@ This allows you to use all the native functionalities of Kodi while using your P
 * [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * How to get help and [how to report a problem/bug](How-to-Report-A-Bug)
 
+### Languages
+
+PKC supports the following languages (just set the Kodi language accordingly):
+* English
+* German
 
 ### What is currently supported?
 
