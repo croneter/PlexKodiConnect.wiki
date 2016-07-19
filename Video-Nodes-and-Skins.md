@@ -5,7 +5,7 @@ This is what you need to do to separate your Plex libraries if they are mixed to
 Kodi can be much more customized than Plex. A key element when using PKC are [Video Nodes](http://kodi.wiki/view/Video_nodes). PKC automatically sets up video nodes for each of your libraries that you can use to access your media more conveniently and especially separate your Plex libraries again.
 
 [[/images/Screenshot00.png]]
-Example how a Kodi homescreen could look like using Titan and Plex video nodes widgets
+Example how a Kodi homescreen could look like using Titan and Plex video nodes widgets. Notice the `On Deck` and `Recently Added`!
 
 ### Customize your homescreen
 
