@@ -5,7 +5,7 @@
 This allows you to use all the native functionalities of Kodi while using your Plex server to manage your media. It's the best of both world and you will see a great boost in performance while using Kodi. You will experience ultra smooth navigation, beautiful UIs and be able to playback any file under the sun. So let's get started!
 
 * How to get started: [Installation of PKC](Installation), and then you should [configure PKC on the first run](Configure-PKC-on-the-First-Run)
-* Customize your Kodi homescreen and [break up your Plex libraries](Video-Nodes-and-Skins)
+* [Customize your Kodi homescreen and break up your Plex libraries](Video-Nodes-and-Skins)
 * Setup Kodi for [several users](Several-Plex-Users)
 * Setup Kodi for [several Plex Media Servers](Multiple-Plex-Media-Servers)
 * Do check the [Frequently Asked Questions (FAQ)](faq) to optimize your setup!
