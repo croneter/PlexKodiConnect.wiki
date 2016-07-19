@@ -5,7 +5,7 @@
 PKC allows you to use all the native functionalities of Kodi while using your Plex server to manage your media. It's the best of both worlds. 
 * Ultra smooth navigation (no delays for loading art)
 * Beautiful, highly customizable user interfaces using any Kodi skin you want
-* Play any file under the sun, including True HD
+* Play any file under the sun, including 4k and True HD
 * Automatically and instantly update your play status with Plex just like any other Plex client
 
 So let's get started!
