@@ -16,5 +16,5 @@ Then pick the correct Plex library, e.g.
 `Video Library - Movies (with a Plex icon) - Movies` 
 3. For **widgets and submenus**, several additional views are available per Plex library, like `On deck` or `Recently added` (see screenshot above). For most skins, navigate to    
 `Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut`    
-Scroll down to widgets or shortcuts, then    
-`Widget 1 / Select Widget - Video Library - Movies (with a Plex icon) - On Deck`
+Scroll down to widgets (or shortcuts/submenu), then    
+`Widget 1 (or Select Widget or similar) - Video Library - Movies (with a Plex icon) - On Deck`
