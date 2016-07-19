@@ -11,9 +11,9 @@ Example how a Kodi homescreen could look like using Titan and Plex video nodes w
 
 1. The default Kodi skin Confluence does not support customized homescreen shortcuts. You will first need to install a skin that does. Follow [this Kodi tutorial](http://kodi.wiki/view/HOW-TO:Change_skins). I personally like Titan or Aeon Nox. The sky is the limit
 2. Now you need to customize the shortcuts on your homescreen. Unfortunately, this is dependant on the skin you are using. For most skins, navigate to:
-```
-Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut
-```
+    ```
+    Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut
+    ```
 When you choose your shortcut, let them point to `Video library - [name of your Plex library] - [name of your Plex library]`. 
 3. Several additional views are available per Plex library, like `On deck` or `Recently added`. You could use them e.g. for Kodi widgets or submenus. On the last step, simply choose your additional view of choice. 
 
