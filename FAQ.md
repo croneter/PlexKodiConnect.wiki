@@ -15,6 +15,10 @@ Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi
 **When I startup Kodi, PKC starts to sync many items from my Plex Media Server**   
 This is caused by your PMS scanning and changing your media often. Go to your [PMS settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library). Deactivate `Update my library periodically`.
 
+**PKC's initial sync is very slow. Can I speed it up?**
+Unfortunately, no. You can, however, copy a 'finished' PKC from e.g. a faster Kodi machine to a slower one. Simply make a backup [with this Kodi plugin](http://kodi.wiki/view/Add-on:Backup) and import it on the new machine using the same plugin.    
+Make sure to `Generate a new unique device Id` in the [PKC Settings - Advanced](PKC-settings#advanced) on the cloned machine!
+
 **Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?**  
 No, never. PKC is not and never will be compatible to a MySQL Kodi setup. In fact, PKC in junction with Plex is solving the problem MySQL tries to solve.
 
