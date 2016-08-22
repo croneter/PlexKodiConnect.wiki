@@ -6,6 +6,9 @@ Deactivate the Kodi plugin 'Video Extras'
 **My Raspberry Pi (or other low-powered device) crashes!**  
 Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
 
+**My device still crashes on the initial sync! (e.g. WeTek)**    
+Kodi sometimes still has memory management issues. Try to disable `Force artwork caching` in the [PKC settings](PKC-settings#sync-options)
+
 **My Kodi addon/plugin XYZ does not work!**  
 Try setting up PKC with [Direct Paths](Direct-Paths) and try again
 
