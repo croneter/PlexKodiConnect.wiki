@@ -31,7 +31,7 @@ If you are unsure, choose Addon Paths!
 
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
 
-* Move your Plex library from your old local path like `C:\Users\Dude\Documents\Movies` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
+* You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
 
 * On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
 ```
