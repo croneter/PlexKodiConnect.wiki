@@ -90,7 +90,7 @@ smb://myNas/movies/Action
 smb://myNas/movies/Cartoons
 ```
 
-* You will probably need **credentials to connect** to your network share, a username and password. Go to Connection in the [settings](PKC-settings#connection), then `Enter network credentials`.
+* You will probably need **credentials to connect** to your network share, a username and password. Go to Connection in the [PKC settings](PKC-settings#connection), then `Enter network credentials`. Beware:
     * Mind that everything is case sensitive.
     * Use only your server's hostname or IP **without** any paths, so e.g. `MyNas` and **not** `MyNas/movies`
     * Alternatively, use Kodi to navigate directly to your new smb share. Kodi will automatically ask you for credentials and you will see immediately whether you can connect. 
