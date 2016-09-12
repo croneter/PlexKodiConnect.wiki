@@ -90,7 +90,10 @@ smb://myNas/movies/Action
 smb://myNas/movies/Cartoons
 ```
 
-* You will probably need **credentials to connect** to your network share, a username and password. Go to Connection in the [settings](PKC-settings#connection), then **Enter network credentials**. Mind that everything is case sensitive and to use only your server's hostname or IP **without** the paths, so e.g. `MyNas` and **not** `MyNas/movies`
+* You will probably need **credentials to connect** to your network share, a username and password. Go to Connection in the [settings](PKC-settings#connection), then `Enter network credentials`.
+    * Mind that everything is case sensitive.
+    * Use only your server's hostname or IP **without** any paths, so e.g. `MyNas` and **not** `MyNas/movies`
+    * Alternatively, use Kodi to navigate directly to your new smb share. Kodi will automatically ask you for credentials and you will see immediately whether you can connect. 
 
 * Once your Plex libraries point to smb paths, choose **Native (direct paths)** as playback method in the [settings](PKC-settings#sync-options) under Sync Options
 
