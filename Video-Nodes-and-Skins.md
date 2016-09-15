@@ -15,7 +15,7 @@ Example how a Kodi homescreen could look like using Titan and Plex video nodes w
 Then pick the correct Plex library, e.g.    
 `Video Library - Movies (with a Plex icon) - Movies`    
 or sometimes also    
-`Video Library - Video Add-On - PlexKodiConnect - ...`    
+`Video Library - Video Add-On - PlexKodiConnect - Movies`    
 You don't need to do this step if you only have one Plex library.
 3. For **Plex-like widgets and submenus**, several additional views are available per Plex library, like `On deck` or `Recently added` (see screenshot above). For most skins, navigate to    
 `Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut`    
