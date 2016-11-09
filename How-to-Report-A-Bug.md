@@ -1,4 +1,4 @@
-**Having Problems? Then thanks for your log files!**
+<span style="color:red">Delete your Plex tokens in the log file!</span>.
 
 ### Help yourself
 * Have you checked the [Frequently Asked Questions](faq)? Chances are the solution to your problem is already there
