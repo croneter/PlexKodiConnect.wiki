@@ -26,4 +26,4 @@ If the above did **not** help, first make sure that your bug is yet unheard of:
 
 ### I did not follow the steps above and my Plex token has been published to some forum or Github!
 
-Not good - theoretically anyone could now access your Plex Media Server. Please follow [this Plex advice at the bottom of the page](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token) immediately.
+Not good - theoretically **anyone can now access your Plex Media Server**. Please follow [this Plex advice at the bottom of the page](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token) immediately.
