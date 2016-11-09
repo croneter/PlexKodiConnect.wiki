@@ -1,5 +1,3 @@
-# Do delete Plex tokens in the log file!
-
 ### Help yourself
 * Have you checked the [Frequently Asked Questions](faq)? Chances are the solution to your problem is already there
 * Try to restart Kodi
@@ -10,6 +8,10 @@
 If you're still having problems, let me know. However, without your log files, no-one can help you
 
 ### Report your problem
+
+```diff
+- Delete your Plex tokens (=passwords) in the log file!!
+```
 
 If the above did **not** help, first make sure that your bug is yet unheard of:
 
