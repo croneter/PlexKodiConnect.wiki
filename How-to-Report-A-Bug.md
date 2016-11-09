@@ -1,6 +1,4 @@
-```html
-<font size="1" color="red">Delete your Plex tokens in the log file!</font>
-```
+# Do delete Plex tokens in the log file!
 
 ### Help yourself
 * Have you checked the [Frequently Asked Questions](faq)? Chances are the solution to your problem is already there
