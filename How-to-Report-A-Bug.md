@@ -26,6 +26,6 @@ If the above did **not** help, first make sure that your bug is yet unheard of:
 **No-one can help you without your log files**
 
 
-### I published my Plex token to some forum or Github. Anyone can now access
+### I published my Plex token to some forum or Github. Anyone can now access my Plex Server!
 
 Not good - theoretically **anyone can now access your Plex Media Server**. Please follow [this Plex advice at the bottom of the page](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token) immediately.
