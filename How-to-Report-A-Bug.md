@@ -3,7 +3,7 @@
 * Try to restart Kodi :-)
 * If that did not help, try to reset your PKC Addon and the Kodi database:
     * `Settings -> Advanced -> "Partial or Full Reset of Database and PKC"`. 
-    * Then choose Yes, Yes and No
+    * Then choose Yes (to reset the Kodi database), Yes (to delete the cached artwork) and No (to not reset all PKC settings)
 
 If you're still having problems, let me know. However, without your log files, no-one can help you
 
