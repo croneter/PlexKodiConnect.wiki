@@ -1,9 +1,9 @@
 ### Help yourself
-* Have you checked the [Frequently Asked Questions](faq)? Chances are the solution to your problem is already there
-* Try to restart Kodi
-* If that did not help, try to completely reset your PKC Addon:
+* Have you checked the [Frequently Asked Questions](faq)? Chances are the solution to your problem is known and has already been solved
+* Try to restart Kodi :-)
+* If that did not help, try to reset your PKC Addon and the Kodi database:
     * `Settings -> Advanced -> "Partial or Full Reset of Database and PKC"`. 
-    * Then choose 3x Yes
+    * Then choose Yes, Yes and No
 
 If you're still having problems, let me know. However, without your log files, no-one can help you
 
