@@ -8,4 +8,4 @@ The Kodi team dislikes the database approach. They won't support any issues caus
 
 On the other hand, [PKC direct play](https://github.com/croneter/PlexKodiConnect/wiki/Direct-Play) theoretically lets you circumvent the Plex Media Server by letting Kodi directly access your media files. In practice, PKC keeps in contact with your PMS constantly. What's the point if you don't get that "Kodi playstate" synced to the PMS so you can continue watching on another device?
 
-The one major aim of PKC is to provide stability and reliability. If you experience any issues, [please open a bug report](https://github.com/croneter/PlexKodiConnect/wiki/How-to-Report-A-Bug).
+**The one major aim of PKC is to provide stability and reliability**. If you experience any issues, [please open a bug report](https://github.com/croneter/PlexKodiConnect/wiki/How-to-Report-A-Bug).
