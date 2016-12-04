@@ -1,1 +1,1 @@
-tbd
+Some people argue that PlexKodiConnect is 'hacky' because it directly accesses and alters the Kodi video and music databases. Read: PKC is 'shady' and might break your stuff 
