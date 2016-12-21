@@ -1,4 +1,4 @@
-Due to the fact that PlexKodiConnect is intrically linked to your Kodi video and music databases, playlists and videonodes, uninstalling PKC completely is a bit more complicated than simply removing the add-on from within Kodi.
+Due to the fact that PlexKodiConnect is tightly linked to your Kodi video and music databases, playlists and videonodes, uninstalling PKC completely is a bit more complicated than simply removing the add-on from within Kodi.
 
 Here the steps to completely remove PKC from your system:
 
