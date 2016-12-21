@@ -13,3 +13,4 @@
 * [Is PKC 'hacky'?](Is-PKC-'hacky'%3F)
 * [FAQ](faq)
 * [Report a Bug](How-to-Report-A-Bug)
+* [How to uninstall PKC]()
