@@ -1,3 +1,5 @@
+Due to the fact that PlexKodiConnect is intrically linked to your Kodi video and music databases, playlists and videonodes, uninstalling PKC completely is a bit more complicated than simply removing the add-on from within Kodi.
+
 Here the steps to completely remove PKC from your system:
 
 1. In Kodi, navigate to Settings, Add-ons then the PlexKodiConnect repository (or All Add-ons). Uninstall all 3 PKC add-ons. 
