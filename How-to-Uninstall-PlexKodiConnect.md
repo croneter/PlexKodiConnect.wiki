@@ -2,6 +2,12 @@ Here the steps to completely remove PKC from your system:
 
 1. In Kodi, navigate to Settings, Add-ons then the PlexKodiConnect repository (or All Add-ons). Uninstall all 3 PKC add-ons. 
 2. Shutdown Kodi and navigate to your [Kodi userdata folder](http://kodi.wiki/view/userdata)
+    * Android: `Android/data/org.xbmc.kodi/files/.kodi/userdata/`
+    * iOS: `/private/var/mobile/Library/Preferences/Kodi/userdata/`
+    * LibreELEC/OpenELEC: `/storage/.kodi/userdata/`
+    * Linux: `~/.kodi/userdata/`
+    * Mac: `/Users/<your_user_name>/Library/Application Support/Kodi/userdata/`
+    * Windows: Start - type `%APPDATA%\kodi\userdata` - press <Enter>
 3. In the userdata folder, navigate to `addon_data`. Delete the folders `plugin.video.plexkodiconnect`, `plugin.video.plexkodiconnect.movies`, `plugin.video.plexkodiconnect.tvshows`, 
 4. In the userdata folder, navigate to `Database`. Delete all files located in that folder
 5. In the userdata folder, navigate to `Playlists`. In each subfolder, delete every file starting with `Plex` (or if you did not have your own playlists, simply delete all subfolders). 
