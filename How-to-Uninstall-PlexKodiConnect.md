@@ -15,4 +15,5 @@ Here the steps to completely remove PKC from your system:
 5. In the userdata folder, navigate to `library`. Delete all files located in that folder
 6. In the userdata folder, navigate to `Playlists`. In each subfolder, delete every file starting with `Plex` (or if you did not have your own playlists, simply delete all subfolders). 
 7. In the userdata folder, navigate to `Thumbnails`. Delete all the subfolders
-8. If you have additional Kodi users/profile in use also connected to PKC/Plex, navigate to `profiles` and then that profiles name. Repeat steps 3 to 7
+8. In the userdata folder, delete `sources.xml`
+9. If you have additional Kodi users/profile in use also connected to PKC/Plex, navigate to `profiles` and then that profiles name. Repeat steps 3 to 8
