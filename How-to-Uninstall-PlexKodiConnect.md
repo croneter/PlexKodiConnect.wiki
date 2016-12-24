@@ -9,7 +9,7 @@ Here the steps to completely remove PKC from your system:
     * LibreELEC/OpenELEC: `/storage/.kodi/userdata/`
     * Linux: `~/.kodi/userdata/`
     * Mac: `/Users/<your_user_name>/Library/Application Support/Kodi/userdata/`
-    * Windows: Start - type `%APPDATA%\kodi\userdata` - press <Enter>
+    * Windows: Start - type `%APPDATA%\kodi\userdata` - press Enter
 3. In the userdata folder, navigate to `addon_data`. Delete the folder `plugin.video.plexkodiconnect`
 4. In the userdata folder, navigate to `Database`. Delete all files located in that folder
 5. In the userdata folder, navigate to `library`. Delete all files located in that folder
