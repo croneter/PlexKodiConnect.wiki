@@ -11,8 +11,8 @@ Here the steps to completely remove PKC from your system:
     * Mac: `/Users/<your_user_name>/Library/Application Support/Kodi/userdata/`
     * Windows: Start - type `%APPDATA%\kodi\userdata` - press Enter
 3. In the userdata folder, navigate to `addon_data`. Delete the folder `plugin.video.plexkodiconnect`
-4. In the userdata folder, navigate to `Database`. Delete all files located in that folder
-5. In the userdata folder, navigate to `library`. Delete all files located in that folder
+4. In the userdata folder, navigate to `Database`. Delete all files and folders located in that folder
+5. In the userdata folder, navigate to `library`. Delete all files and folders located in that folder
 6. In the userdata folder, navigate to `Playlists`. In each subfolder, delete every file starting with `Plex` (or if you did not have your own playlists, simply delete all subfolders). 
 7. In the userdata folder, navigate to `Thumbnails`. Delete all the subfolders
 8. In the userdata folder, delete `sources.xml`
