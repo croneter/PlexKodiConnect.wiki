@@ -1,6 +1,6 @@
 # How to get started
 
-This software is yet under development. It's probable that you will need to fully resync and reset your setup because of a  future PKC update.
+This software is yet under development. It's probable that you will need to fully resync and reset your setup because of a  future PKC update. The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database - **it is thus highly discouraged to make any manual adjustments to your media on the Kodi side, such as setting artwork for movie sets**. Chances are that you will have to reset the Kodi database at some point, losing all your manual changes. 
 
 ### Requirements
 
@@ -10,10 +10,9 @@ This software is yet under development. It's probable that you will need to full
 ### Use of Low-Power/Low-CPU devices (Raspberry Pi, CuBox)
 
 If your low-power device crashes or becomes instable, go to the [PKC settings, Sync Options](PKC-settings#sync-options):
-* Limit artwork cache threads: choose 5
 * Limit download sync threads: choose 1
 
-I personally use a Raspberry Pi 2 that works flawless with 25 artwork and 5 download threads.
+I personally use a Raspberry Pi 3 that works flawless with 5 download threads.
 
 ### Compatibility
 
