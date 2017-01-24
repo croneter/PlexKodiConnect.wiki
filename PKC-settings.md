@@ -99,8 +99,6 @@ Kodi will show up as a Plex device on other Plex devices. You can use e.g. your 
 
 ### Appearance Tweaks
 
-* **Enable server connection message on startup:** This displays the welcome message you see when loading a Kodi profile.
-
 Tweaks for PKC video nodes for TV Shows:
 * **Extend Plex TV Series "On Deck" view to all shows:** Plex has a weird logic to display in-progress TV shows and next-up episodes.
     * **Set to ON (default)**: PKC "fixes" this by showing **all** TV shows that are in progress, even very old ones
