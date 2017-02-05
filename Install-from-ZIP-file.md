@@ -12,3 +12,4 @@
 [[/images/zip06.png]]
 7. A pop-up will tell you that Kodi installed the new repository successfully:
 [[/images/zip07.png]]
+8. [Continue now to install the actuall PlexKodiConnect add-on](Install-PKC-from-PKC-Repo)
