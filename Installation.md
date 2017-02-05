@@ -44,15 +44,9 @@ Some notes on using the beta version:
 
 You will **not** receive automatic updates of PlexKodiConnect.
 
-1. Download the following Kodi plugin ZIP files and put them somewhere where you can access them from Kodi:
-    * [plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies/releases)
-    * [plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows/releases)
-    * The main plugin [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
-2. Open each ZIP file you downloaded and make sure that the folders they contain are named exactly like this:
-    * plugin.video.plexkodiconnect.movies
-    * plugin.video.plexkodiconnect.tvshows
-    * plugin.video.plexkodiconnect
-3. Follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files). Install the main plugin last!
+1. Download the following Kodi plugin ZIP file and put it somewhere where you can access it from Kodi: [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
+2. Open the ZIP file you downloaded and make sure that the folder it contains is renamed to `plugin.video.plexkodiconnect`
+3. Use the modified ZIP file and follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)
 4. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
 ### [Configure your PKC!](Configure-PKC-on-the-First-Run)
