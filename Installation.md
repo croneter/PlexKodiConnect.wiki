@@ -1,31 +1,27 @@
 # How to get started
 
-This software is yet under development. It's probable that you will need to fully resync and reset your setup because of a  future PKC update. The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database - **it is thus highly discouraged to make any manual adjustments to your media on the Kodi side, such as setting artwork for movie sets**. Chances are that you will have to reset the Kodi database at some point, losing all your manual changes. 
+### Important Things to Note
+This software is yet under development. The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database. 
+
+**You are highly discouraged to make any manual adjustments to your media on the Kodi side, such as setting artwork for movie sets**. Chances are that you will have to reset/resync the Kodi database at some point, **losing** all your manual changes. 
 
 ### Requirements
 
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [LibreELEC](https://libreelec.tv/) for the Raspberry Pi
 
-### Use of Low-Power/Low-CPU devices (Raspberry Pi, CuBox)
-
-If your low-power device crashes or becomes instable, go to the [PKC settings, Sync Options](PKC-settings#sync-options):
-* Limit download sync threads: choose 1
-
-I personally use a Raspberry Pi 3 that works flawless with 5 download threads.
-
 ### Compatibility
 
-* It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**.
-* PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly.
-* Don't use PKC together with **Emby for Kodi**.
+* It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**
+* PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
+* Don't use PKC together with **Emby for Kodi**
 * PKC is not and never will be compatible to Kodi **MySQL databases**
 
 ### Installation from Repository (recommended)
 
-This method allows an easier installation and - above all - automatic updates. 
+This method allows for an easier installation and - above all - automatic updates. 
 
-1. Download the PlexKodiConnect Repository for Kodi from here   
+1. Download the PlexKodiConnect Repository for Kodi from here:   
 [ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
 2. Follow this [guideline to install the file you just downloaded from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)
 3. Navigate to Add-ons > Install from repository > PlexKodiConnect Addons.
