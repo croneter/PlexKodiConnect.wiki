@@ -3,9 +3,11 @@
 * [Configure PKC on first run](Configure-PKC-on-the-First-Run)
 * [PKC Settings](PKC-settings)
 
+### For Kodi Beginners
+* [Install from ZIP file](Install-from-ZIP-file)
+
 ### Additional info
 * [Screenshots](Some-PKC-Screenshots)
-* [Install from ZIP file](Install-from-ZIP-file)
 * [Direct Paths](Direct-Paths)
 * [Direct Play](Direct-Play)
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
