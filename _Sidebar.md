@@ -4,7 +4,7 @@
 * [PKC Settings](PKC-settings)
 
 ### For Kodi Beginners
-* [Install Kodi Repo from ZIP file](Install-from-ZIP-file)
+* [Install PKC Repo from ZIP file](Install-from-ZIP-file)
 * [Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
 
 ### Additional info
