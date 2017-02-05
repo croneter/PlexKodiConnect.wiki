@@ -1,5 +1,3 @@
-# How to get started
-
 ### Important Things to Note
 This software is yet under development. The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database. 
 
