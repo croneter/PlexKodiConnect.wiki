@@ -5,6 +5,7 @@
 
 ### Additional info
 * [Screenshots](Some-PKC-Screenshots)
+* [Install from ZIP file](Install-from-ZIP-file)
 * [Direct Paths](Direct-Paths)
 * [Direct Play](Direct-Play)
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
