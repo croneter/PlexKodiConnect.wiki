@@ -21,7 +21,7 @@ This software is yet under development. The idea of PKC is that you make all cha
 
 This method allows for an easier installation and - above all - automatic updates. 
 
-1. Download the PlexKodiConnect Repository for Kodi from here:   
+1. Download the PlexKodiConnect Repository for Kodi by pushing the button below. But the file somewhere you can find it again using Kodi.   
 [ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
 2. Follow this [guideline to install the file you just downloaded from Zip](Install-from-ZIP-file)
 3. Navigate to Add-ons > Install from repository > PlexKodiConnect Addons.
