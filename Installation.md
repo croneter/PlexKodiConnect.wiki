@@ -32,6 +32,7 @@ If you want to help out testing, you can install the PKC beta version from the P
 [![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect_BETA/PlexKodiConnect_BETA/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect_BETA/bin-BETA/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.0.zip)
 
 Some notes on using the beta version:
+* Please report bugs you find [here on Github](How-to-Report-A-Bug)
 * You can only have either the beta version or the regular version installed
 * You can switch between beta and regular by simply uninstalling the one you don't want anymore, then install the other
 * You should not lose any data when switching from regular to beta or from beta back to the regular version (PKC sync stuff, media, metadata, PKC settings)
