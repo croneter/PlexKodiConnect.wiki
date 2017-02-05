@@ -8,5 +8,7 @@ In the following screen, toggle the `Unknown sources`:
 [[/images/zip04.png]]
 Then hit Yes:
 [[/images/zip05.png]]
-Navigate to the folder where you saved your zip file before:
+In the following screen, simply navigate to the folder where you saved your zip file before. Select it and hit OK:
 [[/images/zip06.png]]
+A pop-up will tell you that Kodi installed the new repository successfully:
+[[/images/zip07.png]]
