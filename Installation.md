@@ -23,7 +23,7 @@ This method allows for an easier installation and - above all - automatic update
 
 1. Download the PlexKodiConnect Repository for Kodi from here:   
 [ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
-2. Follow this [guideline to install the file you just downloaded from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)
+2. Follow this [guideline to install the file you just downloaded from Zip](Install-from-ZIP-file)
 3. Navigate to Add-ons > Install from repository > PlexKodiConnect Addons.
 The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on PKC repository and select "Force Refresh"
 4. Install PKC by entering the PlexKodiConnect repo and selecting Video Add-ons > PlexKodiConnect.
@@ -46,7 +46,7 @@ You will **not** receive automatic updates of PlexKodiConnect.
 
 1. Download the following Kodi plugin ZIP file and put it somewhere where you can access it from Kodi: [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
 2. Open the ZIP file you downloaded and make sure that the folder it contains is renamed to `plugin.video.plexkodiconnect`
-3. Use the modified ZIP file and follow this [guideline to install from Zip](http://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files)
+3. Use the modified ZIP file and follow this [guideline to install from Zip](Install-from-ZIP-file)
 4. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
 ### [Configure your PKC!](Configure-PKC-on-the-First-Run)
