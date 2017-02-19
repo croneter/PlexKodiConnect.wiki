@@ -9,15 +9,16 @@ Example how a Kodi homescreen could look like using Titan and Plex video nodes w
 
 ### Customize your homescreen
 
-1. The default Kodi skin Confluence does not support customized homescreen shortcuts. You will first need to install a skin that does. Follow [this Kodi tutorial](http://kodi.wiki/view/HOW-TO:Change_skins). I personally like Titan or Aeon Nox. The sky is the limit
-2. **Only if you want to separate different Plex libraries**: Customize the **shortcuts on your homescreen** (e.g. the `Movies` shortcut highlighted in blue in the top left of the screenshot above). Unfortunately, this is dependant on the skin you are using. For most skins, navigate to:    
+1. In the standard Estuary skin, you can't customize the top level vertical menu on the left. It will always show "movies" and "tv shows". The area you can customize is the top row on the right where you see the icons for genres, years, etc. You can customize that first row to have, for example `Parents`, `Kids` or any Plex library you have. 
+2. If you do want to change to top level navigational menu, you will first need to install a skin that does support this. Follow [this Kodi tutorial](http://kodi.wiki/view/HOW-TO:Change_skins). I personally like Titan or Aeon Nox. The sky is the limit
+3. **Only if you want to separate different Plex libraries**: Customize the **shortcuts on your homescreen** (e.g. the `Movies` shortcut highlighted in blue in the top left of the screenshot above). Unfortunately, this is dependant on the skin you are using. For most skins, navigate to:    
 `Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut`    
 Then pick the correct Plex library, e.g.    
 `Video Library - Movies (with a Plex icon) - Movies`    
 or sometimes also    
 `Video Library - Video Add-On - PlexKodiConnect - Movies`    
 You don't need to do this step if you only have one Plex library.
-3. For **Plex-like widgets and submenus**, several additional views are available per Plex library, like `On deck` or `Recently added` (see screenshot above). For most skins, navigate to    
+4. For **Plex-like widgets and submenus**, several additional views are available per Plex library, like `On deck` or `Recently added` (see screenshot above). For most skins, navigate to    
 `Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut`    
 Scroll down to widgets (or shortcuts/submenu), then    
 `Widget 1 (or Select Widget or similar) - Video Library - Movies (with a Plex icon) - On Deck`
