@@ -6,6 +6,7 @@ In a nutshell, you get the following benefits if you use PKC:
 - Use any Kodi skin, completely customize Kodi's look
 - Browse your media at full speed (cached artwork)
 - Automatically get additional artwork (more than e.g. Plex offers)
+
 PKC replicates your Plex metadata **directly** into the Kodi databases. This requires PKC to do a longer sync on the very first startup. Subsequent startups should be much faster. While Kodi is running, PKC syncs changes almost instantly in the background. 
 
 The official [Plex for Kodi](https://www.plex.tv/apps/computer/kodi/) addon uses Kodi mainly for its playback engine and network access functions, with no use whatever of Kodi's library methods. Thus it works almost as a separate Plex client app, using Kodi functions mainly as a runtime environment. Even the 'look and feel' of its GUI is entirely independent of your normal Kodi skins, which are unused for whatever time you spend 'inside' the "Plex for Kodi" GUI.
