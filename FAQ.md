@@ -1,49 +1,59 @@
 ## Frequently Asked Questions
 
-**Kodi randomly starts to play random items without me doing anything. What's up?**  
+### How is PKC different from the official [Plex for Kodi](https://www.plex.tv/apps/computer/kodi/)?
+In a nutshell, you get the following benefits if you use PKC:
+- Use virtually any other Kodi add-on
+- Use any Kodi skin, completely customize Kodi's look
+- Browse your media at full speed (cached artwork)
+- Automatically get additional artwork (more than e.g. Plex offers)
+PKC replicates your Plex metadata **directly** into the Kodi databases. This requires PKC to do a longer sync on the very first startup. Subsequent startups should be much faster. While Kodi is running, PKC syncs changes almost instantly in the background. 
+
+The official [Plex for Kodi](https://www.plex.tv/apps/computer/kodi/) addon uses Kodi mainly for its playback engine and network access functions, with no use whatever of Kodi's library methods. Thus it works almost as a separate Plex client app, using Kodi functions mainly as a runtime environment. Even the 'look and feel' of its GUI is entirely independent of your normal Kodi skins, which are unused for whatever time you spend 'inside' the "Plex for Kodi" GUI.
+
+###Kodi randomly starts to play random items without me doing anything
 Deactivate the Kodi plugin 'Video Extras'
 
-**My Raspberry Pi (or other low-powered device) crashes!**  
+###My Raspberry Pi (or other low-powered device) crashes
 Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
 
-**My device still crashes on the initial sync! (e.g. WeTek)**    
+###My device still crashes on the initial sync (e.g. WeTek)
 Kodi sometimes still has memory management issues. Try to disable `Force artwork caching` in the [PKC settings](PKC-settings#sync-options)
 
-**My Kodi addon/plugin XYZ does not work!**  
+###My Kodi addon/plugin XYZ does not work
 Try setting up PKC with [Direct Paths](Direct-Paths) and try again
 
-**PKC and Kodi show all my different movie libraries jumbled together!**  
+###PKC and Kodi show all my different movie libraries jumbled together
 Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
 
-**When I startup Kodi, PKC starts to sync many items from my Plex Media Server**   
+###When I startup Kodi, PKC starts to sync many items from my Plex Media Server
 This is caused by your PMS scanning and changing your media often. Go to your [PMS settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library). Deactivate `Update my library periodically`.
 
-**PKC's initial sync is very slow. Can I speed it up?**    
+###PKC's initial sync is very slow
 Unfortunately, no. You can, however, copy a 'finished' PKC from e.g. a faster Kodi machine to a slower one. Simply make a backup [with this Kodi plugin](http://kodi.wiki/view/Add-on:Backup) and import it on the new machine using the same plugin.    
 Make sure to `Generate a new unique device Id` in the [PKC Settings - Advanced](PKC-settings#advanced) on the cloned machine!
 
-**Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?**  
+###Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?
 No, never. PKC is not and never will be compatible to a MySQL Kodi setup. In fact, PKC in junction with Plex is solving the problem MySQL tries to solve.
 
-**Does PKC change anything on my Plex Media Server?**  
+###Does PKC change anything on my Plex Media Server?
 No, PKC never changes anything on your PMS.
 
-**What can I do if my 'Web server failed to start'?**  
+###What can I do if my 'Web server failed to start'?
 You have another service running on the same port on your machine, effectively blocking it. Follow [these steps](http://kodi.wiki/view/Settings/Services#Webserver) to set the Kodi web server to another port. 
 
-**What Kodi skin can I use?**  
+###What Kodi skin can I use?
 Any Kodi skin you want. It is advisable to use one where you can customize homescreen shortcuts to point to video nodes, however, see [Video Nodes and Skins](Video-Nodes-and-Skins)
 
-**How can I open the movie/episode information screen in a Kodi widget instead of starting playback immediately?**  
+###How can I open the movie/episode information screen in a Kodi widget instead of starting playback immediately?
 Some skins have added an OnInfo action - depending on the skin you may be able to press info to view the movie details. However, the click action for widgets is always set to play the item (this is a Kodi limitation).
 
-**It takes a couple of seconds till my media starts playing. How can I speed up playback?**  
+###It takes a couple of seconds till my media starts playing
+Use [direct paths](Direct-Paths) or [direct play](Direct-Play) to speed up the startup of Kodi playback.
+
+###If I download additional subtitles in Kodi, they are not saved to my media folder
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
 
-**If I download additional subtitles in Kodi, they are not saved to my media folder**   
-Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
-
-**Is it possible for PKC to *NOT* sync my Plex media to Kodi?**   
+###Is it possible for PKC to *NOT* sync my Plex media to Kodi?
 No. This syncing is precisely the reason why PKC is fast, stable and compatible with any skin and Kodi plugin. You may have two options: 
 * Deactivate the automatic syncing of art, maybe that's enough for you. Go to the [PKC settings, Sync options](PKC-settings#sync-options), and deactivate `Force artwork caching`
 * Use [PlexBMC](http://kodi.wiki/view/Add-on:PleXBMC) if you don't want to sync at all
