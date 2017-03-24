@@ -20,7 +20,7 @@ This software is yet under development. The idea of PKC is that you make all cha
 This method allows for an easier installation and - above all - automatic updates. 
 
 1. Download the PlexKodiConnect Repository for Kodi by pushing the button below. But the file somewhere you can find it again using Kodi.   
-[ ![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect/PlexKodiConnect/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
+[![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://dl.bintray.com/croneter/PlexKodiConnect/bin/repository.plexkodiconnect/repository.plexkodiconnect-1.0.0.zip)
 2. Follow this [guideline to install the file you just downloaded in Kodi](Install-from-ZIP-file)
 3. Install the PlexKodiConnect Video Add-On from the new PlexKodiConnect Repository you just installed. See here for a [detailed walk-through](Install-PKC-from-PKC-Repo)
 4. Configure PKC: keep reading and see below!!
@@ -29,7 +29,7 @@ Why is PKC not "officially" available via the standard Kodi repository? PKC mess
 
 ### Beta version
 If you want to help out testing, you can install the PKC beta version from the PKC beta repository. Get it here:    
-[![Download](https://api.bintray.com/packages/croneter/PlexKodiConnect_BETA/PlexKodiConnect_BETA/images/download.svg) ](https://dl.bintray.com/croneter/PlexKodiConnect_BETA/bin-BETA/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.0.zip)
+[![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat)
 
 Some notes on using the beta version:
 * Please report bugs you find [here on Github](How-to-Report-A-Bug)
