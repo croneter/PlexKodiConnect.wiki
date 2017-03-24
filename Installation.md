@@ -29,7 +29,7 @@ Why is PKC not "officially" available via the standard Kodi repository? PKC mess
 
 ### Beta version
 If you want to help out testing, you can install the PKC beta version from the PKC beta repository. Get it here:    
-[![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat)
+[![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat) ](https://dl.bintray.com/croneter/PlexKodiConnect_BETA/bin-BETA/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.0.zip)
 
 Some notes on using the beta version:
 * Please report bugs you find [here on Github](How-to-Report-A-Bug)
