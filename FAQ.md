@@ -53,7 +53,7 @@ Some skins have added an OnInfo action - depending on the skin you may be able t
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play) to speed up the startup of Kodi playback.
 
 ### If I download additional subtitles in Kodi, they are not saved to my media folder
-Use [direct paths](Direct-Paths) or [direct play](Direct-Play).
+Use [direct paths](Direct-Paths) or [direct play](Direct-Play). Make sure that Kodi has writing rights to the respective folder where the movie is located. 
 
 ### Is it possible for PKC to *NOT* sync my Plex media to Kodi?
 No. This syncing is precisely the reason why PKC is fast, stable and compatible with any skin and Kodi plugin. You may have two options: 
