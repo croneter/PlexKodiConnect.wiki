@@ -55,6 +55,9 @@ Use [direct paths](Direct-Paths) or [direct play](Direct-Play) to speed up the s
 ### If I download additional subtitles in Kodi, they are not saved to my media folder
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play). Make sure that Kodi has writing rights to the respective folder where the movie is located. 
 
+### PKC always plays the first version if several versions/files of a movie or TV show are present
+Use the [Kodi context menu](http://kodi.wiki/view/Basic_controls#Contextual_menu) (might not always be available, depending on the Kodi screen you're currently in), then Plex options, then `Start playback via PMS`. PKC will then ask you which version you want to play. 
+
 ### Is it possible for PKC to *NOT* sync my Plex media to Kodi?
 No. This syncing is precisely the reason why PKC is fast, stable and compatible with any skin and Kodi plugin. You may have two options: 
 * Deactivate the automatic syncing of art, maybe that's enough for you. Go to the [PKC settings, Sync options](PKC-settings#sync-options), and deactivate `Force artwork caching`
