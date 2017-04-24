@@ -21,7 +21,7 @@ If the above did **not** help, first make sure that your bug is yet unheard of:
 4. Don't forget to **delete all references to any of your Plex tokens** by searching for `X-Plex-Token` and replacing the string just after that!! You don't want others to have access to your Plex installation
 5. Open a [new issue on Github](https://github.com/croneter/PlexKodiConnect/issues/new)
     * Describe the problem and be as specific and detailed as possible 
-    * Include your log or the link to your log (that you posted e.g. here: http://xbmclogs.com/)
+    * Include your log or the link to your log (that you posted e.g. here: https://pastebin.com/)
 
 **No-one can help you without your log files**
 
