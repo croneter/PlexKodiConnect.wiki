@@ -55,6 +55,9 @@ Use [direct paths](Direct-Paths) or [direct play](Direct-Play) to speed up the s
 ### If I download additional subtitles in Kodi, they are not saved to my media folder
 Use [direct paths](Direct-Paths) or [direct play](Direct-Play). Make sure that Kodi has writing rights to the respective folder where the movie is located. 
 
+### I cannot edit the [Kodi video nodes](http://kodi.wiki/view/Video_nodes) PKC created
+PKC force-updates its video nodes on every library sync for various reasons. Video nodes created by PKC are not designed to be changed/edited by the user. If you **still** want to change them, you need to copy the appropriate subfolder for the Plex library in question in the [Kodi userdata folder](http://kodi.wiki/view/Userdata) under `library/videos`. The subfolder's name contains `Plex` as well as the Plex library ID. Copy paste this entire subfolder under `library/videos`, then edit the copied nodes 
+
 ### PKC always plays the first version if several versions/files of a movie or TV show are present
 Use the [Kodi context menu](http://kodi.wiki/view/Basic_controls#Contextual_menu) (might not always be available, depending on the Kodi screen you're currently in), then Plex options, then `Start playback via PMS`. PKC will then ask you which version you want to play. 
 
