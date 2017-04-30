@@ -18,7 +18,7 @@ If the above did **not** help, first make sure that your bug is yet unheard of:
 1. Check the [known Issues](https://github.com/croneter/PlexKodiConnect/issues) whether you have discovered a new bug
 2. If you did indeed discover a new bug: Activate a more detailed logging for KodiPlexConnect: `Settings -> Advanced -> Choose "Debug"`
 3. Follow the [Kodi instructions](http://kodi.wiki/view/Log_file/Easy) and try to reproduce the bug so you can catch it in your logs. We need the normal `kodi.log` log-file, you can [find it here](http://kodi.wiki/view/Log_file/Advanced#Location)
-4. Don't forget to **delete all references to any of your Plex tokens** by searching for `X-Plex-Token` and replacing the string just after that!! You don't want others to have access to your Plex installation
+4. Don't forget to **delete all references to any of your Plex tokens** by searching for `X-Plex-Token` and `accesstoken` and replacing the strings just after that! You don't want others to have access to your Plex installation
 5. Open a [new issue on Github](https://github.com/croneter/PlexKodiConnect/issues/new)
     * Describe the problem and be as specific and detailed as possible 
     * Include your log or the link to your log (that you posted e.g. here: https://pastebin.com/)
