@@ -12,6 +12,9 @@ PKC replicates your Plex metadata **directly** into the Kodi databases. This req
 
 The official [Plex for Kodi](https://www.plex.tv/apps/computer/kodi/) addon uses Kodi mainly for its playback engine and network access functions, with no use whatever of Kodi's library methods. Thus it works almost as a separate Plex client app, using Kodi functions mainly as a runtime environment. Even the 'look and feel' of its GUI is entirely independent of your normal Kodi skins, which are unused for whatever time you spend 'inside' the "Plex for Kodi" GUI.
 
+### Can I use PKC together with another Plex client like Plex for Kodi?
+You can try, but it's not advised to have several different Plex clients installed on the same machine. Deinstall other Plex clients if you experience issues with PKC.
+
 ### Kodi randomly starts to play random items without me doing anything
 Deactivate the Kodi plugin 'Video Extras'
 
