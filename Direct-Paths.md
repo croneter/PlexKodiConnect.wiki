@@ -20,7 +20,7 @@ If you are unsure, choose Addon Paths!
 | Setup and installation | Complicated                                                                        | Easy, works out-of-the-box                                                                |
 | Compatibility          | Maximum compatibility:hopefully all Kodi addons work                               | Limited compatibility: chances are that a specific Kodi addon will not work               |
 | Speed                  | Kodi starts playing almost instantly                                               | Kodi needs time to start the stream, **except** if you enabled Direct Play                |
-| Plex trailers          | No PlexPass trailers possible before a new movie                                   | PlexPass trailers can be played before a new movie                                        |
+| Plex trailers          | Only manually via PKC context menu: `Start playback via PMS`                                   | PlexPass trailers can be played before a new movie                                        |
 | Metadata               | More metadata available for 3rd party plugins because Kodi knows filename and path | The exact filename and path remains unknown to Kodi, **except** if you enable Direct Play |
-| Transcoding            | Transcoding is not possible                                                        | You can choose to transcode                                                               |
+| Transcoding            | Only manually via PKC context menu: `Force transcode`                                                        | You can choose to transcode                                                               |
 | Plex Server            | PMS needs a static IP                                                              | PMS does not need a static, permanent IP                                                  |
