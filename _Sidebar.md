@@ -11,6 +11,7 @@
 * [Screenshots](Some-PKC-Screenshots)
 * [Direct Paths](Direct-Paths)
     * [Set-up Direct Paths](Set-up-Direct-Paths)
+    * [Troubleshooting](Troubleshooting-Direct-Paths)
 * [Direct Play](Direct-Play)
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
 * [Multiple users](Several-Plex-Users)
