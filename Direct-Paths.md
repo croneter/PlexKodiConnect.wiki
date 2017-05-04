@@ -2,8 +2,6 @@ When first installing PKC, you are asked whether you would like to use **Addon (
 
 * [**What are Direct Paths?**](Direct-Paths#what-are-direct-paths)
 * [**Advantages and Disadvantages**](Direct-Paths#advantages-and-disadvantages)
-* [**How-to set everything up**](Direct-Paths#how-to-set-everything-up)
-* [**Troubleshooting**](Direct-Paths#troubleshooting)
 
 ### What are Direct Paths?
 
@@ -26,8 +24,3 @@ If you are unsure, choose Addon Paths!
 | Metadata               | More metadata available for 3rd party plugins because Kodi knows filename and path | The exact filename and path remains unknown to Kodi, **except** if you enable Direct Play |
 | Transcoding            | Transcoding is not possible                                                        | You can choose to transcode                                                               |
 | Plex Server            | PMS needs a static IP                                                              | PMS does not need a static, permanent IP                                                  |
-
-
-### Troubleshooting
-
-* Try to access your media from another PC in the same LAN using either `\\myNas\movies` or `smb://myNas/movies`. If that does not work, there is no way Kodi/PKC could access the media
