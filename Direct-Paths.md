@@ -7,7 +7,9 @@ When first installing PKC, you are asked whether you would like to use **Addon (
 
 * If you choose to use **Direct Paths**, PKC will sync the Plex filename of a Plex item to Kodi, e.g. `smb://myNas/movies/myMovie.mkv`. If you play an item in Kodi, Kodi will instantly use that path without talking to the PMS first
 * **Addon Paths** sync an URL to Kodi, e.g. `https://192.168.1.2:32400/library/metadata/1234`, where `1234` is the Plex id of your item
-If you play an item in Kodi, PKC will first ask the Plex server for the item's metadata. It will then try to access the file directly using e.g. `smb://myNas/movies/myMovie.mkv` (Direct Play). If that does not work, PKC will fall back to Direct Streaming and will play your media from an URL like `https://192.168.1.2:32400/library/parts/9876.mkv`
+    * If you play an item in Kodi, PKC will first ask the Plex server for the item's metadata
+    * PKC will then try to access the file directly using e.g. `smb://myNas/movies/myMovie.mkv` (Direct Play)
+    * If that does not work, PKC will fall back to Direct Streaming and will play your media from an URL like `https://192.168.1.2:32400/library/parts/9876.mkv`
 
 ### Advantages and Disadvantages
 
