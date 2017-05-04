@@ -1,3 +1,6 @@
+* [Easier: let PKC substitute paths (works 90% of the time)]
+* [More complicated: substitute your paths on the PMS (works 100% of the time)]
+
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
 
 * You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
