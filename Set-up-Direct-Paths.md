@@ -1,6 +1,6 @@
 * [Background / Goal](Set-up-Direct-Paths#background--goal)
-* [Easier: let PKC substitute paths (works 90% of the time)](https://github.com/croneter/PlexKodiConnect/wiki/Set-up-Direct-Paths#substitute-paths-using-pkc)
-* [More complicated: substitute your paths on the PMS (works 100% of the time)]()
+* [Easy: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#substitute-paths-using-pkc)
+* [Complicated: substitute paths on the PMS (works 100% of the time)](Set-up-Direct-Paths#substitute-paths-on-the-pms)
 
 ### Background / Goal
 * The Plex library paths all need to point to a directory that Kodi can access. It's best if you set-up an **smb shared directory** on the server where your media resides. See [here for Windows](http://kodi.wiki/view/SMB/Windows), [here for Mac](http://kodi.wiki/view/SMB/Mac) and [here for Linux](http://kodi.wiki/view/Samba)
