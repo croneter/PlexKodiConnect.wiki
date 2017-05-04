@@ -9,8 +9,8 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * [here for Mac](http://kodi.wiki/view/SMB/Mac)
     * and [here for Linux](http://kodi.wiki/view/Samba)
 2. Check that your media is indeed accessible to Kodi:
-    * In Kodi, start adding a Video source. [Follow this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 - **NOT** to the end!
-    * If you manage to navigate to your media, your media is visible to Kodi
+    * In Kodi, start adding a Video source [following this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 only - **NOT** to the end!
+    * If you manage to navigate to your media, it is indeed accessible to Kodi
     * Hit `Cancel` in step 6
 
 ### Substitute Paths using PKC
