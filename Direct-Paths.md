@@ -2,6 +2,7 @@ When first installing PKC, you are asked whether you would like to use **Addon (
 
 * [**What are Direct Paths?**](Direct-Paths#what-are-direct-paths)
 * [**Advantages and Disadvantages**](Direct-Paths#advantages-and-disadvantages)
+* [**How to set-up Direct Paths**](Set-up-Direct-Paths)
 
 ### What are Direct Paths?
 
