@@ -1,6 +1,4 @@
-When first installing PKC, you are asked whether you would like to use **Addon (Default)** paths or **Native (Direct Paths)**. 
-* If you are not sure what to do, always choose `Addon (Default)` paths
-* This may be changed later in the [PKC settings](PKC-settings#sync-options) under `Sync Options` at the very bottom. You will need to reset the Kodi DB afterwards
+When first installing PKC, you are asked whether you would like to use **Addon (Default)** paths or **Native (Direct Paths)**. If you are not sure what to do, always choose `Addon (Default)` paths. This may be changed later in the [PKC settings](PKC-settings#sync-options) under `Sync Options` at the very bottom. You will need to reset the Kodi DB afterwards.
 
 * [**What are Direct Paths?**](Direct-Paths#what-are-direct-paths)
 * [**Advantages and Disadvantages**](Direct-Paths#advantages-and-disadvantages)
