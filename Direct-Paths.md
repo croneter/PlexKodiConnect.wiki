@@ -19,7 +19,7 @@ If you are unsure, choose Addon Paths!
 
 |                        |                                    Direct Paths                                    |                                   Addon Paths (default)                                   |
 |------------------------|------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| Setup and installation | Complicated                                                                        | Easy, works out-of-the-box                                                                |
+| Setup and installation | Complicated. Playback fails if you mess up                                                                        | Easy, works out-of-the-box                                                                |
 | Compatibility          | Maximum compatibility:hopefully all Kodi addons work                               | Limited compatibility: chances are that a specific Kodi addon will not work               |
 | Speed                  | Kodi starts playing almost instantly                                               | Kodi needs time to start the stream, **except** if you enabled Direct Play                |
 | Plex trailers          | Only manually via PKC context menu: `Start playback via PMS`                                   | Automatically played before a new movie                                        |
