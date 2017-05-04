@@ -1,4 +1,4 @@
-* [Media needs to be accessible](Set-up-Direct-Paths#background--goal)
+* [Media needs to be accessible](Set-up-Direct-Paths#substitute-paths-using-pkc)
 * [Easy: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#substitute-paths-using-pkc)
 * [Complicated: substitute paths on the PMS (works 100% of the time)](Set-up-Direct-Paths#substitute-paths-on-the-pms)
 
