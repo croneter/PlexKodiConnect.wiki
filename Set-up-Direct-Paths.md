@@ -1,5 +1,5 @@
-* [Background / Goal]()
-* [Easier: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#background--goal)
+* [Background / Goal](Set-up-Direct-Paths#background--goal)
+* [Easier: let PKC substitute paths (works 90% of the time)](https://github.com/croneter/PlexKodiConnect/wiki/Set-up-Direct-Paths#substitute-paths-using-pkc)
 * [More complicated: substitute your paths on the PMS (works 100% of the time)]()
 
 ### Background / Goal
