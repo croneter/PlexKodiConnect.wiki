@@ -1,0 +1,1 @@
+* Try to access your media from another PC in the same LAN using either `\\myNas\movies` or `smb://myNas/movies`. If that does not work, there is no way Kodi/PKC could access the media
