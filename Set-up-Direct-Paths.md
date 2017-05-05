@@ -2,7 +2,7 @@
 * [Easy: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#substitute-paths-using-pkc)
 * [Complicated: substitute paths on the PMS (works 100% of the time)](Set-up-Direct-Paths#substitute-paths-on-the-pms)
 
-### Media needs to be accessible
+## Media needs to be accessible
 Your movies and TV shows need to be directly accessible to Kodi to use direct paths. 
 1. Setup **directories shared over SMB** on the server where your media lies (this might not be where your Plex Media Server is): 
     * See [here for Windows](http://kodi.wiki/view/SMB/Windows),
@@ -15,7 +15,8 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
 
 If above number 2 doesn't work for you, direct paths won't work for you. 
 
-### Substitute Paths using PKC
+## Substitute Paths using PKC
+### Setup of the Shares
 ---
 **This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:**
 * Local path to the media on your server (where the media lies):
@@ -42,7 +43,7 @@ One working example setup:
         * Directly shared as `\\myNAS\music`
 ---
 
-### Substitute Paths on the PMS
+## Substitute Paths on the PMS
 * You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
 
 * On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
