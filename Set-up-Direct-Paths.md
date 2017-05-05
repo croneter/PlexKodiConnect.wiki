@@ -24,13 +24,22 @@ This will work for about 90% of the users. If your media is accessible as follow
 * SMB path for the same folders to make media accessible via LAN:
     * Linux/Mac: `smb://myNAS/<maybe subfolders>/<movies, tv shows, music>`
     * Windows: `\\myNAS\<maybe subfolders>\<movies, tv shows, music>`
-Example:
+
+One working example setup:
 * Linux/Mac: 
-    * Plex movie categories: `/volume3/users/Patrick/media/movies` and `/volume3/users/Patrick/media/kids`
-    * Plex tv shows categories: `/volume3/users/Patrick/media/tv shows`
-    * Plex mucis categories: `/volume3/users/Patrick/My-Cool-Music/music`
-* Windows: `C:\<maybe subfolders>\<movies, tv shows, music>`
-If you have e.g. several movie libraries, <maybe subfolders> needs to be the same! 
+    * Plex movie categories: `/volume3/users/Patrick/media/movies` and `/volume3/data/media/kids`
+        * `/volume3/users/Patrick/media`is ahred. Thus these are accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
+    * Plex tv shows categories: `/volume3/data/TV shows`
+        * Directly shared as `smb://myNAS/shows`
+    * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
+        * Directly shared as `smb://myNAS/music`
+* Windows:  
+    * Plex movie categories: `C:\users\Patrick\media\movies` and `C:\users\Patrick\media\kids`
+        * `C:\users\Patrick\media` is shared. Thus these are accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
+    * Plex tv shows categories: `E:\data\TV shows`
+        * Directly shared as `\\myNAS\shows`
+    * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
+        * Directly shared as `smb://myNAS/music`
 ---
 
 ### Substitute Paths on the PMS
