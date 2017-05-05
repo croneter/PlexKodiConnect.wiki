@@ -17,7 +17,7 @@ If above number 2 doesn't work for you, direct paths won't work for you.
 
 ### Substitute Paths using PKC
 ---
-This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:
+**This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:**
 * Local path to the media on your server (where the media lies):
     * Linux/Mac: `/volume/<maybe subfolders>/<movies, tv shows, music>`
     * Windows: `C:\<maybe subfolders>\<movies, tv shows, music>`
@@ -28,18 +28,18 @@ This will work for about 90% of the users. If your media is accessible as follow
 One working example setup:
 * Linux/Mac: 
     * Plex movie categories: `/volume3/users/Patrick/media/movies` and `/volume3/data/media/kids`
-        * `/volume3/users/Patrick/media`is ahred. Thus these are accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
+        * `/volume3/users/Patrick/media`is shared. Thus these are both accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
     * Plex tv shows categories: `/volume3/data/TV shows`
         * Directly shared as `smb://myNAS/shows`
     * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
         * Directly shared as `smb://myNAS/music`
-* Windows:  
+* Windows:
     * Plex movie categories: `C:\users\Patrick\media\movies` and `C:\users\Patrick\media\kids`
-        * `C:\users\Patrick\media` is shared. Thus these are accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
+        * `C:\users\Patrick\media` is shared. Thus these are accessible under `\\myNAS\plex-movies\movies` and `\\myNAS\plex-movies\kids`
     * Plex tv shows categories: `E:\data\TV shows`
         * Directly shared as `\\myNAS\shows`
-    * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
-        * Directly shared as `smb://myNAS/music`
+    * Plex music categories: `E:\My-Cool-Music\music`
+        * Directly shared as `\\myNAS\music`
 ---
 
 ### Substitute Paths on the PMS
