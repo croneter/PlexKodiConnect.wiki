@@ -37,7 +37,7 @@ One working example setup:
         * Directly shared as `smb://myNAS/music`
 * Windows:
     * Plex movie categories: `C:\users\Patrick\media\movies` and `C:\users\Patrick\media\kids`
-        * `C:\users\Patrick\media` is shared. Thus these are accessible under `\\myNAS\plex-movies\movies` and `\\myNAS\plex-movies\kids`
+        * `C:\users\Patrick\media` is shared as `\\myNAS\plex-movies`. Thus these are accessible under `\\myNAS\plex-movies\movies` and `\\myNAS\plex-movies\kids`
     * Plex tv shows categories: `E:\data\TV shows`
         * Directly shared as `\\myNAS\shows`
     * Plex music categories: `E:\My-Cool-Music\music`
