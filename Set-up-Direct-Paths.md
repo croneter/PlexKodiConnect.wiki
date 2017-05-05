@@ -1,5 +1,6 @@
 * [Media needs to be accessible](Set-up-Direct-Paths#media-needs-to-be-accessible)
 * [Easy: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#substitute-paths-using-pkc)
+    * [Set-up of the Shares](Set-up-Direct-Paths#setup-of-the-shares)
 * [Complicated: substitute paths on the PMS (works 100% of the time)](Set-up-Direct-Paths#substitute-paths-on-the-pms)
 
 ## Media needs to be accessible
@@ -40,6 +41,9 @@ One working example setup:
         * Directly shared as `\\myNAS\shows`
     * Plex music categories: `E:\My-Cool-Music\music`
         * Directly shared as `\\myNAS\music`
+
+### Configure PKC
+
 
 ## Substitute Paths on the PMS
 * You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
