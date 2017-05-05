@@ -30,7 +30,7 @@ This will work for about 90% of the users. If your media is accessible as follow
 One working example setup:
 * Linux/Mac: 
     * Plex movie categories: `/volume3/users/Patrick/media/movies` and `/volume3/data/media/kids`
-        * `/volume3/users/Patrick/media`is shared. Thus these are both accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
+        * `/volume3/users/Patrick/media`is shared as ``smb://myNAS/plex-movies`. Thus these are both accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
     * Plex tv shows categories: `/volume3/data/TV shows`
         * Directly shared as `smb://myNAS/shows`
     * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
