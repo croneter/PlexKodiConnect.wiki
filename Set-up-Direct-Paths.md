@@ -13,6 +13,8 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * If you manage to navigate to your media, it is indeed accessible to Kodi
     * Hit `Cancel` in step 6
 
+If above number 2 doesn't work for you, direct paths won't work for you. 
+
 ### Substitute Paths using PKC
 
 ### Substitute Paths on the PMS
