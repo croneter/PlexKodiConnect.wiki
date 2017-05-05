@@ -15,7 +15,26 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
 
 If above number 2 doesn't work for you, direct paths won't work for you. 
 
+> From here on, we assume that your media is located as follows:
+> * Old local path to the media on your server:
+>     * Linux/Mac: `/volume1/mydata/media`
+>     * Windows
+
 ### Substitute Paths using PKC
+> This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:
+> * Local path to the media on your server (where the media lies):
+>     * Linux/Mac: `/volume/<maybe subfolders>/<movies, tv shows, music>`
+>     * Windows: `C:\<maybe subfolders>\<movies, tv shows, music>`
+> * SMB path for the same folders to make media accessible via LAN:
+>     * Linux/Mac: `smb://myNAS/<maybe subfolders>/<movies, tv shows, music>`
+>     * Windows: `\\myNAS\<maybe subfolders>\<movies, tv shows, music>`
+> Example:
+> * Linux/Mac: 
+>     * `/volume3/users/Patrick/media/movies`
+>     * `/volume3/users/Patrick/media/tv shows`
+>     * `/volume3/users/Patrick/My-Cool-Music/music`
+>     * Windows: `C:\<maybe subfolders>\<movies, tv shows, music>`
+> If you have several movies, tv shows and music folders, <maybe subfolders> needs to be the same for 
 
 ### Substitute Paths on the PMS
 * You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
