@@ -1,6 +1,7 @@
 * [Media needs to be accessible](Set-up-Direct-Paths#media-needs-to-be-accessible)
 * [Easy: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#substitute-paths-using-pkc)
     * [Set-up of the Shares](Set-up-Direct-Paths#setup-of-the-shares)
+    * [Configure PKC](Set-up-Direct-Paths#configure-pkc)
 * [Complicated: substitute paths on the PMS (works 100% of the time)](Set-up-Direct-Paths#substitute-paths-on-the-pms)
 
 ## Media needs to be accessible
@@ -20,11 +21,11 @@ If above number 2 doesn't work for you, direct paths won't work for you.
 ### Setup of the Shares
 This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:
 * Local path to the media on your server (where the media lies):
-    * Linux/Mac: `/volume/<maybe subfolders>/<movies, tv shows, music>`
-    * Windows: `C:\<maybe subfolders>\<movies, tv shows, music>`
+    * Linux/Mac: `/volume/.../<movies, tv shows, music>`
+    * Windows: `C:\...\<movies, tv shows, music>`
 * SMB path for the same folders to make media accessible via LAN:
-    * Linux/Mac: `smb://myNAS/<maybe subfolders>/<movies, tv shows, music>`
-    * Windows: `\\myNAS\<maybe subfolders>\<movies, tv shows, music>`
+    * Linux/Mac: `smb://myNAS/.../<movies, tv shows, music>`
+    * Windows: `\\myNAS\...\<movies, tv shows, music>`
 
 One working example setup:
 * Linux/Mac: 
