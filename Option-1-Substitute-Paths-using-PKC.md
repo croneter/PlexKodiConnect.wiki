@@ -3,13 +3,13 @@ This approach will work for about 90% of the Plex/Kodi setups out there.
 ## Setup of the Shares
 If [your media is accessible](Set-up-Direct-Paths) as follows, then this approach should work for you:
 ```
-Linux/Mac:
+Linux/Mac Server:
 Local path to the media on your server (where the media lies):
     /volume/.../<movies, tv shows, music>
 SMB path for the same folders to make media accessible via LAN:
     smb://myNAS/.../<movies, tv shows, music>
 
-Windows:
+Windows Server:
 Local path to the media on your server (where the media lies):
     C:\...\<movies, tv shows, music>
 SMB path for the same folders to make media accessible via LAN:
@@ -18,14 +18,14 @@ SMB path for the same folders to make media accessible via LAN:
 If you have several different Plex libraries of the same kind (e.g. "movie") on different harddrives, this approach will **not work**. See [the other approach instead](Option-2-Substitute-Paths-on-the-PMS).
 
 One working example setup:
-* **Linux/Mac**: 
+* **Linux/Mac Server**: 
     * Plex movie categories: `/volume3/users/Patrick/media/movies` and `/volume3/data/media/kids`
-        * `/volume3/users/Patrick/media`is shared as `smb://myNAS/plex-movies`. Thus these are both accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
+        * `/volume3/users/Patrick/media` is shared as `smb://myNAS/plex-movies`. Thus these are both accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
     * Plex tv shows categories: `/volume3/data/TV shows`
         * Directly shared as `smb://myNAS/shows`
     * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
         * Directly shared as `smb://myNAS/music`
-* **Windows**:
+* **Windows Server**:
     * Plex movie categories: `C:\users\Patrick\media\movies` and `C:\users\Patrick\media\kids`
         * `C:\users\Patrick\media` is shared as `\\myNAS\plex-movies`. Thus these are accessible under `\\myNAS\plex-movies\movies` and `\\myNAS\plex-movies\kids`
     * Plex tv shows categories: `E:\data\TV shows`
@@ -34,16 +34,18 @@ One working example setup:
         * Directly shared as `\\myNAS\music`
 
 ## Configure PKC
-3. In the PKC Settings under _Customize Paths_, disable the first option _Plex UNC paths...__ and enable the second option _Replace Plex paths..._. More settings will appear. 
+3. In the PKC Settings under _Customize Paths_, 
+    * disable _Plex UNC paths...__ 
+    * enable _Replace Plex paths..._. More settings will appear. 
 4. Looking at the example above, enter the following:
-    * **Linux/Mac**: 
+    * **Linux/Mac Server**: 
         * _Original Plex MOVIE path to replace:_ `/volume3/users/Patrick/media`
         * _Replace Plex MOVIE with:_ `smb://myNAS/plex-movies`
         * _Original Plex TV SHOWS path to replace:_ `/volume3/data/TV shows`
         * _Replace Plex TV SHOWS with:_ `smb://myNAS/shows`
         * _Original Plex MUSIC path to replace:_ `/volume3/users/Patrick/My-Cool-Music/music`
         * _Replace Plex MUSIC with:_ `smb://myNAS/music`
-    * **Windows**:
+    * **Windows Server**:
         * _Original Plex MOVIE path to replace:_ `C:\users\Patrick\media`
         * _Replace Plex MOVIE with:_ `smb://myNAS/plex-movies`
         * _Original Plex TV SHOWS path to replace:_ `E:\data\TV shows`
