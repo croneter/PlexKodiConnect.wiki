@@ -54,5 +54,6 @@ One working example setup:
         * _Replace Plex MUSIC with:_ `smb://myNAS/music`
 5. In the PKC Settings under _Sync Options_, switch _Playback Mode_ to the setting _Native (Direct Paths)_
 6. Under _Advanced_, trigger a resync with the yellow _Repair local database (force update all content)_
+7. Restart Kodi just to be on the safe side
 
 You're done! If you messed up, Kodi playback will fail with an error message that is unfortunately unrelated to PKC.

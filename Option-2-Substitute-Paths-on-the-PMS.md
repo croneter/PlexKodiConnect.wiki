@@ -25,5 +25,6 @@ This will work for every setup, as you will change to media locations Plex point
         * Enable _Plex UNC paths..._
         * Disable _Replace Plex paths..._
 10. Under _Advanced_, trigger a resync with the yellow _Repair local database (force update all content)_
+11. Restart Kodi just to be on the safe side
 
 You're done! If you messed up, Kodi playback will fail with an error message that is unfortunately unrelated to PKC.
