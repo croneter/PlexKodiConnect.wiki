@@ -12,5 +12,5 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
 **If this doesn't work for you, then direct paths won't work for you!**
 
 If you managed to access your media on the LAN with Kodi, you now have two possible ways to setup direct paths:
-* [Option 1: let PKC substitute paths (works 90% of the time)](Set-up-Direct-Paths#substitute-paths-using-pkc)
-* [Option 2: substitute paths on the PMS (works 100% of the time)](Set-up-Direct-Paths#substitute-paths-on-the-pms)
+* [Option 1: let PKC substitute paths (works 90% of the time)](Option-1-Substitute-Paths-using-PKC)
+* [Option 2: substitute paths on the PMS (works 100% of the time)](Option-2-Substitute-Paths-on-the-PMS)
