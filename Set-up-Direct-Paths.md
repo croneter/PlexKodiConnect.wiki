@@ -15,7 +15,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * If you manage to navigate to your media, it is indeed accessible to Kodi
     * Hit `Cancel` in step 6
 
-If above number 2 doesn't work for you, direct paths won't work for you. 
+**If this doesn't work for you, then direct paths won't work for you!**
 
 ## Option 1: Substitute Paths using PKC
 ### Setup of the Shares
@@ -31,14 +31,14 @@ SMB path for the same folders to make media accessible via LAN:
 ```
 
 One working example setup:
-* Linux/Mac: 
+* **Linux/Mac**: 
     * Plex movie categories: `/volume3/users/Patrick/media/movies` and `/volume3/data/media/kids`
         * `/volume3/users/Patrick/media`is shared as `smb://myNAS/plex-movies`. Thus these are both accessible under `smb://myNAS/plex-movies/movies` and `smb://myNAS/plex-movies/kids`
     * Plex tv shows categories: `/volume3/data/TV shows`
         * Directly shared as `smb://myNAS/shows`
     * Plex music categories: `/volume3/users/Patrick/My-Cool-Music/music`
         * Directly shared as `smb://myNAS/music`
-* Windows:
+* **Windows**:
     * Plex movie categories: `C:\users\Patrick\media\movies` and `C:\users\Patrick\media\kids`
         * `C:\users\Patrick\media` is shared as `\\myNAS\plex-movies`. Thus these are accessible under `\\myNAS\plex-movies\movies` and `\\myNAS\plex-movies\kids`
     * Plex tv shows categories: `E:\data\TV shows`
@@ -49,14 +49,14 @@ One working example setup:
 ### Configure PKC
 3. In the PKC Settings under `Customize Paths`, disable the first option `Plex UNC paths...` and enable the second option `Replace Plex paths...`. More settings will appear. 
 4. Looking at the example above, enter the following:
-    * Linux/Mac: 
+    * **Linux/Mac**: 
         * Original Plex MOVIE path to replace: `/volume3/users/Patrick/media`
         * Replace Plex MOVIE with: `smb://myNAS/plex-movies`
         * Original Plex TV SHOWS path to replace: `/volume3/data/TV shows`
         * Replace Plex TV SHOWS with: `smb://myNAS/shows`
         * Original Plex MUSIC path to replace: `/volume3/users/Patrick/My-Cool-Music/music`
         * Replace Plex MUSIC with: `smb://myNAS/music`
-    * Windows:
+    * **Windows**:
         * Original Plex MOVIE path to replace: `C:\users\Patrick\media`
         * Replace Plex MOVIE with: `smb://myNAS/plex-movies`
         * Original Plex TV SHOWS path to replace: `E:\data\TV shows`
@@ -64,9 +64,12 @@ One working example setup:
         * Original Plex MUSIC path to replace: `E:\My-Cool-Music\music`
         * Replace Plex MUSIC with: `smb://myNAS/music`
 5. In the PKC Settings under Sync Options, switch Playback Mode to `Native (Direct Paths)`
-6. Under Advanced, trigger a resync with the yellow `Repair local database (force update all content)`
+6. Under Advanced, trigger a resync with the yellow `Repair local database (force update all content)`. You're done!
 
 ## Option 2: Substitute Paths on the PMS
+This will work for every setup, as you will change to media locations Plex points to to network paths. 
+
+
 * You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
 
 * On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
