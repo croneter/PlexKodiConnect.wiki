@@ -9,8 +9,10 @@
 
 ### Additional info
 * [Screenshots](Some-PKC-Screenshots)
-* [Direct Paths](Direct-Paths)
-    * [Set-up Direct Paths](Set-up-Direct-Paths)
+* [Direct Paths Overview](Direct-Paths)
+* [Set-up Direct Paths](Set-up-Direct-Paths)
+    * [Option 1: Substitute Paths using PKC](Substitute-Paths-using-PKC)
+    * [Option 2: Substitute Paths on the PMS](Substitute-Paths-on-the-PMS)
     * [Troubleshooting](Troubleshooting-Direct-Paths)
 * [Direct Play](Direct-Play)
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
