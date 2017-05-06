@@ -5,15 +5,15 @@ If your media is accessible as follows, then this approach should work for you:
 ```
 Linux/Mac:
 Local path to the media on your server (where the media lies):
-    `/volume/.../<movies, tv shows, music>`
+    /volume/.../<movies, tv shows, music>
 SMB path for the same folders to make media accessible via LAN:
-    `smb://myNAS/.../<movies, tv shows, music>`
+    smb://myNAS/.../<movies, tv shows, music>
 
 Windows:
 Local path to the media on your server (where the media lies):
-    `C:\...\<movies, tv shows, music>`
+    C:\...\<movies, tv shows, music>
 SMB path for the same folders to make media accessible via LAN:
-    `\\myNAS\...\<movies, tv shows, music>`
+    \\myNAS\...\<movies, tv shows, music>
 ```
 If you have several different Plex libraries of the same kind (e.g. "movie") on different harddrives, this approach will **not work**. See [the other approach instead](Option-2-Substitute-Paths-on-the-PMS).
 
