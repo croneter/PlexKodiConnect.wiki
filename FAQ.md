@@ -25,7 +25,7 @@ Try lowering the number of threads in the [PKC settings](PKC-settings#sync-optio
 Kodi sometimes still has memory management issues. Try to disable `Force artwork caching` in the [PKC settings](PKC-settings#sync-options)
 
 ### My Kodi addon/plugin XYZ does not work
-Try setting up PKC with [Direct Paths](Direct-Paths) and try again
+Try setting up PKC with [Direct Paths](Direct-Paths-Explained) and try again
 
 ### PKC and Kodi show all my different movie libraries jumbled together
 Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
@@ -53,10 +53,10 @@ Any Kodi skin you want. It is advisable to use one where you can customize homes
 Some skins have added an OnInfo action - depending on the skin you may be able to press info to view the movie details. However, the click action for widgets is always set to play the item (this is a Kodi limitation).
 
 ### It takes a couple of seconds till my media starts playing
-Use [direct paths](Direct-Paths) or [direct play](Direct-Play) to speed up the startup of Kodi playback.
+Use [direct paths](Direct-Paths-Explained) or [direct play](Direct-Play) to speed up the startup of Kodi playback.
 
 ### If I download additional subtitles in Kodi, they are not saved to my media folder
-Use [direct paths](Direct-Paths) or [direct play](Direct-Play). Make sure that Kodi has writing rights to the respective folder where the movie is located. 
+Use [direct paths](Direct-Paths-Explained) or [direct play](Direct-Play). Make sure that Kodi has writing rights to the respective folder where the movie is located. 
 
 ### I cannot edit the [Kodi video nodes](http://kodi.wiki/view/Video_nodes) PKC created
 PKC force-updates its video nodes on every library sync for various reasons. Video nodes created by PKC are not designed to be changed/edited by the user. If you **still** want to change them, you need to copy the appropriate subfolder for the Plex library in question in the [Kodi userdata folder](http://kodi.wiki/view/Userdata) under `library/videos`. The subfolder's name contains `Plex` as well as the Plex library ID. Copy paste this entire subfolder under `library/videos`, then edit the copied nodes 

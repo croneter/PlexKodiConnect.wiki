@@ -57,16 +57,16 @@ All changes in this section require you to restart Kodi.
     * Download speed seems to depend heavily on the exact point of time. It's not a good idea to do an initial full sync on a Saturday evening, for example
     * If your sync is really slow, consider deactivating this option. Instead, you can use another Kodi plugin offering the same functionality: [Artwork Downloader](http://kodi.wiki/view/Add-on:Artwork_Downloader)
 * **Enable Music library:** PKC will not start or stop to sync Plex music to Kodi.
-* **Playback mode:** This determines the type of playback used for your files. Changing mode requires a complete Kodi database reset. Only pick **Native (direct paths)** if you know what you are doing! See [Direct Paths](Direct-Paths) for more information
+* **Playback mode:** This determines the type of playback used for your files. Changing mode requires a complete Kodi database reset. Only pick **Native (direct paths)** if you know what you are doing! See [Direct Paths](Direct-Paths-Explained) for more information
     * _**Add-on** (default)_: This playback mode is controlled by the add-on. You can Direct Play, Direct Stream, Transcode and use the Plex trailers. This is the only mode that will allow for remote playback outside your LAN
     * _**Native** (direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Plex features that effect this area are limited. Make sure the Kodi client has access to the same paths used by Plex, or use Path Substitution in the Library options prior to syncing your content
 
 ### Customize Paths
 
-Customized path settings are used for both Native (direct path) playback mode as well as Kodi Direct Play mode. See [Direct Paths](Direct-Paths) and [Direct Play](Direct-Play) for more information
+Customized path settings are used for both Native (direct path) playback mode as well as Kodi Direct Play mode. See [Direct Paths](Direct-Paths-Explained) and [Direct Play](Direct-Play) for more information
 
-* **Replace Plex UNC paths \\myNas with smb://myNas**: see [Direct Paths](Direct-Paths#how-to-set-everything-up)
-* **Replace Plex paths /volume1/media or \\myserver\media with custom SMB paths smb://mystuff:** see **Direct Paths**
+* **Replace Plex UNC paths \\myNas with smb://myNas**: see [Direct Paths](Direct-Paths-Explained)
+* **Replace Plex paths /volume1/media or \\myserver\media with custom SMB paths smb://mystuff:** see [Direct Paths](Direct-Paths-Explained)
     * **Original Plex path to replace:** Text string that the Plex paths for Movie, TV Shows and Music starts with. PKC will search for these strings to replace them.
     * **Replace Plex path with:** String to replace with. Also, any backslashes '\' in the _remaining_ string will be automatically replaced by slashes '/'
 
