@@ -1,4 +1,3 @@
-# Option 2: Substitute Paths on the PMS
 This will work for every setup, as you will change to media locations Plex points to to network paths. 
 
 

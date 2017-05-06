@@ -1,4 +1,3 @@
-# Option 1: Substitute Paths using PKC
 ## Setup of the Shares
 This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:
 ```
@@ -28,21 +27,23 @@ One working example setup:
         * Directly shared as `\\myNAS\music`
 
 ## Configure PKC
-3. In the PKC Settings under `Customize Paths`, disable the first option `Plex UNC paths...` and enable the second option `Replace Plex paths...`. More settings will appear. 
+3. In the PKC Settings under _Customize Paths_, disable the first option _Plex UNC paths...__ and enable the second option _Replace Plex paths..._. More settings will appear. 
 4. Looking at the example above, enter the following:
     * **Linux/Mac**: 
-        * Original Plex MOVIE path to replace: `/volume3/users/Patrick/media`
-        * Replace Plex MOVIE with: `smb://myNAS/plex-movies`
-        * Original Plex TV SHOWS path to replace: `/volume3/data/TV shows`
-        * Replace Plex TV SHOWS with: `smb://myNAS/shows`
-        * Original Plex MUSIC path to replace: `/volume3/users/Patrick/My-Cool-Music/music`
-        * Replace Plex MUSIC with: `smb://myNAS/music`
+        * _Original Plex MOVIE path to replace:_ `/volume3/users/Patrick/media`
+        * _Replace Plex MOVIE with:_ `smb://myNAS/plex-movies`
+        * _Original Plex TV SHOWS path to replace:_ `/volume3/data/TV shows`
+        * _Replace Plex TV SHOWS with:_ `smb://myNAS/shows`
+        * _Original Plex MUSIC path to replace:_ `/volume3/users/Patrick/My-Cool-Music/music`
+        * _Replace Plex MUSIC with:_ `smb://myNAS/music`
     * **Windows**:
-        * Original Plex MOVIE path to replace: `C:\users\Patrick\media`
-        * Replace Plex MOVIE with: `smb://myNAS/plex-movies`
-        * Original Plex TV SHOWS path to replace: `E:\data\TV shows`
-        * Replace Plex TV SHOWS with: `smb://myNAS/shows`
-        * Original Plex MUSIC path to replace: `E:\My-Cool-Music\music`
-        * Replace Plex MUSIC with: `smb://myNAS/music`
-5. In the PKC Settings under Sync Options, switch Playback Mode to `Native (Direct Paths)`
-6. Under Advanced, trigger a resync with the yellow `Repair local database (force update all content)`. You're done!
+        * _Original Plex MOVIE path to replace:_ `C:\users\Patrick\media`
+        * _Replace Plex MOVIE with:_ `smb://myNAS/plex-movies`
+        * _Original Plex TV SHOWS path to replace:_ `E:\data\TV shows`
+        * _Replace Plex TV SHOWS with:_ `smb://myNAS/shows`
+        * _Original Plex MUSIC path to replace:_ `E:\My-Cool-Music\music`
+        * _Replace Plex MUSIC with:_ `smb://myNAS/music`
+5. In the PKC Settings under _Sync Options_, switch _Playback Mode_ to the setting _Native (Direct Paths)_
+6. Under _Advanced_, trigger a resync with the yellow _Repair local database (force update all content)_
+
+You're done! If you messed up, Kodi playback will fail with an error message that is unfortunately unrelated to PKC.
