@@ -1,7 +1,7 @@
 This approach will work for about 90% of the Plex/Kodi setups out there. 
 
 ## Setup of the Shares
-If your media is accessible as follows, then this approach should work for you:
+If [your media is accessible](Set-up-Direct-Paths) as follows, then this approach should work for you:
 ```
 Linux/Mac:
 Local path to the media on your server (where the media lies):
