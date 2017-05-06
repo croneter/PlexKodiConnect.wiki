@@ -1,7 +1,14 @@
-This will work for every setup, as you will change to media locations Plex points to to network paths. 
+This will work for every setup, as you will change to media locations Plex points to to network paths. You will **not** have to physically move your media files!
 
+3. Make tripple sure that all your [media is accessible to Kodi](Set-up-Direct-Paths)
+4. For each of your Plex libraries, note the new network path, e.g.
+    * **Linux/Mac**:
+        * Library _My Movies_ is accessible under `smb://myNas/movies`
+    * **Windows**:
+        * Library _My Movies_ is accessible under `\\myNas\movies` 
+5. For each Plex library, follow the [_Moving Content to a new Location_ guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter
 
-* You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up. Follow [this Guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter and you won't have problems.
+* You need to **change your Plex Media Server setup and "re-link" your Plex items** from an old local path like `C:\Users\Dude\Documents\Movies\MyMovie.mkv` to the smb path that you just set-up.  and you won't have problems.
 
 * On Windows, you will end up with shares like `\\myNas\movies`. No worries, tick _Replace Plex UNC paths \\\\myNas with smb://myNas_ in the PKC Settings under [Customize Paths](PKC-settings#customize-paths). PKC will then replace all the backslashes with slashes and add the smb piece.
 ```
