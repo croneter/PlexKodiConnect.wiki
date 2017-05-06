@@ -1,14 +1,21 @@
-## Setup of the Shares
-This will work for about 90% of the users. If your media is accessible as follows, then this should work for you:
-```
-Local path to the media on your server (where the media lies):
-    - Linux/Mac: `/volume/.../<movies, tv shows, music>`
-    - Windows: `C:\...\<movies, tv shows, music>`
+This approach will work for about 90% of the Plex/Kodi setups out there. 
 
-SMB path for the same folders to make media accessible via LAN:
-    - Linux/Mac: `smb://myNAS/.../<movies, tv shows, music>`
-    - Windows: `\\myNAS\...\<movies, tv shows, music>`
+## Setup of the Shares
+If your media is accessible as follows, then this approach should work for you:
 ```
+Linux/Mac:
+Local path to the media on your server (where the media lies):
+    `/volume/.../<movies, tv shows, music>`
+SMB path for the same folders to make media accessible via LAN:
+    `smb://myNAS/.../<movies, tv shows, music>`
+
+Windows:
+Local path to the media on your server (where the media lies):
+    `C:\...\<movies, tv shows, music>`
+SMB path for the same folders to make media accessible via LAN:
+    `\\myNAS\...\<movies, tv shows, music>`
+```
+If you have several different Plex libraries of the same kind (e.g. "movie") on different harddrives, this approach will **not work**. See [the other approach instead](Option-2-Substitute-Paths-on-the-PMS).
 
 One working example setup:
 * **Linux/Mac**: 
