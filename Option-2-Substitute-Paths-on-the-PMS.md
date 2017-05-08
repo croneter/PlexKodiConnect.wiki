@@ -7,7 +7,8 @@ This will work for every setup, as you will change to media locations Plex point
         * Library _My Movies_ is accessible under `smb://myNas/movies`
     * **Windows Server**:
         * Library _My Movies_ is accessible under `\\myNas\movies` 
-5. For each Plex library, start following the [_Moving Content to a new Location_ guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter. You do **not** have to physically move your files, just point Plex to the network path!
+5. For each Plex library, start following the [_Moving Content to a new Location_ guide by Plex](https://support.plex.tv/hc/en-us/articles/201154537-Move-Media-Content-to-a-New-Location) to the letter. 
+    * Skip the step _Copy Content to the New Location_
 6. In step _Edit Your Libraries_, use the following new path for the library:
     * **Linux/Mac Server**:
         * `smb://myNas/movies`
