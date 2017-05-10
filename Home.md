@@ -22,12 +22,6 @@ So let's get started!
 * [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * How to get help and [how to report a problem/bug](How-to-Report-A-Bug)
 
-### Languages
-
-PKC supports the following languages (just set the [Kodi language accordingly](http://kodi.wiki/view/Settings/Appearance#International)):
-* English
-* German
-
 ### What is currently supported?
 
 Currently these features are working:
