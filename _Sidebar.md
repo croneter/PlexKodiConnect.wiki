@@ -18,6 +18,7 @@
 * [Skins and Video Nodes](Video-Nodes-and-Skins)
 * [Multiple users](Several-Plex-Users)
 * [Multiple Plex Media Servers](Multiple-Plex-Media-Servers)
+* [Manage additional Media without Plex](Manage-additional-Media-without-Plex)
 * [Is PKC 'hacky'?](Is-PKC-'hacky'%3F)
 * [FAQ](faq)
 * [Report a Bug](How-to-Report-A-Bug)
