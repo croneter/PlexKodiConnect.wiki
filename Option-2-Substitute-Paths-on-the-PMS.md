@@ -32,7 +32,7 @@ This will work for every setup, as you will change to media locations Plex point
 8. Do this for every Plex library accordingly
 
 ## Set-up PKC
-9. In the PKC Settings under _Sync Options_, switch the _Playback Mode_to _Native (Direct Paths)_
+9. In the PKC Settings under _Sync Options_, switch the _Playback Mode_ to _Native (Direct Paths)_
 10. Under _Customize Paths_, set the following options:
     * **Windows Server**:
         * Enable _Plex UNC paths..._
