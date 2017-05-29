@@ -44,7 +44,7 @@ This will work for every setup, as you will change to media locations Plex point
             * _Replace Plex MOVIE with_: `smb://myNas/` (!!)
         * Thus, `/media/myNas/<whatever>` will be turned into `smb://myNas/<whatever>` for ALL your libraries of a certain kind
 11. Restart Kodi to enable the new settings!
-12. Under _Advanced_, trigger a resync with the yellow _Repair local database (force update all content)_
+12. Under _Advanced_, reset the Kodi databases with the red _Partial or full reset of Database and PKC_
 13. Restart Kodi just to be on the safe side
 
 You're done! If you messed up, Kodi playback will fail with an error message that is unfortunately unrelated to PKC.
