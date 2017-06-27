@@ -52,6 +52,9 @@ Any Kodi skin you want. It is advisable to use one where you can customize homes
 ### How can I open the movie/episode information screen in a Kodi widget instead of starting playback immediately?
 Some skins have added an OnInfo action - depending on the skin you may be able to press info to view the movie details. However, the click action for widgets is always set to play the item (this is a Kodi limitation).
 
+### PKC or Kodi use way too much of my disk space
+PKC forces Kodi to cache almost all Plex artwork to Kodi; this can easily be a couple of gigabytes. Deactivate `Force Artwork Caching` in the [PKC settings](PKC-settings#sync-options) under Sync Options, then choose `Partial or full reset of Database and PKC` (in red) under Advanced and hit Yes, Yes, No. 
+
 ### It takes a couple of seconds till my media starts playing
 Use [direct paths](Direct-Paths-Explained) or [direct play](Direct-Play) to speed up the startup of Kodi playback.
 
