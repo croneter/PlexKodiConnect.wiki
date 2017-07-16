@@ -4,7 +4,8 @@ You can use Kodi and PKC with several Plex users in a [Plex Home](https://suppor
 
 ### Setup
 
-* Set-up Plex with several users using [this Plex guide](https://support.plex.tv/hc/en-us/sections/200641063-Plex-Home). You will need a PlexPass
-* You _could_ switch Plex users from within Kodi by going to `Video - Addons - PlexKodiConnect - Sign out user`. However:
-* It is advisable to setup a dedicated Kodi profile for each Plex user. Follow [this Kodi guide](http://kodi.wiki/view/Profiles) to setup new profiles. Simply choose another Plex user per profile.
-* Using the Kodi profiles, you can use a [PIN](http://kodi.wiki/view/Profiles#The_profile_lock_preferences) to make sure your kids stay out of your stuff
+1. Set-up Plex with several users using [this Plex guide](https://support.plex.tv/hc/en-us/sections/200641063-Plex-Home). For example, set-up a user "Plex-Kids" and another user "Plex-Parents". You will need a PlexPass to do that. 
+2. Follow [this Kodi guide](http://kodi.wiki/view/Profiles) to setup a new Kodi profile for each of your Plex users. For example, set-up a profile "Kodi-Kids" and another profile "Kodi-Parents". 
+3. Log-on to each of your Kodi profiles, e.g. log-on as "Kodi-Kids". When PKC starts, choose the appropriate Plex user for each profile, e.g. "Plex-Kids". 
+    * You can change the associated Plex user at a later point of time: 
+4. Using the Kodi profiles, you can [use a PIN](http://kodi.wiki/view/Profiles#The_profile_lock_preferences) to make sure your kids stay out of your stuff
