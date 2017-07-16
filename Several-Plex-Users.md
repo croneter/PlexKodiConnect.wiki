@@ -1,6 +1,6 @@
 You can use Kodi and PKC with several Plex users in a [Plex Home](https://support.plex.tv/hc/en-us/sections/200641063-Plex-Home). 
 * You can choose to only share certain libraries with a user (e.g. kids)
-* You can have different watch states, resume points for different users. So mom already watched The Rock, the dad has not yet though.
+* You can have different watch states, resume points for different users. So mom already watched The Rock, while dad has not.
 
 ### Setup
 
