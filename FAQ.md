@@ -15,6 +15,9 @@ The official [Plex for Kodi](https://www.plex.tv/apps/computer/kodi/) addon uses
 ### Can I use PKC together with another Plex client like Plex for Kodi?
 You can try, but it's not advised to have several different Plex clients installed on the same machine. Deinstall other Plex clients if you experience issues with PKC.
 
+### Kodi is missing backgrounds / fanart and black screens show up. Kodi browsing is slow; images take a while to load
+PKC caches all artwork in the background, not during initial sync. Restart Kodi and let it sit for a while to let PKC do its magic. For ~500 movies and ~1000 episodes, 30-60 minutes should do it.
+
 ### Kodi randomly starts to play random items without me doing anything
 Deactivate the Kodi plugin 'Video Extras'
 
