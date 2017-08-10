@@ -1,3 +1,5 @@
+* [Manuals in other languages](#manuals-in-other-languages)
+
 ### Manuals In Other Languages
 Did you find a nice manual in another language? Then thanks for editing the Wiki and adding it here!
 * German/Deutsch: https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server/
