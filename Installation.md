@@ -8,7 +8,7 @@
 
 ### Manuals In Other Languages
 Did you find a nice manual in another language? Then thanks for editing the Wiki and adding it here!
-* German/Deutsch: https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server/
+* Deutsch (German): https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server/
 
 ### Important Things to Note
 This software is yet under development. The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database. 
