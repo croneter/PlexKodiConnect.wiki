@@ -1,4 +1,10 @@
-* [Manuals in other languages](#manuals-in-other-languages)
+* [**Manuals in other languages**](#manuals-in-other-languages)
+* [**Important things to note**](#important-things-to-note)
+* [**Requirements**](#requirements)
+* [**Compatibility**](#compatibility)
+* [**Installation from repository (recommended)**](#installation-from-repository-recommended)
+* [**Beta version**](#beta-version)
+* [**Manual installation (not recommended)**](#manual-installation-not-recommended)
 
 ### Manuals In Other Languages
 Did you find a nice manual in another language? Then thanks for editing the Wiki and adding it here!
