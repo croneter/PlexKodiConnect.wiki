@@ -74,3 +74,6 @@ Use the [Kodi context menu](http://kodi.wiki/view/Basic_controls#Contextual_menu
 No. This syncing is precisely the reason why PKC is fast, stable and compatible with any skin and Kodi plugin. You may have two options: 
 * Deactivate the automatic syncing of art, maybe that's enough for you. Go to the [PKC settings, Sync options](PKC-settings#sync-options), and deactivate `Force artwork caching`
 * Use [PlexBMC](http://kodi.wiki/view/Add-on:PleXBMC) if you don't want to sync at all
+
+### Gdrive (Google Drive) does not work with PKC!
+Gdrive features a [limit to the number of API calls](https://developers.google.com/drive/v3/web/handle-errors) PKC can make. After that, an API ban will block further inquiries and PKC/Plex will stop working correctly. As PKC communicates with a Plex server heavily on initial syncs, basically copying the entire metadata to Kodi, chances are that you'll reach this limit. 
