@@ -77,3 +77,6 @@ No. This syncing is precisely the reason why PKC is fast, stable and compatible 
 
 ### Gdrive (Google Drive) does not work with PKC!
 Gdrive features a [limit to the number of API calls](https://developers.google.com/drive/v3/web/handle-errors) PKC can make. After that, an API ban will block further inquiries and PKC/Plex will stop working correctly. As PKC communicates with a Plex server heavily on initial syncs, basically copying the entire metadata to Kodi, chances are that you'll reach this limit. 
+
+### Playback works, but I constantly get error messages: Error connecting, Plex media server is not reachable
+PKC needs a websocket connection using the `wss://` protocol to listen to any PMS changes. This protocol is probably being blocked. In the PKC settings under Sync Options, deactivate `Enable constant background sync`. 
