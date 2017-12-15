@@ -20,3 +20,9 @@ Unfortunately, PKC had to move its Kodi repository away from http://bintray.com/
 
 4. Navigate to the zip file that you just downloaded, select it and hit OK. 
 [[/images/repo_update03.png]]
+
+5. Kodi will automatically update your existing PKC repository with the new one.
+[[/images/repo_update04.png]]
+
+6. You can immediately check for new PKC updates now by hitting left, then `Check for updates`
+[[/images/repo_update05.png]]
