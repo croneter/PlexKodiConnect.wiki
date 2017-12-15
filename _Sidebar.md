@@ -3,6 +3,9 @@
 * [Configure PKC on first run](Configure-PKC-on-the-First-Run)
 * [PKC Settings](PKC-settings)
 
+### MANUAL INTERVENTION NEEDED
+* [Update PKC Repository](Update-PKC-Repository)
+
 ### For Kodi Beginners
 * [Install PKC Repo from ZIP file](Install-from-ZIP-file)
 * [Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
