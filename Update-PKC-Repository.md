@@ -1,6 +1,6 @@
 # In Order to Receive Automatic Updates, Do This Once
 
-Unfortunately, PKC had to move its Kodi repository away from http://bintray.com/ to Github. You will need to manually intervene ONCE. Symptoms
+Unfortunately, PKC had to move its Kodi repository away from http://bintray.com/ to Github. You will need to manually intervene ONCE if you installed PKC before December 15, 2017. Symptoms that you need to do this:
 * You will NOT receive automatic PKC updates anymore. 
 * You are not able to browse the PlexKodiConnect repository. Kodi will display an error message `Could not connect to repository.` (see image below)
 
