@@ -13,5 +13,10 @@ Unfortunately, PKC had to move its Kodi repository away from http://bintray.com/
 | [![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/stable/repository.plexkodiconnect/repository.plexkodiconnect-1.0.2.zip)  | [![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/beta/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.2.zip) |
 
 2. In Kodi, navigate to Add-ons, then navigate to the "box" image at the top left (see below)
-
 [[/images/install01.png]]
+
+3. Choose `Install from zip file`. 
+[[/images/repo_update02.png]]
+
+4. Navigate to the zip file that you just downloaded, select it and hit OK. 
+[[/images/repo_update03.png]]
