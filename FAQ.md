@@ -15,29 +15,26 @@ The official [Plex for Kodi](https://www.plex.tv/apps/computer/kodi/) addon uses
 ### Can I use PKC together with another Plex client like Plex for Kodi?
 You can try, but it's not advised to have several different Plex clients installed on the same machine. Deinstall other Plex clients if you experience issues with PKC.
 
+### My Kodi addon/plugin <insert-name-here> does not work
+Try setting up PKC with [Direct Paths](Direct-Paths-Explained) and try again. Seriously.
+
+### PKC and Kodi show all my different movie libraries jumbled together
+Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
+
+### Plex pictures/fotos do not work
+Due to a Kodi bug, you need to navigate via `Pictures` -> `Picture Addons` -> `PlexKodiConnect` -> ... If you have videos included in your picture library, they in turn won't work - it's either or, unfortunately.
+
+### Navigating to certain PKC content is taking too many clicks
+You can customize Kodi to your heart's content. Link that content directly on your Kodi homescreen! See e.g. [Customize Your Homescreen](https://github.com/croneter/PlexKodiConnect/wiki/Video-Nodes-and-Skins#customize-your-homescreen) here on the wiki.
+
 ### Kodi is missing backgrounds / fanart and black screens show up. Kodi browsing is slow; images take a while to load
 PKC caches all artwork in the background, not during initial sync. Restart Kodi and let it sit for a while to let PKC do its magic. For ~500 movies and ~1000 episodes, 30-60 minutes should do it.
 
 ### Kodi randomly starts to play random items without me doing anything
 Deactivate the Kodi plugin 'Video Extras'
 
-### My Raspberry Pi (or other low-powered device) crashes
-Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
-
-### My device still crashes on the initial sync (e.g. WeTek)
-Kodi sometimes still has memory management issues. Try to disable `Force artwork caching` in the [PKC settings](PKC-settings#sync-options)
-
-### My Kodi addon/plugin XYZ does not work
-Try setting up PKC with [Direct Paths](Direct-Paths-Explained) and try again
-
-### PKC and Kodi show all my different movie libraries jumbled together
-Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
-
-### When I startup Kodi, PKC starts to sync many items from my Plex Media Server
-This is caused by your PMS scanning and changing your media often. Go to your [PMS settings, library](https://support.plex.tv/hc/en-us/articles/200289526-Library). Deactivate `Update my library periodically`.
-
 ### PKC's initial sync is very slow
-Unfortunately, no. You can, however, copy a 'finished' PKC from e.g. a faster Kodi machine to a slower one. Simply make a backup [with this Kodi plugin](http://kodi.wiki/view/Add-on:Backup) and import it on the new machine using the same plugin.    
+Unfortunately, there is no cure, as this is probably caused by the PMS. You can, however, copy a 'finished' PKC from e.g. a faster Kodi machine to a slower one. Simply make a backup [with this Kodi plugin](http://kodi.wiki/view/Add-on:Backup) and import it on the new machine using the same plugin.    
 Make sure to `Generate a new unique device Id` in the [PKC Settings - Advanced](PKC-settings#advanced) on the cloned machine!
 
 ### Can I use my [Kodi MySQL plugin](http://kodi.wiki/view/MySQL/Setting_up_Kodi)?
@@ -80,3 +77,9 @@ Gdrive features a [limit to the number of API calls](https://developers.google.c
 
 ### Playback works, but I constantly get error messages: Error connecting, Plex media server is not reachable
 PKC needs a websocket connection using the `wss://` protocol to listen to any PMS changes. This protocol is probably being blocked, e.g. by your cloudflare setup. In the [PKC settings under Sync options](PKC-settings#sync-options), deactivate `Enable constant background sync`. 
+
+### My Raspberry Pi (or other low-powered device) crashes
+Try lowering the number of threads in the [PKC settings](PKC-settings#sync-options) under Sync Options. Yes, go down to 1. If that does not help, try reducing 'Maximum items to request from the server at once'. Don't forget to reboot Kodi each time you changed something
+
+### My device still crashes on the initial sync (e.g. WeTek)
+Kodi sometimes still has memory management issues. Try to disable `Force artwork caching` in the [PKC settings](PKC-settings#sync-options)
