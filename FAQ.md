@@ -28,7 +28,7 @@ Due to a Kodi bug, you need to navigate via `Pictures` -> `Picture Addons` -> `P
 You can customize Kodi to your heart's content. Link that content directly on your Kodi homescreen! See e.g. [Customize Your Homescreen](https://github.com/croneter/PlexKodiConnect/wiki/Video-Nodes-and-Skins#customize-your-homescreen) here on the wiki.
 
 ### Kodi is missing backgrounds / fanart and black screens show up. Kodi browsing is slow; images take a while to load
-PKC caches all artwork in the background, not during initial sync. Restart Kodi and let it sit for a while to let PKC do its magic. For ~500 movies and ~1000 episodes, 30-60 minutes should do it.
+PKC caches all artwork in the background, not during initial sync. Restart Kodi and let it sit for a while to let PKC do its magic. For ~500 movies and ~1000 episodes, 30-60 minutes should do it.    
 If that does not work, go to the PKC settings, then choose `Cache all images to Kodi texture cache now` under `Artwork`. Again, let PKC do its invisible magic in the background for at least 60 minutes.
 
 ### Kodi randomly starts to play random items without me doing anything
