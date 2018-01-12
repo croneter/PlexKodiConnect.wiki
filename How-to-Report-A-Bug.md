@@ -28,4 +28,4 @@ If the above did **not** help, first make sure that your bug is yet unheard of:
 
 ### I published my Plex token to some forum or Github. Anyone can now access my Plex Server!
 
-Not good - theoretically **anyone can now access your Plex Media Server**. Please follow [this Plex advice at the bottom of the page](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token) immediately.
+Not good - theoretically **anyone can now access your Plex Media Server**! Please follow [this Plex advice "Getting a New Token" at the bottom of the page](http://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token) immediately.
