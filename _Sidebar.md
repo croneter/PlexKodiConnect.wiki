@@ -22,7 +22,7 @@
 * [Multiple users](Several-Plex-Users)
 * [Multiple Plex Media Servers](Multiple-Plex-Media-Servers)
 * [Manage additional Media without Plex](Manage-additional-Media-without-Plex)
-* [Is PKC 'hacky'?](Is-PKC-hacky%3F)
+* [Is PKC 'hacky'?](Is-PKC-a-hack)
 * [FAQ](faq)
 * [Report a Bug](How-to-Report-A-Bug)
 * [How to uninstall PKC](How-to-Uninstall-PlexKodiConnect)
