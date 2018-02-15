@@ -62,6 +62,10 @@ Use [direct paths](Direct-Paths-Explained) or [direct play](Direct-Play) to spee
 ### If I download additional subtitles in Kodi, they are not saved to my media folder
 Use [direct paths](Direct-Paths-Explained) or [direct play](Direct-Play). Make sure that Kodi has writing rights to the respective folder where the movie is located. 
 
+### Casting to Kodi with Plex Companion or Amazon Alexa does not work, I cannot connect to Plex Companion or Alexa
+PKC's Plex Companion needs the Kodi webserver to be working, check the [Kodi wiki for more info](https://kodi.wiki/view/Webserver). 
+
+
 ### I cannot edit the [Kodi video nodes](http://kodi.wiki/view/Video_nodes) PKC created
 PKC force-updates its video nodes on every library sync for various reasons. Video nodes created by PKC are not designed to be changed/edited by the user. If you **still** want to change them, you need to copy the appropriate subfolder for the Plex library in question in the [Kodi userdata folder](http://kodi.wiki/view/Userdata) under `library/videos`. The subfolder's name contains `Plex` as well as the Plex library ID. Copy paste this entire subfolder under `library/videos`, then edit the copied nodes 
 
