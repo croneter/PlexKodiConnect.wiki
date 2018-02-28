@@ -11,7 +11,7 @@ Example how a Kodi homescreen could look like using Titan and Plex video nodes w
 
 1. In the standard Estuary skin, you can't customize the top level vertical menu on the left. It will always show "movies" and "tv shows". The area you can customize is the top row on the right where you see the icons for genres, years, etc. You can customize that first row to have, for example `Parents`, `Kids` or any Plex library you have. 
 2. If you do want to change to top level navigational menu, you will first need to install a skin that does support this. Follow [this Kodi tutorial](http://kodi.wiki/view/HOW-TO:Change_skins). I personally like Titan or Aeon Nox. The sky is the limit
-3. **Only if you want to separate different Plex libraries**: Customize the **shortcuts on your homescreen** (e.g. `Movies`). Unfortunately, this is dependant on the skin you are using. For most skins, navigate to:    
+3. **Only if you want to separate different Plex libraries**: Customize the **shortcuts on your homescreen** (e.g. `Movies`). Unfortunately, this is dependant on the skin you are using (the default skin Estuary doesn't allow editing of nodes). For most skins, navigate to:    
 `Settings - Skin Settings - Configure shortcuts - Edit menu shortcuts / Add (or Change) Shortcut`    
 Then pick the correct Plex library, e.g.    
 `Video Library - Movies (with a Plex icon) - Movies`    
