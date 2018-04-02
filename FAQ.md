@@ -27,6 +27,10 @@ Due to a Kodi bug, you need to navigate via `Pictures` -> `Picture Addons` -> `P
 ### Navigating to certain PKC content is taking too many clicks
 You can customize Kodi to your heart's content. Link that content directly on your Kodi homescreen! See e.g. [Customize Your Homescreen](https://github.com/croneter/PlexKodiConnect/wiki/Video-Nodes-and-Skins#customize-your-homescreen) here on the wiki.
 
+### PKC warned me that the Kodi setting "Play next video automatically" is enabled. What's that?
+If this setting is enabled in the Kodi settings under `Player settings`, then `Videos`, Kodi will put **ALL** your movies into a playqueue. Even if you only watch one movie. PKC will sync this playqueue to the Plex Media Server, which takes a while. Only after that process is finished are Kodi playstates synced to the PMS.    
+If you do not get any (early) playstate updates on Plex, deactivate this setting!
+
 ### Kodi is missing backgrounds / fanart and black screens show up. Kodi browsing is slow; images take a while to load
 PKC caches all artwork in the background, not during initial sync. Restart Kodi and let it sit for a while to let PKC do its magic. For ~500 movies and ~1000 episodes, 30-60 minutes should do it.    
 If that does not work, go to the PKC settings, then choose `Cache all images to Kodi texture cache now` under `Artwork`. Again, let PKC do its invisible magic in the background for at least 60 minutes.
