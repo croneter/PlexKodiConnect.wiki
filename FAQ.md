@@ -21,7 +21,7 @@ Try setting up PKC with [Direct Paths](Direct-Paths-Explained) and try again. Se
 ### PKC and Kodi show all my different movie libraries jumbled together
 Follow [this guide](Video-Nodes-and-Skins) to setup homescreen shortcuts in Kodi.
 
-### I cannot authenticate with plex.tv using a PIN; PKC has connection issues.
+### I cannot authenticate with plex.tv using a PIN, I get `Not yet authorized for Plex Server`, PKC has connection issues
 PKC uses secure SSL connections using `plex.direct` URLs. Be sure that your router can handle this and check https://support.plex.tv/articles/206225077-how-to-use-secure-server-connections/. You might want to use another Plex client like Plex for Android to ensure that your network setup works.
 
 ### Plex pictures/fotos do not work
