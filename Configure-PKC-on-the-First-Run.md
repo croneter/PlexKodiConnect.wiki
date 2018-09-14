@@ -3,6 +3,9 @@
 You may change any of these settings later. However, it might be necessary to resync your entire Plex library.
 
 1. PKC first prompts you to log into **plex.tv**. This is mandatory if you have several Plex users, otherwise you can skip. If PKC needs credentials to connect to your PMS, it will automatically take you back to log into plex.tv
+    * If PKC does not offer you a prompt and nothing happens after installation:
+        - navigate to `Add-ons -> Video Addons -> PlexKodiConnect --> Settings`. Then in choose `List `
+        - You will have to check the other settings and whether they are to your liking (e.g. Music sync)
 2. PKC lists all **Plex servers** that it could find in the local LAN and remote PMS outside your LAN (if you signed in to plex.tv). Pick yours. If your PMS is not listed, you may cancel. PKC will then take you to the settings where you can enter your PMS' IP address manually
 3. PKC will ask you whether you want to use **Addon (Default)** or **Native (direct paths)**. See [Direct Paths](Direct-Paths-Explained) for further information and how to set it up. If you are unsure, pick Addon (Default)! If you change this setting later, you will need to resync your library.
 4. PKC will ask whether you would like to disable **Plex Music**. If you choose Yes, no music at all will be synched to Kodi. If you choose to enable Plex Music, be aware that Kodi treats music differently and that there are [still some PKC issues](https://github.com/croneter/PlexKodiConnect/issues?utf8=%E2%9C%93&q=is%3Aissue%20music)
