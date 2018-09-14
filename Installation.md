@@ -35,7 +35,7 @@ This method allows for an easier installation and - above all - automatic update
 [![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/stable/repository.plexkodiconnect/repository.plexkodiconnect-1.0.2.zip)
 2. Follow this [guideline to install the file you just downloaded in Kodi](Install-from-ZIP-file)
 3. Install the PlexKodiConnect Video Add-On from the new PlexKodiConnect Repository you just installed. See here for a [detailed walk-through](Install-PKC-from-PKC-Repo)
-4. Configure PKC: keep reading and see below!!
+4. You can now easily connect to your Plex Media Server: Continue with [configure PKC](Configure-PKC-on-the-First-Run)
 
 Why is PKC not "officially" available via the standard Kodi repository? PKC messes with your Kodi databases, something the [Kodi devs don't want to support](Is-PKC-'hacky'%3F). 
 
