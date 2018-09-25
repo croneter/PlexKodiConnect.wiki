@@ -3,9 +3,9 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
 1. Setup **directories shared over SMB** (typically, but any network protocol supported by Kodi should work, like NFS) on the server where your media lies (this might not be where your Plex Media Server is): 
     * See [here for Windows](http://kodi.wiki/view/SMB/Windows),
     * [here for Mac](http://kodi.wiki/view/SMB/Mac)
-        * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names
+        * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names  when SMB is used
     * and [here for Linux](http://kodi.wiki/view/Samba)
-        * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names
+        * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names when SMB is used
 2. Check that your media is indeed accessible to Kodi:
     * In Kodi, start adding a Video source [following this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 only - **NOT** to the end!
     * If you manage to navigate to your media, it is indeed accessible to Kodi
