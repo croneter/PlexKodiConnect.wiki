@@ -1,6 +1,6 @@
 # Your Media needs to be accessible!
 Your movies and TV shows need to be directly accessible to Kodi to use direct paths. 
-1. Setup **directories shared over SMB** on the server where your media lies (this might not be where your Plex Media Server is): 
+1. Setup **directories shared over SMB** (typically, but any network protocol supported by Kodi should work, like NFS) on the server where your media lies (this might not be where your Plex Media Server is): 
     * See [here for Windows](http://kodi.wiki/view/SMB/Windows),
     * [here for Mac](http://kodi.wiki/view/SMB/Mac)
         * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names
