@@ -50,7 +50,7 @@ Make sure that all paths are exactly spelled as you created them.
         * Thus, `/media/myNas/<whatever>` will be turned into `smb://myNas/<whatever>` for ALL your libraries of a certain kind
     * **Windows Server / Linux clients (Shield TV etc.)**:
         * Double check your case sensitive paths **everywhere**
-        * For scenarios where libraries are located on different servers/endpoints, please follow this guide step 1-6, to add credentials for each location.
+        * For scenarios where libraries are located on different servers/endpoints, please follow [This](https://kodi.wiki/view/Adding_video_sources) guide step 1-6 , to add credentials for each location.
 
 
 11. Restart Kodi to enable the new settings!
