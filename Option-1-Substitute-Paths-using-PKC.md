@@ -1,6 +1,6 @@
 This approach will work for about 90% of the Plex/Kodi setups out there. 
 ```
-Be aware that all paths are potentially case-sensitive!
+Be aware that all paths are potentially case-sensitive, even when using Windows. Make sure that all paths are exactly spelled as you created them.
 ```
 
 ## Setup of the Shares
