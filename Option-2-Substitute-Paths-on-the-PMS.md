@@ -1,4 +1,8 @@
 This will work for every setup, as you will change to media locations Plex points to to network paths. You will **not** have to physically move your media files!
+```
+Be aware that all paths are potentially case-sensitive, even when using Windows.
+Make sure that all paths are exactly spelled as you created them.
+```
 
 ## Set-up the Plex Media Server using Plex Web
 3. Make tripple sure that all your [media is accessible to Kodi](Set-up-Direct-Paths)
