@@ -37,6 +37,9 @@ One working example setup:
     * Plex music categories: `E:\My-Cool-Music\music`
         * Directly shared as `\\myNAS\music`
 
+* **Windows Server / Mixed with Linux based clients (eg. Shield TV)**:
+    * **Please remember that Linux is case sensitive and Windows is not. To make it easy on yourself, add the network paths as case sensitive on your Windows based Plex server!**
+
 ## Configure PKC
 3. In the PKC Settings under _Customize Paths_, 
     * disable _Plex UNC paths...__ 
@@ -56,6 +59,7 @@ One working example setup:
         * _Replace Plex TV SHOWS with:_ `smb://myNAS/shows`
         * _Original Plex MUSIC path to replace:_ `E:\My-Cool-Music\music`
         * _Replace Plex MUSIC with:_ `smb://myNAS/music`
+
 5. In the PKC Settings under _Sync Options_, switch _Playback Mode_ to the setting _Native (Direct Paths)_
 6. Restart Kodi to enable the new settings!
 7. Under _Advanced_, trigger a resync with the yellow _Repair local database (force update all content)_
