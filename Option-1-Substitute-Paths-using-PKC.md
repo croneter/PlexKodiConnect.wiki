@@ -1,4 +1,7 @@
 This approach will work for about 90% of the Plex/Kodi setups out there. 
+```
+Be aware that all paths are potentially case-sensitive!
+```
 
 ## Setup of the Shares
 If [your media is accessible](Set-up-Direct-Paths) as follows, then this approach should work for you:
