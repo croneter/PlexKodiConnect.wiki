@@ -37,9 +37,6 @@ One working example setup:
     * Plex music categories: `E:\My-Cool-Music\music`
         * Directly shared as `\\myNAS\music`
 
-* **Windows Server / Mixed with Linux based clients (eg. Shield TV)**:
-    * **Please remember that Linux is case sensitive and Windows is not. To make it easy on yourself, add the network paths as case sensitive on your Windows based Plex server!**
-
 ## Configure PKC
 3. In the PKC Settings under _Customize Paths_, 
     * disable _Plex UNC paths...__ 
