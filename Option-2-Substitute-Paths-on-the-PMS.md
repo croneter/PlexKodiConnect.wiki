@@ -41,12 +41,18 @@ Make sure that all paths are exactly spelled as you created them.
     * **Windows Server**:
         * Enable _Plex UNC paths..._
         * Disable _Replace Plex paths..._
+
     * **Linux/Mac Server**:
         * Disable _Plex UNC paths..._
         * Enable _Replace Plex paths..._ and plug-in the original mount points to be replaced by the SMB paths. In our example:
             * _Original Plex MOVIE path to replace_: `/media/myNas/` (!!)
             * _Replace Plex MOVIE with_: `smb://myNas/` (!!)
         * Thus, `/media/myNas/<whatever>` will be turned into `smb://myNas/<whatever>` for ALL your libraries of a certain kind
+    * **Windows Server / Linux clients (Shield TV etc.)**:
+        * Double check your case sensitive paths **everywhere**
+        * For scenarios where libraries are located on different servers/endpoints, please follow this guide step 1-6, to add credentials for each location.
+
+
 11. Restart Kodi to enable the new settings!
 12. Under _Advanced_, reset the Kodi databases with the red _Partial or full reset of Database and PKC_
 13. Restart Kodi just to be on the safe side
