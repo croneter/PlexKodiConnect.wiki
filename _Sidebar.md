@@ -26,3 +26,4 @@
 * [FAQ](faq)
 * [Report a Bug](How-to-Report-A-Bug)
 * [How to uninstall PKC](How-to-Uninstall-PlexKodiConnect)
+* [How to automatically delete playlists](How-to-automatically-delete-playlists)
