@@ -3,8 +3,8 @@
 If you've been testing PKC thoroughly, it's possible that you unintentionally put PKC in a state where it kept spawning playlists on both the Plex and Kodi side. Using Plex Web, you'll see potentially hundreds to thousands of playlists listed, all of them ending in a digit like `_15`.
 
 ## Step-by-step guide
-1. Quit **ALL** Kodi instances that have PKC up and running
-2. On every Kodi instance, delete the `Database` folder in the [Kodi userdata folder](https://kodi.wiki/view/Userdata). Also do this for all the Kodi profiles in the `profiles` folder, if you're using different Kodi users
+1. Exit **EVERY** Kodi instance that has PKC up and running
+2. For every Kodi instance with PKC, delete the `Database` folder in the [Kodi userdata folder](https://kodi.wiki/view/Userdata). Also do this for all the Kodi profiles in the `profiles` folder, if you're using different Kodi users
 3. Also delete the `playlists` folder of the userdata folder and also do this for all profiles
 4. Using Plex Web, navigate to a single movie or show's information page. Hit the three dots `...` at the top right, then `Show Information`, then `Show XML-file`. A new browser window opens
 5. The URL of the new browser window will be something like this:
