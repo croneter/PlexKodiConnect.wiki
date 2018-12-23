@@ -1,6 +1,6 @@
 # How to delete all playlists from both Plex and Kodi
 
-If you've been testing PKC thoroughly, it's possible that you unintentionally put PKC in a state where it kept spawning playlists on both the Plex and Kodi side. Using Plex Web, you'll see potentially hundreds to thousands of playlists listed, all of them ending in a digit like `_15`.
+If you've been testing PKC thoroughly, it's possible that you unintentionally put PKC in a state where it kept spawning playlists on both the Plex and Kodi side. Using Plex Web, you'll see potentially **hundreds to thousands of playlists** listed, all of them ending in a digit like `_15`.
 
 ## Get all the info you need to delete the playlists
 1. Exit **EVERY** Kodi instance that has PKC up and running
