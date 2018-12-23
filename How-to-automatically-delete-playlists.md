@@ -6,8 +6,8 @@ If you've been testing PKC thoroughly, it's possible that you unintentionally pu
 1. Quit **ALL** Kodi instances that have PKC up and running
 2. On every Kodi instance, delete the `Database` folder in the [Kodi userdata folder](https://kodi.wiki/view/Userdata). Also do this for all the Kodi profiles in the `profiles` folder, if you're using different Kodi users
 3. Also delete the `playlists` folder of the userdata folder and also do this for all profiles
-3. Using Plex Web, navigate to a single movie or show's information page. Hit the three dots `...` at the top right, then `Show Information`, then `Show XML-file`. A new browser window opens
-4. The URL of the new browser window will be something like this:
+4. Using Plex Web, navigate to a single movie or show's information page. Hit the three dots `...` at the top right, then `Show Information`, then `Show XML-file`. A new browser window opens
+5. The URL of the new browser window will be something like this:
 ```
 https://82-123-96-251.7923ljfse892382.plex.direct:34698/library/metadata/12345?checkFiles=1&includeExtras=1&includeBandwidths=1&X-Plex-Token=alkjb84klafj83
 ```
