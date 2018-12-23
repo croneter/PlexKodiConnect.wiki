@@ -11,9 +11,9 @@ If you've been testing PKC thoroughly, it's possible that you unintentionally pu
 ```
 https://82-123-96-251.7923ljfse892382.plex.direct:34698/library/metadata/12345?checkFiles=1&includeExtras=1&includeBandwidths=1&X-Plex-Token=alkjb84klafj83
 ```
-For the script below, you'll need to copy-paste the following information:    
-    * PMS address: in the example above, `https://82-123-96-251.7923ljfse892382.plex.direct`
-    * PMS port: in the example above, `34698`
-    * X-Plex-Token: the string directly after the `=`, in the example above `alkjb84klafj83`
+For the script below, you'll need to copy-paste the following information:
+* PMS address: in the example above, `https://82-123-96-251.7923ljfse892382.plex.direct`
+* PMS port: in the example above, `34698`
+* X-Plex-Token: the string directly after the `=`, in the example above `alkjb84klafj83`
 
 Here is a Python script that will automatically delete these playlists from the PMS. 
