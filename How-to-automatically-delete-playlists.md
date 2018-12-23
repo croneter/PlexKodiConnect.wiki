@@ -24,7 +24,7 @@ https://82-123-96-251.7923ljfse892382.plex.direct:34698/playlists/682194?<potent
 ## Delete the playlists automatically
 **WARNING:** All playlists with an ID higher than the one noted above (`682194`) will be deleted.
 
-Run the following Python script on any machine with network/internet access to your PMS:
+Run the following Python script on any machine with network/internet access to your PMS. Both Python 2 and Python 3 will work.
 ```python
 import requests
 import threading
