@@ -14,6 +14,12 @@ https://82-123-96-251.7923ljfse892382.plex.direct:34698/library/metadata/12345?c
 For the script below, you'll need to copy-paste the following information:
 * PMS address: in the example above, `https://82-123-96-251.7923ljfse892382.plex.direct`
 * PMS port: in the example above, `34698`
-* X-Plex-Token: the string directly after the `=`, in the example above `alkjb84klafj83`
+* Your PMS token (don't share that with anyone!!): the string directly after the `X-Plex-Token=`, in the example above `alkjb84klafj83`
+6. Using Plex Web, navigate into the very first playlist that is listed. The browser window's URL will be something like this:
+```
+https://82-123-96-251.7923ljfse892382.plex.direct:34698/playlists/682194?<potentially-more-stuff>
+```
+* Copy the playlist ID from the URL, in the example above `682194`
+
 
 Here is a Python script that will automatically delete these playlists from the PMS. 
