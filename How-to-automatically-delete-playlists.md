@@ -4,7 +4,7 @@ If you've been testing PKC thoroughly, it's possible that you unintentionally pu
 
 ## Get all the info you need to delete the playlists
 1. Exit **EVERY** Kodi instance that has PKC up and running
-2. For every Kodi instance with PKC, delete the `Database` folder in the [Kodi userdata folder](https://kodi.wiki/view/Userdata). Also do this for all the Kodi profiles in the `profiles` folder, if you're using different Kodi users
+2. For every Kodi instance with PKC, delete all subfolders and files **except** `Addons27.db` in the `Database` folder in the [Kodi userdata folder](https://kodi.wiki/view/Userdata). Also do this for all the Kodi profiles in the `profiles` folder, if you're using different Kodi users
 3. Also delete the `playlists` folder of the userdata folder and also do this for all profiles
 4. Using Plex Web, navigate to a single movie or show's information page. Hit the three dots `...` at the top right, then `Show Information`, then `Show XML-file`. A new browser window opens
 5. The URL of the new browser window will be something like this:
@@ -24,7 +24,9 @@ https://82-123-96-251.7923ljfse892382.plex.direct:34698/playlists/682194?<potent
 ## Delete the playlists automatically
 **WARNING:** All playlists with an ID higher than the one noted above (`682194`) will be deleted.
 
-Run the following Python script on any machine with network/internet access to your PMS. Both Python 2 and Python 3 will work. Replace the values with the ones you retrieved using the steps above.
+* Run the following Python script on any machine with network/internet access to your PMS. Both Python 2 and Python 3 will work. Replace the values with the ones you retrieved using the steps above.
+* Once you're satisfied with the results (check using Plex Web), restart Kodi and manually reset the Kodi database in the PKC settings under `Advanced`
+
 ```python
 import requests
 import threading
