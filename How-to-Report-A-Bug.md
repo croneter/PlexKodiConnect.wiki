@@ -28,4 +28,5 @@ If the above did **not** help, first make sure that your bug is yet unheard of:
 
 ### I published my Plex token to some forum or Github. Anyone can now access my Plex Server!
 
-Not good - theoretically **anyone can now access your Plex Media Server**! Please follow [this Plex advice "Getting a New Token" at the bottom of the page](http://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token) immediately.
+Not good - theoretically **anyone can now access your Plex Media Server**! Please revoke the specific `PlexKodiConnect` token by using Plex Web and navigating to Settings - `Authorized Devices` and deleting the device where you took the log file from. When in doubt, delete all PlexKodiConnect tokens
+
