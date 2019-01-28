@@ -10,7 +10,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * In Kodi, start adding a Video source [following this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 only - **NOT** to the end!
     * If you manage to navigate to your media, it is indeed accessible to Kodi
     * Hit `Cancel` in step 6
-3. Your path additionally needs to be explicitly listed in `sources.xml`! If all your media resides e.g. on `smb://server`, then your sources.xml needs to have a single entry like this (no need to have an entry per Plex library). See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info 
+3. Your path additionally needs to be explicitly listed in `sources.xml`! If all your media resides e.g. on `smb://server`, then your `sources.xml` needs to have a single entry like this (there is e.g. no need to have an entry per Plex library or per sub-folder). See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info 
 ```xml
 <sources>
     ...
