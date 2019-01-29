@@ -12,6 +12,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * Hit `Cancel` in step 6
 3. Your path additionally needs to be explicitly listed in `sources.xml`! If all your media resides e.g. on `smb://server`, then your `sources.xml` needs to have a specific entry (see code snippet below). There is no need to have an entry per Plex library or per sub-folder. To let PKC help you with that, navigate to the PKC settings `Advanced` section, then `Set network credentials for Direct Paths and direct play`
 [[/images/direct_paths_01.png]]
+Example xml entry for `server`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
 ```xml
 <sources>
     ...
@@ -26,7 +27,6 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     ...
 </sources>
 ```
-Example xml entry for `server`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
 
 
 **If this doesn't work for you, then direct paths won't work for you!**
