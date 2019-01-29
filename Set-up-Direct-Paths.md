@@ -6,13 +6,10 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
         * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names  when SMB is used
     * and [here for Linux](http://kodi.wiki/view/Samba)
         * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names when SMB is used
-2. Check that your media is indeed accessible to Kodi:
-    * In Kodi, start adding a Video source [following this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 only - **NOT** to the end!
-    * If you manage to navigate to your media, it is indeed accessible to Kodi
-    * Hit `Cancel` in step 6
-3. Your path additionally needs to be explicitly listed in `sources.xml`! If all your media resides e.g. on `smb://server`, then your `sources.xml` needs to have a specific entry (see code snippet below). There is no need to have an entry per Plex library or per sub-folder. To let PKC help you with that, navigate to the PKC settings `Advanced` section, then `Set network credentials for Direct Paths and direct play`
+
+2. Your path(s) additionally needs to be explicitly listed in `sources.xml` as well as its username and password in `passwords.xml`! PKC automatically does this for you: navigate to the PKC settings `Advanced` section, then `Set network credentials for Direct Paths and direct play`
 [[/images/direct_paths_01.png]]
-Example xml entry for `server`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
+    * Example xml entry for `server` in `sources.xml`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
 ```xml
 <sources>
     ...
@@ -27,7 +24,23 @@ Example xml entry for `server`. See the [Kodi wiki](https://kodi.wiki/view/Sourc
     ...
 </sources>
 ```
+    * Example xml entry for `server` in `passwords.xml`. Be aware that both username and password are URL-escaped! (thus a space ` ` becomes `%20`)
+```xml
+<passwords>
+    ...
+    <path>
+        <from pathversion="1">smb://server/</from>
+        <to pathversion="1">smb://USERNAME:PASSWORD@server/</to>
+    </path>
+    ...
+</passwords>
 
+```
+
+3. Check that your media is indeed accessible to Kodi:
+    * In Kodi, start adding a Video source [following this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 only - **NOT** to the end!
+    * If you manage to navigate to your media, it is indeed accessible to Kodi
+    * Hit `Cancel` in step 6
 
 **If this doesn't work for you, then direct paths won't work for you!**
 
