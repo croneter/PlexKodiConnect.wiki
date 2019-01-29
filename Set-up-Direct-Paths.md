@@ -22,7 +22,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     </files>
 </sources>
 ```
-
+    
     * Example xml entry for `server` in `passwords.xml`. Be aware that both username and password are URL-escaped! (thus a space ` ` becomes `%20`)
 
 ```xml
