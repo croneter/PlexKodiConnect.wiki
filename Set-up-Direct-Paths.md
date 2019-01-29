@@ -19,7 +19,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
         <source>
             <name>PKC server</name>
             <path pathversion="1">smb://server/</path>
-            <allowsharing>true</allowsharing>
+            <allowsharing>false</allowsharing>
         </source>
     </files>
 </sources>
@@ -43,7 +43,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * If you manage to navigate to your media, it is indeed accessible to Kodi
     * Hit `Cancel` in step 6
 
-**If this doesn't work for you, then direct paths won't work for you!**
+### If this doesn't work for you, then direct paths won't work for you!
 
 If you managed to access your media on the LAN with Kodi, you now have two possible ways to setup direct paths:
 * [Option 1: let PKC substitute paths (works 90% of the time)](Option-1-Substitute-Paths-using-PKC)
