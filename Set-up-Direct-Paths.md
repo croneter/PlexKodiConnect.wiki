@@ -7,16 +7,17 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * and [here for Linux](http://kodi.wiki/view/Samba)
         * Beware that you [cannot use characters](Troubleshooting-Direct-Paths) like `\:*?"<>|` in path or file names when SMB is used
 
-2. Your path(s) additionally needs to be explicitly listed in `sources.xml` as well as its username and password in `passwords.xml`! PKC automatically does this for you: navigate to the PKC settings `Advanced` section, then `Set network credentials for Direct Paths and direct play`    
+2. Your path(s) additionally needs to be explicitly listed in `sources.xml` as well as its username and password in `passwords.xml`! PKC automatically does this for you: navigate to the PKC settings `Sync options` section, then `Set network credentials for Direct Paths and direct play`
+    * Make sure that you have set a password. Not setting a password or leaving it "empty" is known to cause issues    
 
 [[/images/direct_paths_01.png]]
-* Example xml entry for `server` in `sources.xml`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
+* Example xml entry for `server` in `sources.xml` (automatically done by PKC). See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
 ```xml
 <sources>
     <files>
         <default pathversion="1"></default>
         <source>
-            <name>PKC example entry for server</name>
+            <name>PKC server</name>
             <path pathversion="1">smb://server/</path>
             <allowsharing>true</allowsharing>
         </source>
