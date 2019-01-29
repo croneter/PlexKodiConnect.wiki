@@ -12,7 +12,6 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
     * Example xml entry for `server` in `sources.xml`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
 ```xml
 <sources>
-    ...
     <files>
         <default pathversion="1"></default>
         <source>
@@ -21,18 +20,17 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
             <allowsharing>true</allowsharing>
         </source>
     </files>
-    ...
 </sources>
 ```
+
     * Example xml entry for `server` in `passwords.xml`. Be aware that both username and password are URL-escaped! (thus a space ` ` becomes `%20`)
+
 ```xml
 <passwords>
-    ...
     <path>
         <from pathversion="1">smb://server/</from>
         <to pathversion="1">smb://USERNAME:PASSWORD@server/</to>
     </path>
-    ...
 </passwords>
 
 ```
