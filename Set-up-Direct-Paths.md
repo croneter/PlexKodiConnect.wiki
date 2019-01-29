@@ -1,4 +1,4 @@
-# Prerequisit: Kodi needs to be able to access your media!
+# Kodi needs to be able to access your media!
 Your movies and TV shows need to be directly accessible to Kodi - and not PKC - in order to use Direct Paths. This is a guide on how to accomplish just that.
 
 ## 1. Setup your media server shares
