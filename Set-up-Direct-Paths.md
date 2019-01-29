@@ -1,5 +1,5 @@
-# Your Media needs to be accessible!
-Your movies and TV shows need to be directly accessible to Kodi to use direct paths. 
+# Prerequisit: Kodi needs to be able to access your media!
+Your movies and TV shows need to be directly accessible to Kodi - and not PKC - in order to use Direct Paths. This is a guide on how to accomplish just that.
 
 ## 1. Setup your media server shares
 Setup **directories shared over SMB** (typically, but any network protocol supported by Kodi should work, like NFS) on the server where your media lies (this might not be where your Plex Media Server is): 
