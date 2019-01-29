@@ -10,7 +10,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
 2. Your path(s) additionally needs to be explicitly listed in `sources.xml` as well as its username and password in `passwords.xml`! PKC automatically does this for you: navigate to the PKC settings `Advanced` section, then `Set network credentials for Direct Paths and direct play`    
 
 [[/images/direct_paths_01.png]]
-    * Example xml entry for `server` in `sources.xml`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
+* Example xml entry for `server` in `sources.xml`. See the [Kodi wiki](https://kodi.wiki/view/Sources.xml) for more info
 ```xml
 <sources>
     <files>
@@ -25,7 +25,7 @@ Your movies and TV shows need to be directly accessible to Kodi to use direct pa
 ```    
 
 
-    * Example xml entry for `server` in `passwords.xml`. Be aware that both username and password are URL-escaped! (thus a space ` ` becomes `%20`)
+* Example xml entry for `server` in `passwords.xml`. Be aware that both username and password are URL-escaped! (thus a space ` ` becomes `%20`)
 
 ```xml
 <passwords>
