@@ -49,7 +49,7 @@ Check that your media is indeed accessible to Kodi:
 
 **If step number 3 does not work for you, then Direct Paths won't work for you!**
 
-## 4. Setting up Plex and PKC
+## 4. Continue to set-up Plex and PKC
 If you managed to access your media on the LAN with Kodi, you now have two possible ways to setup direct paths:
 * [Option 1: let PKC substitute paths (works 90% of the time)](Option-1-Substitute-Paths-using-PKC)
 * [Option 2: substitute paths on the PMS (works 100% of the time)](Option-2-Substitute-Paths-on-the-PMS)
