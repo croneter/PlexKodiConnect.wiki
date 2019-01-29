@@ -41,7 +41,7 @@ Your path(s) additionally needs to be explicitly listed in `sources.xml` as well
 
 ```
 
-## 3. Check whether media is accessible
+## 3. Check if Kodi can access your media
 Check that your media is indeed accessible to Kodi:
 * In Kodi, start adding a Video source [following this guide](http://kodi.wiki/view/Adding_video_sources) from step 1 to 6 only - **NOT** to the end!
 * If you manage to navigate to your media, it is indeed accessible to Kodi
