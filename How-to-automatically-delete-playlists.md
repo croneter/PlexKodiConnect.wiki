@@ -6,7 +6,7 @@ If you've been testing PKC thoroughly, it's possible that you unintentionally pu
 1. Exit **EVERY** Kodi instance that has PKC up and running
 2. For every Kodi instance with PKC, delete all subfolders and files **except** `Addons27.db` in the `Database` folder in the [Kodi userdata folder](https://kodi.wiki/view/Userdata). Also do this for all the Kodi profiles in the `profiles` folder, if you're using different Kodi users
 3. Also delete the `playlists` folder of the userdata folder and also do this for all profiles
-4. Do NOT restart Kodi until you're finished!
+4. Do **NOT** restart Kodi until you're finished!
 
 ## Delete all playlists on the Plex side
 ### Easy first method to delete all playlists
