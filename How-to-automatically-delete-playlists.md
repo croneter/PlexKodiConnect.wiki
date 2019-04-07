@@ -10,7 +10,7 @@ If you've been testing PKC thoroughly, it's possible that you unintentionally pu
 
 ## Delete all playlists on the Plex side
 ### Easy first method to delete all playlists
-This might **or might not** work for you! If you have to many playlists, please follow the second method below!
+This might **or might not** work for you! If you have to many playlists, please follow the [difficult second method](How-to-automatically-delete-playlists#difficult-second-method-to-delete-all-playlists) below!
 1. Using Plex Web, navigate to `Playlists` using the panel on the left side of the screen. You will see many, many playlists
 2. Mark/select the very first playlist. Scroll down to the last item, press the `Shift`-key and select the last playlist. All playlists will be selected. This might take a while!
 3. At the top right of the screen, hit the three dots `...`, then `Delete playlists`
