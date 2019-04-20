@@ -19,7 +19,8 @@ This might **or might not** work for you! If you have to many playlists, please 
 1. Make sure that your Plex Media Server is **NOT** running!
 2. Get the `PATH` where Plex stores your server data, e.g. with the help of [this Plex support article](https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/)
     - Example: `C:/users/username-i-need-to-replace/AppData/Local/Plex Media Server`
-3. Use the Python 3 script below and replace the `PATH` variable with your path from point 2. above.
+3. Run the Python 3 script below after you replaced the `PATH` variable with your own path from step 2 above.
+    - If you don't know how to run a Python script, see e.g. [this link](https://realpython.com/installing-python/)
 
 ```python
 # -*- coding: utf-8 -*-
