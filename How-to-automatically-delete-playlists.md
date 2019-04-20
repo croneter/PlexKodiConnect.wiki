@@ -16,6 +16,70 @@ This might **or might not** work for you! If you have to many playlists, please 
 3. At the top right of the screen, hit the three dots `...`, then `Delete playlists`
 
 ### Difficult second method to delete all playlists
+1. Make sure that your Plex Media Server is **NOT** running!
+2. Get the `PATH` where Plex stores your server data, e.g. with the help of [this Plex support article](https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/)
+    - Example: `C:/users/username-i-need-to-replace/AppData/Local/Plex Media Server`
+3. Use the Python 3 script below and replace the `PATH` variable with your path from point 2. above.
+
+```python
+# -*- coding: utf-8 -*-
+"""
+Python 3 only!
+WARNING: this script will delete all your existing Plex playlists!
+
+Be sure that your Plex Media Server is NOT running when executing this script
+"""
+import sqlite3
+import pathlib
+import shutil
+
+# Path to your Plex Media Server. Even for Windows, use forward slashes instead
+# of backward slashes!
+# Example:
+# PATH = 'C:/users/username-i-need-to-replace/AppData/Local/Plex Media Server'
+#
+# Don't know where your Plex Media Server stores your data? See
+# https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/
+PATH = 'C:/users/username-i-need-to-replace/AppData/Local/Plex Media Server'
+
+
+def main():
+    path = pathlib.Path(PATH)
+    if not path.exists():
+        print('Path to Plex data directory not found!\n%s' % path)
+        return
+    original = path / 'Plug-in Support' / 'Databases' / 'com.plexapp.plugins.library.db'
+    backup = path / 'Plug-in Support' / 'Databases' / 'com.plexapp.plugins.library.db.BACKUP'
+    if not original.exists():
+        print('com.plexapp.plugins.library.db not found!\n%s' % path)
+        return
+    print('Making a backup of the Plex database:\n%s' % backup)
+    try:
+        shutil.copyfile(original, backup)
+    except (OSError, IOError) as error:
+        print('Error encountered while creating a backup:')
+        print(error)
+        print('Do you have writing access to the Plex data directory?')
+        return
+    conn = sqlite3.connect(original, timeout=10.0)
+    cursor = conn.cursor()
+    # Need to drop an index first, just like when repairing the Plex DB
+    cursor.execute("DROP index IF EXISTS 'index_title_sort_naturalsort'")
+    # Let's also delete this, just like when repairing the Plex DB
+    cursor.execute("DELETE FROM schema_migrations WHERE version='20180501000000'")
+    # Actually deleting all playlists now - 15 represents Plex playlists
+    cursor.execute('DELETE FROM metadata_items WHERE metadata_type = ?',
+                   (15, ))
+    conn.commit()
+    conn.close()
+    print('Done')
+
+
+if __name__ == '__main__':
+    main()
+```
+
+### Difficult third method to delete all playlists
 #### Get all the info you need to delete the playlists
 1. Using Plex Web, navigate to a single movie or show's information page. Hit the three dots `...` at the top right, then `Show Information`, then `Show XML-file`. A new browser window opens
 2. The URL of the new browser window will be something like this:
