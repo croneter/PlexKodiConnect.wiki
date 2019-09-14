@@ -20,7 +20,7 @@
 | :-------------: | :-------------: | :-------------: | 
 | Plex.nodes.total | window property [int 0-n] | Total number of Plex sections |
 | [ID]      | [int 0-n] | id of a certain Plex section. Sections are continuously numbered starting with zero. n corresponds to ```(Plex.nodes.total - 1)``` |
-| [TARGET] | string | Name of the widget / Plex node, e.g. `ondeck`. [See here for a complete list for both movies and tv shows](https://github.com/croneter/PlexKodiConnect/blob/master/resources/lib/library_sync/nodes.py). |
+| [NODE] | string | Name of the widget / Plex node, e.g. `ondeck`. [See here for a complete list for both movies and tv shows](https://github.com/croneter/PlexKodiConnect/blob/master/resources/lib/library_sync/nodes.py). |
 
 Get a window property ```variable``` via 
 ```
@@ -60,10 +60,10 @@ Example: <a name="homeexample"></a>
 <control type="list">
    ...
 
-   <content target="videos" limit="30">$INFO[Window(Home).Property(Plex.nodes.[ID].[TARGET].content)]</content>
+   <content target="videos" limit="30">$INFO[Window(Home).Property(Plex.nodes.[ID].[NODE].content)]</content>
 </control>
 ```
-```ID: 0-20, TARGET: ondeck, recent, recommended, genres, lastplayed, random, sets, all```
+```ID: 0-20, NODE: ondeck, recent, recommended, genres, lastplayed, random, sets, all```
 
 Example: <a name="widgetexample"></a>
 ```
