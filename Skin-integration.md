@@ -1,4 +1,5 @@
 ##### Table of Contents  
+* [Variables](#variables)
 * [Home menu](#home)
   * [Example](#homeexample)
 * [Widgets](#widget)
