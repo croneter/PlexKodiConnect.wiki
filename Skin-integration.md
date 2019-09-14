@@ -1,4 +1,3 @@
-# Skin integration
 ##### Table of Contents  
 * [Home menu](#home)
   * [Example](#homeexample)
