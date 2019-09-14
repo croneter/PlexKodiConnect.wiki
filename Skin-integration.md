@@ -20,7 +20,7 @@
 | :-------------: | :-------------: | :-------------: | 
 | Plex.nodes.total | window property [int 0-n] | Total number of Plex sections |
 | [ID]      | [int 0-n] | id of a certain Plex section. Sections are continuously numbered starting with zero. n corresponds to ```(Plex.nodes.total - 1)``` |
-| [NODE] | string | Name of the widget / Plex node, e.g. `ondeck`. [See here for a complete list for both movies and tv shows](https://github.com/croneter/PlexKodiConnect/blob/master/resources/lib/library_sync/nodes.py). |
+| [NODE] | string | Name of the widget / Plex node, e.g. `ondeck`. [See here for a complete list for both movies and tv shows](https://github.com/croneter/PlexKodiConnect/blob/master/resources/lib/library_sync/nodes.py) - use the `node_type`. |
 
 Get a window property ```variable``` via 
 ```
