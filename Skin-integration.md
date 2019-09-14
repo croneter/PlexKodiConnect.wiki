@@ -25,7 +25,7 @@
 | Plex.nodes.[ID].path | window property, string | Path for Kodi to this node |
 | Plex.nodes.[ID].type | window property, string | Type of items of this node, e.g. `movies`, `tvshows`, `seasons`, `episodes` |
 
-Get a window property ```variable``` via 
+You need to supply ```[ID]``` and ```[NODE]```, the rest will be supplied by PKC. Get a window property ```variable``` via 
 ```
 Window(Home).Property(variable)
 ```
