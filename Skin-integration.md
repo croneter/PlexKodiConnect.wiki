@@ -18,7 +18,8 @@
 | Variable | Type  | Meaning
 | :-------------: | :-------------: | :-------------: | 
 | Plex.nodes.total | window property [int 0-n] | Total number of Plex sections |
-| [ID]      | [int 0-n] | id of a certain Plex section. n corresponds to ```(Plex.nodes.total - 1)``` |
+| [ID]      | [int 0-n] | id of a certain Plex section. Sections are continuously numbered starting with zero. n corresponds to ```(Plex.nodes.total - 1)``` |
+| [TARGET] | string | Name of the widget / Plex node |
 
 Get a window property ```variable``` via 
 ```
