@@ -13,6 +13,19 @@
   * [Playlists](#playlists)
   * [Plugins](#plugins)
 
+## Variables
+
+| Variable | Type  | Meaning
+| ------------- | ------------- | ------------- | 
+| Plex.nodes.total | window property [int 0-n] | Total number of Plex sections |
+| [ID]      | [int 0-n] | id of a certain Plex section. n corresponds to ```(Plex.nodes.total - 1)``` |
+
+Get a window property ```variable``` via 
+```
+Window(Home).Property(variable)
+```
+
+
 ## Home menu <a name="home"></a>
 ```
 <control type="list">
