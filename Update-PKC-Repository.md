@@ -6,7 +6,7 @@ Unfortunately, PKC had to move its Kodi repository away from http://bintray.com/
 
 [[/images/repo_update01.png]]
 
-1. Download the new PKC repository for Kodi and safe the file to a directory that you can easily find with Kodi:
+1. Download the new PKC repository for Kodi and save the file to a directory that you can easily find with Kodi:
 
 | Stable version | Beta version |
 |----------------|--------------|
