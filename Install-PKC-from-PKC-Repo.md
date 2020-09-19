@@ -2,7 +2,7 @@
 [[/images/install01.png]]
 2. Go to `Install from repository`:
 [[/images/install02.png]]
-3. Choose the `PlexKodiConnect Addons` (that you've already installed [here](Install-from-ZIP-file)):
+3. Choose the `PlexKodiConnect Addons` (that you've already installed [here](Install-PKC-Repository)):
 [[/images/install03.png]]
 4. Hit `Video add-ons`:
 [[/images/install04.png]]

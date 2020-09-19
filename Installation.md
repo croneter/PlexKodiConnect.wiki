@@ -30,7 +30,7 @@ This method allows for an easier installation and - above all - automatic update
         - Port: `443`
     - Download the Repository ZIP-file by pushing the button below. Put the file somewhere you can find it again using Kodi.   
 [![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/stable/repository.plexkodiconnect/repository.plexkodiconnect-1.0.2.zip)
-2. Follow this [guideline to install the file you just downloaded in Kodi](Install-from-ZIP-file)
+2. Follow the [Kodi wiki to install the file you just downloaded in Kodi](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
 3. Install the PlexKodiConnect Video Add-On from the new PlexKodiConnect Repository you just installed. See here for a [detailed walk-through](Install-PKC-from-PKC-Repo)
 4. You can now easily connect to your Plex Media Server: Continue with [configure PKC](Configure-PKC-on-the-First-Run)
 
@@ -53,10 +53,10 @@ You will **not** receive automatic updates of PlexKodiConnect.
 1. Download the dependency Kodi add-ons for both movies and tv shows: for each, hit `Clone or download`, then `Download ZIP`
     - [Dependency add-on for movies: plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies)
     - [Dependency add-on for tv shows: plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows)
-2. In Kodi, [install both add-ons from ZIP file](Install-from-ZIP-file)
+2. In Kodi, [install both add-ons from ZIP file](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
 3. Download the actual PlexKodiConnect release ZIP file you want and put it somewhere where you can access it from Kodi: [PlexKodiConnect](https://github.com/croneter/PlexKodiConnect/releases)
 4. Open the ZIP file you downloaded and make sure that the folder it contains is renamed to `plugin.video.plexkodiconnect`
-5. Use the modified ZIP file and in Kodi [install it from ZIP file](Install-from-ZIP-file)
+5. Use the modified ZIP file and in Kodi [install it from ZIP file](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
 6. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
 ### [Configure your PKC!](Configure-PKC-on-the-First-Run)
