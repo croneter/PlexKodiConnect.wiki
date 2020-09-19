@@ -11,9 +11,7 @@ Did you find a nice manual in another language? Then thanks for editing the Wiki
 * Deutsch (German): https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server/
 
 ### Important Things to Note
-The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database. 
-
-**You are highly discouraged to make any manual adjustments to your media on the Kodi side, such as setting artwork for movie sets**. Chances are that you will have to reset/resync the Kodi database at some point, **losing** all your manual changes. 
+The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database. **You are highly discouraged to make any manual adjustments to your media on the Kodi side, such as setting artwork for movie sets**. Chances are that you will have to reset/resync the Kodi database at some point, **losing** all your manual changes. 
 
 ### Requirements
 
