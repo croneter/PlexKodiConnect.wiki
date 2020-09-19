@@ -1,7 +1,6 @@
 * [**Manuals in other languages**](#manuals-in-other-languages)
 * [**Important things to note**](#important-things-to-note)
 * [**Requirements**](#requirements)
-* [**Compatibility**](#compatibility)
 * [**Automatic Installation (highly recommended)**](#automatic-installation-highly-recommended)
 * [**Beta version**](#beta-version)
 * [**Manual installation (not recommended)**](#manual-installation-not-recommended)
@@ -17,13 +16,11 @@ The idea of PKC is that you make all changes on the Plex side and then let PKC s
 
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [LibreELEC](https://libreelec.tv/) for the Raspberry Pi
-
-### Compatibility
-
-* It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**
-* PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
-* Don't use PKC together with **Emby for Kodi**
-* PKC is not and never will be compatible to Kodi **MySQL databases**
+* Compatibility considerations:
+    - It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**
+    - PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
+    - Don't use PKC together with **Emby for Kodi**
+    - PKC is not and never will be compatible to Kodi **MySQL databases**
 
 ### Automatic Installation (highly recommended)
 
