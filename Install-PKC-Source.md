@@ -15,3 +15,4 @@
 [[/images/source06.png]]
 5. That's it. You do **NOT** need to add a new file source now, so you can simply hit _Cancel_ in the next dialog (but nothing bad will happen if you accidentially hit OK)
 [[/images/source07.png]]
+6. Continue with [installing the PKC repository](https://github.com/croneter/PlexKodiConnect/wiki/Install-PKC-Repository)
