@@ -1,4 +1,4 @@
-* [**Important things to note**](#important-things-to-note)
+* [**From now on, manage your media in Plex and not in Kodi**](#from-now-on-manage-your-media-in-plex-and-not-in-kodi)
 * [**Requirements**](#requirements)
 * [**Automatic Installation (highly recommended)**](#automatic-installation-highly-recommended)
 * [**Beta version**](#beta-version)
