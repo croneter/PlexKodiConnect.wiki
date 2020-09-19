@@ -2,7 +2,7 @@
 * [**Important things to note**](#important-things-to-note)
 * [**Requirements**](#requirements)
 * [**Compatibility**](#compatibility)
-* [**Installation from repository (recommended)**](#installation-from-repository-recommended)
+* [**Automatic Installation (highly recommended)**](#automatic-installation-highly-recommended)
 * [**Beta version**](#beta-version)
 * [**Manual installation (not recommended)**](#manual-installation-not-recommended)
 
