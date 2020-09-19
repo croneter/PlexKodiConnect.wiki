@@ -1,8 +1,8 @@
 * [**From now on, manage your media in Plex and not in Kodi**](#from-now-on-manage-your-media-in-plex-and-not-in-kodi)
 * [**Requirements**](#requirements)
 * [**Automatic Installation (highly recommended)**](#automatic-installation-highly-recommended)
-* [**Beta version**](#beta-version)
 * [**Manual installation (not recommended)**](#manual-installation-not-recommended)
+* [**PKC beta versions**](#pkc-beta-versions)
 * [**Manuals in other languages**](#manuals-in-other-languages)
 
 ### From now on, manage your media in Plex and not in Kodi
@@ -20,31 +20,23 @@ The idea of PKC is that you make all changes on the Plex side and then let PKC s
 
 ### Automatic Installation (highly recommended)
 
-This method allows for an easier installation and - above all - automatic updates. You need to install 2 things: the PKC repository and PKC itself.
+This method allows for an easier installation and - above all - automatic updates. Follow the links for detailed walk-throughs with screenshots. 
 
-1. Install the PlexKodiConnect **Repository** first. There are 2 different ways of achieving that: 
-    - In Kodi's file manager, choose `Add source` and then add a new `network location`:
+1. [Add a new PlexKodiConnect source](Enable-PKC-Source) in Kodi's file manager
+    - Use these settings to add a new _network location_:
         - Protocol: `Web server directory (HTTPS)`
         - Server adress: `croneter.github.io`
         - Remote path: `pkc-source`
         - Port: `443`
-    - Download the Repository ZIP-file by pushing the button below. Put the file somewhere you can find it again using Kodi.   
+    - **Alternatively**, download the repository ZIP-file directly by pushing the button below. Put the file somewhere you can find it again. Then follow the [Kodi wiki to install the ZIP file you just downloaded in Kodi](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)   
 [![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/stable/repository.plexkodiconnect/repository.plexkodiconnect-1.0.2.zip)
-2. Follow the [Kodi wiki to install the file you just downloaded in Kodi](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
-3. Install the PlexKodiConnect Video Add-On from the new PlexKodiConnect Repository you just installed. See here for a [detailed walk-through](Install-PKC-from-PKC-Repo)
-4. You can now easily connect to your Plex Media Server: Continue with [configure PKC](Configure-PKC-on-the-First-Run)
+2. [Install the PlexKodiConnect repository from ZIP file](Install-PKC-Repository)
+3. [Finally install PlexKodiConnect from the new repository](Install-PKC-from-PKC-Repo)
 
-Why is PKC not "officially" available via the standard Kodi repository? PKC messes with your Kodi databases, something the [Kodi devs don't want to support](Is-PKC-'hacky'%3F). 
+You can now easily connect to your Plex Media Server. Continue with [configuring PKC](Configure-PKC-on-the-First-Run).   
 
-### Beta version
-If you want to help out testing, you can install the PKC beta version from the PKC beta repository. Get it here:    
-[![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/beta/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.2.zip)
+> Why is PKC not "officially" available via the standard Kodi repository? PKC messes with your Kodi databases, something the [Kodi devs don't want to support](Is-PKC-'hacky'%3F). 
 
-Some notes on using the beta version:
-* Please report bugs you find [here on Github](How-to-Report-A-Bug)
-* You can only have either the beta version or the regular version installed
-* You can switch between beta and regular by simply uninstalling the one you don't want anymore, then install the other
-* You should not lose any data when switching from regular to beta or from beta back to the regular version (PKC sync stuff, media, metadata, PKC settings)
 
 ### Manual Installation (not recommended)
 
@@ -58,6 +50,17 @@ You will **not** receive automatic updates of PlexKodiConnect.
 4. Open the ZIP file you downloaded and make sure that the folder it contains is renamed to `plugin.video.plexkodiconnect`
 5. Use the modified ZIP file and in Kodi [install it from ZIP file](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
 6. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
+
+### PKC Beta Versions
+If you want to help out testing, you can install the PKC beta version from the PKC beta repository. Get it here:    
+[![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/beta/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.2.zip)
+
+Some notes on using the beta version:
+* Please report bugs you find [here on Github](How-to-Report-A-Bug)
+* You can only have either the beta version or the regular version installed
+* You can switch between beta and regular by simply uninstalling the one you don't want anymore, then install the other
+* You should not lose any data when switching from regular to beta or from beta back to the regular version (PKC sync stuff, media, metadata, PKC settings)
+
 
 ### [Configure your PKC!](Configure-PKC-on-the-First-Run)
 
