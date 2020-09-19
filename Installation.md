@@ -40,7 +40,7 @@ This method allows for an easier installation and - above all - automatic update
 
 You will **not** receive automatic updates of PlexKodiConnect.
 
-1. Download the dependency Kodi add-ons for both movies and tv shows: for each, hit `Clone or download`, then `Download ZIP`
+1. Download the dependency Kodi add-ons for both movies and tv shows: for each, hit _Clone or download_, then _Download ZIP_
     - [Dependency add-on for movies: plugin.video.plexkodiconnect.movies](https://github.com/croneter/plugin.video.plexkodiconnect.movies)
     - [Dependency add-on for tv shows: plugin.video.plexkodiconnect.tvshows](https://github.com/croneter/plugin.video.plexkodiconnect.tvshows)
 2. In Kodi, [install both add-ons from ZIP file](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
