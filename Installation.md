@@ -25,7 +25,7 @@ The idea of PKC is that you make all changes on the Plex side and then let PKC s
 * Don't use PKC together with **Emby for Kodi**
 * PKC is not and never will be compatible to Kodi **MySQL databases**
 
-### Installation from Repository (recommended)
+### Automatic Installation (highly recommended)
 
 This method allows for an easier installation and - above all - automatic updates. 
 
