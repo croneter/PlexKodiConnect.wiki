@@ -6,7 +6,7 @@
 ### MANUAL INTERVENTION NEEDED
 * [Update PKC Repository](Update-PKC-Repository)
 
-### PKC Installation
+### PKC Installation for Kodi beginners
 * [Install PKC Repo from ZIP file](Install-from-ZIP-file)
 * [Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
 
