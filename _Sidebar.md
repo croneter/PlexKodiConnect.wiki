@@ -3,7 +3,7 @@
 * [PKC Settings](PKC-settings)
 
 ### [Step-by-Step Installation](Installation)
-1. [Install PKC Source](Install-PKC-Source)
+1. [Enable PKC Source](Enable-PKC-Source)
 2. [Install PKC Repository](Install-PKC-Repository)
 3. [Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
 
