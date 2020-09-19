@@ -1,11 +1,13 @@
 ### [Home](https://github.com/croneter/PlexKodiConnect/wiki)
-* [Configure PKC on first run](Configure-PKC-on-the-First-Run)
-* [PKC Settings](PKC-settings)
 
 ### [Step-by-Step Installation](Installation)
 1. [Enable PKC Source](Enable-PKC-Source)
 2. [Install PKC Repository](Install-PKC-Repository)
 3. [Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
+
+### [Configure PKC on first run](Configure-PKC-on-the-First-Run)
+
+### [PKC Settings](PKC-settings)
 
 ### MANUAL INTERVENTION NEEDED
 * [Update PKC Repository](Update-PKC-Repository)
