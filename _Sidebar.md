@@ -6,7 +6,7 @@
 ### MANUAL INTERVENTION NEEDED
 * [Update PKC Repository](Update-PKC-Repository)
 
-### Step-by-step PKC Installation
+### Step-by-Step Installation
 * [1. Install PKC Source](Install-PKC-Source)
 * [2. Install PKC Repo from ZIP file](Install-from-ZIP-file)
 * [3. Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
