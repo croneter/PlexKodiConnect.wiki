@@ -8,8 +8,10 @@
 [[/images/zip04.png]]
 5. Hit Yes:
 [[/images/zip05.png]]
-6. In the following screen, simply navigate to the folder where you saved your zip file before. Select it and hit OK:
-[[/images/zip06.png]]
+6. When now installing from ZIP-file, select the PKC source `https://croneter.github.io:443/pkc-source` that you [just enabled before](Enable-PKC-Source). Then select `repository.plexkodiconnect-XX.XX.XX.zip`.
+    * **Alternatively**, if you downloaded the PKC repository ZIP-file directly instead of adding the PKC source, select that ZIP-file
+[[/images/zip08.png]]
+[[/images/zip09.png]]
 7. A pop-up will tell you that Kodi installed the new repository successfully:
 [[/images/zip07.png]]
 8. [Continue now to install the actuall PlexKodiConnect add-on](Install-PKC-from-PKC-Repo)
