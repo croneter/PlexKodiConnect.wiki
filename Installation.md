@@ -5,7 +5,7 @@
 * [**Manual installation (not recommended)**](#manual-installation-not-recommended)
 * [**Manuals in other languages**](#manuals-in-other-languages)
 
-### Important Things to Note
+### From now on, manage your media in Plex and not in Kodi
 The idea of PKC is that you make all changes on the Plex side and then let PKC sync them to Kodi, potentially overwriting what Kodi has in its database. **You are highly discouraged to make any manual adjustments to your media on the Kodi side, such as setting artwork for movie sets**. Chances are that you will have to reset/resync the Kodi database at some point, **losing** all your manual changes. 
 
 ### Requirements
