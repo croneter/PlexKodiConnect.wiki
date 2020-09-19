@@ -22,13 +22,13 @@ The idea of PKC is that you make all changes on the Plex side and then let PKC s
 
 This method allows for an easier installation and - above all - automatic updates. Follow the links for detailed walk-throughs with screenshots. 
 
-1. [Add a new PlexKodiConnect source](Enable-PKC-Source) in Kodi's file manager
+1. [Add a new PlexKodiConnect source in Kodi's file manager](Enable-PKC-Source)
     - Use these settings to add a new _network location_:
         - Protocol: `Web server directory (HTTPS)`
         - Server adress: `croneter.github.io`
         - Remote path: `pkc-source`
         - Port: `443`
-    - **Alternatively**, download the repository ZIP-file directly by pushing the button below. Put the file somewhere you can find it again. Then follow the [Kodi wiki to install the ZIP file you just downloaded in Kodi](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)   
+    - **Alternatively** to adding the PKC source, download the repository ZIP-file directly by pushing the button below. Put the file somewhere you can find it again. Then follow the [Kodi wiki to install the ZIP file you just downloaded in Kodi](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)   
 [![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/stable/repository.plexkodiconnect/repository.plexkodiconnect-1.0.2.zip)
 2. [Install the PlexKodiConnect repository from ZIP file](Install-PKC-Repository)
 3. [Finally install PlexKodiConnect from the new repository](Install-PKC-from-PKC-Repo)
