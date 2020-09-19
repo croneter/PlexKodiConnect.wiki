@@ -2,3 +2,6 @@
 [[/images/source00.png]]
 [[/images/source01.png]]
 [[/images/source02.png]]
+2. Hit `Browse`
+[[/images/source03.png]]
+3. 
