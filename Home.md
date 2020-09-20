@@ -21,6 +21,7 @@
 
 * [Our forums over at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * [How to get help and report bugs](How-to-Report-A-Bug)
+* [PKC release history and changelog](https://github.com/croneter/PlexKodiConnect/releases)
 
 ## Currently, PKC supports the following (excerpt)
 * Sync of movies, TV shows, music, home videos, pictures/fotos
