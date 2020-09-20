@@ -35,7 +35,8 @@ This method allows for an easier installation and - above all - automatic update
 Now continue to [configure PKC on the first run](Configure-PKC-on-the-First-Run) to get you started!
 
 
-> Why is PKC not "officially" available via the standard Kodi repository? PKC directly interacts with your Kodi databases, something the [Kodi developers don't support](Is-PKC-a-hack). 
+> Why is PKC not "officially" available via the standard Kodi repository?
+> PKC directly interacts with your Kodi databases, something the [Kodi developers don't support](Is-PKC-a-hack). 
 
 
 ### Manual Installation (not recommended)
