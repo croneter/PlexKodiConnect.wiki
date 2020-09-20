@@ -26,5 +26,5 @@
 * Sync of movies, TV shows, music, home videos, pictures/fotos
 * Instantantly sync your watch state between all Plex clients
 * [Plex Transcoding](https://support.plex.tv/hc/en-us/articles/200250377-Transcoding-Media)
-* [Plex Companion](https://support.plex.tv/hc/en-us/sections/200276908-Plex-Companion): fling Plex media (or anything else) from other Plex devices to PlexKodiConnect
+* [Plex Companion](https://support.plex.tv/articles/203082707-supported-plex-companion-apps/): fling Plex media (or anything else) from other Plex devices to PlexKodiConnect
 * Direct play directly from network paths (e.g. "\\\\server\\Plex\\movie.mkv" or "smb://server/Plex/movie.mkv") instead of slow HTTP (e.g. "192.168.1.1:32400"). Do have a look at [direct paths](https://github.com/croneter/PlexKodiConnect/wiki/Direct-Paths-Explained).
