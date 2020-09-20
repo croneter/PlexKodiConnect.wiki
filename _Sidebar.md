@@ -9,9 +9,6 @@
 
 ### [PKC Settings](PKC-settings)
 
-### MANUAL INTERVENTION NEEDED
-* [Update PKC Repository](Update-PKC-Repository)
-
 ### Additional info
 * [Screenshots](Some-PKC-Screenshots)
 * [Direct Paths Explained](Direct-Paths-Explained)
@@ -29,6 +26,7 @@
 * [Report a Bug](How-to-Report-A-Bug)
 * [How to uninstall PKC](How-to-Uninstall-PlexKodiConnect)
 * [How to automatically delete playlists](How-to-automatically-delete-playlists)
+* [Update PKC Repository to receive automatic updates](Update-PKC-Repository)
 
 ### Developers
 * [Skin integration](Skin-integration)
