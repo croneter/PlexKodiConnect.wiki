@@ -22,6 +22,7 @@
 * [Our forums over at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * [Known issues and bugs](https://github.com/croneter/PlexKodiConnect/issues)
 * [How to report a new bug](How-to-Report-A-Bug)
+* [Request a new feature and vote on features](http://feathub.com/croneter/PlexKodiConnect)
 * [PKC release history and changelog](https://github.com/croneter/PlexKodiConnect/releases)
 
 ## Currently, PKC supports the following (excerpt)
