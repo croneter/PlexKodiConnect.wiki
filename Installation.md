@@ -32,6 +32,9 @@ This method allows for an easier installation and - above all - automatic update
 2. [Install the PlexKodiConnect repository from ZIP file](Install-PKC-Repository)
 3. [Finally install PlexKodiConnect from the new repository](Install-PKC-from-PKC-Repo)
 
+Continue to [configure PKC on the first run](Configure-PKC-on-the-First-Run).
+
+
 > Why is PKC not "officially" available via the standard Kodi repository? PKC directly interacts with your Kodi databases, something the [Kodi developers don't support](Is-PKC-a-hack). 
 
 
@@ -61,9 +64,4 @@ Some notes on using the beta version:
 
 ### Manuals In Other Languages
 Did you find a nice manual in another language? Then thanks for editing the Wiki and adding it here!
-* Deutsch (German): https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server/
-
-
-### [Continue to Configure PKC On The First Run](Configure-PKC-on-the-First-Run)
-
-It is important to customize your PKC setup so that it works like you want it to. See [how to configure PKC on the first run](Configure-PKC-on-the-First-Run) to get you started.
+* Deutsch (German): https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server
