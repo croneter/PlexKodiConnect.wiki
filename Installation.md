@@ -27,7 +27,7 @@ This method allows for an easier installation and - above all - automatic update
         - Server adress: `croneter.github.io`
         - Remote path: `pkc-source`
         - Port: `443`
-    - **Alternatively** to adding the PKC source, download the repository ZIP-file directly by pushing the button below. Put the file somewhere you can find it again. Then follow the [Kodi wiki to install this ZIP-file](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)   
+    - **Alternatively** to adding the PKC source, download the repository ZIP-file directly by pushing the button below. Put the file somewhere you can find it again.   
 [![stable version](https://img.shields.io/badge/stable_version-latest-blue.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/stable/repository.plexkodiconnect/repository.plexkodiconnect-1.0.2.zip)
 2. [Install the PlexKodiConnect repository from ZIP file](Install-PKC-Repository)
 3. [Finally install PlexKodiConnect from the new repository](Install-PKC-from-PKC-Repo)
