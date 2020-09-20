@@ -11,7 +11,7 @@ The idea of PlexKodiConnect (PKC) is that you make all changes on the Plex side 
 ### Requirements
 
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
-* [Kodi](https://kodi.tv/) or a derivative like [LibreELEC](https://libreelec.tv/) for the Raspberry Pi
+* [Kodi 18](https://kodi.tv/) or a derivative like [LibreELEC](https://libreelec.tv/) for the Raspberry Pi. PKC does not yet work with Kodi 19.
 * Compatibility considerations:
     - Don't use PKC together with **Emby for Kodi**
     - PKC is not and never will be compatible to Kodi **MySQL databases**
