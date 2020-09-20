@@ -11,20 +11,18 @@
 
 * [Installation](Installation)
 * [Configure PKC on the first run](Configure-PKC-on-the-First-Run)
-* [Customize your Kodi homescreen and break up your Plex libraries](Video-Nodes-and-Skins)
-* [Setup PKC for several users](Several-Plex-Users)
-* [Setup PKC for several Plex Media Servers](Multiple-Plex-Media-Servers)
+* [Customize your Kodi homescreen and separate your Plex libraries/sections](Video-Nodes-and-Skins)
+* [Set-up PKC for several users](Several-Plex-Users)
+* [Set-up PKC for several Plex Media Servers](Multiple-Plex-Media-Servers)
 * [Frequently Asked Questions (FAQ)](faq)
 
 
-## Important links
+## Further links
 
-* [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
-* How to get help and [how to report a problem/bug](How-to-Report-A-Bug)
+* [Our forums over at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
+* [How to get help and report bugs](How-to-Report-A-Bug)
 
-### What is currently supported?
-
-Currently these features are working:
+## Currently, PKC supports the following
 * Movies and Home Videos
 * TV Shows
 * Pictures and Photos
@@ -33,7 +31,3 @@ Currently these features are working:
 * Instant watched state/resume status sync: This is a 2-way synchronisation. Any watched state or resume status will be instantly (within seconds) reflected to or from Kodi and the Plex media server
 * [Plex Companion](https://support.plex.tv/hc/en-us/sections/200276908-Plex-Companion): fling Plex media (or anything else) from other Plex devices to PlexKodiConnect
 * Direct play directly from network paths (e.g. "\\\\server\\Plex\\movie.mkv" or "smb://server/Plex/movie.mkv") instead of slow HTTP (e.g. "192.168.1.1:32400"). Do have a look at [direct paths](https://github.com/croneter/PlexKodiConnect/wiki/Direct-Paths-Explained).
-
-### Important note about MySQL Database in Kodi
-
-The addon is not and never will be compatible with the MySQL database replacement in Kodi. In fact, PlexKodiConnect takes over the point of having a MySQL database because it acts as a "man in the middle" for your entire media library.
