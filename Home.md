@@ -1,5 +1,5 @@
 
-# PlexKodiConnect (PKC) combines the best frontend media player [Kodi](https://kodi.tv/) with the best multimedia backend [Plex](https://www.plex.tv/)
+# PlexKodiConnect (PKC) combines the best media player [Kodi](https://kodi.tv/) with the best multimedia backend [Plex](https://www.plex.tv/)
 
 * Use all the native functionalities of Kodi while using your Plex server to manage your media. It's the best of both worlds. 
 * Ultra smooth navigation (no delays for loading artwork)
