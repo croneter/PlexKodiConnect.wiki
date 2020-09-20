@@ -7,16 +7,17 @@
 * Play any file under the sun, including 4k and True HD
 * Automatically and instantly update your play status with Plex just like any other Plex client
 
-So let's get started!
+## Most important resources on this Wiki
 
-* How to get started: [Installation of PKC](Installation), and then you should [configure PKC on the first run](Configure-PKC-on-the-First-Run)
+* [Installation](Installation)
+* [Configure PKC on the first run](Configure-PKC-on-the-First-Run)
 * [Customize your Kodi homescreen and break up your Plex libraries](Video-Nodes-and-Skins)
-* Setup Kodi for [several users](Several-Plex-Users)
-* Setup Kodi for [several Plex Media Servers](Multiple-Plex-Media-Servers)
-* Do check the [Frequently Asked Questions (FAQ)](faq) to optimize your setup!
+* [Setup PKC for several users](Several-Plex-Users)
+* [Setup PKC for several Plex Media Servers](Multiple-Plex-Media-Servers)
+* [Frequently Asked Questions (FAQ)](faq)
 
 
-### Important links
+## Important links
 
 * [Our forums at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * How to get help and [how to report a problem/bug](How-to-Report-A-Bug)
