@@ -64,6 +64,6 @@ Did you find a nice manual in another language? Then thanks for editing the Wiki
 * Deutsch (German): https://www.tutonaut.de/anleitung-kodi-als-player-plex-als-server/
 
 
-### [Configure your PKC](Configure-PKC-on-the-First-Run)
+### [Continue to Configure PKC On The First Run](Configure-PKC-on-the-First-Run)
 
 It is important to customize your PKC setup so that it works like you want it to. See [how to configure PKC on the first run](Configure-PKC-on-the-First-Run) to get you started.
