@@ -22,7 +22,7 @@ The idea of PlexKodiConnect (PKC) is that you make all changes on the Plex side 
 This method allows for an easier installation and - above all - automatic updates. Follow the links for detailed walk-throughs with screenshots. 
 
 1. [Add a new PlexKodiConnect source in Kodi's file manager](Enable-PKC-Source)
-    - Use these settings to add a new _network location_:
+    - Use these settings to add a new source in the file manager (new _network location_):
         - Protocol: `Web server directory (HTTPS)`
         - Server adress: `croneter.github.io`
         - Remote path: `pkc-source`
