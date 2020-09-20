@@ -22,12 +22,9 @@
 * [Our forums over at plex.tv](https://forums.plex.tv/discussion/210023/plexkodiconnect-let-kodi-talk-to-your-plex)
 * [How to get help and report bugs](How-to-Report-A-Bug)
 
-## Currently, PKC supports the following
-* Movies and Home Videos
-* TV Shows
-* Pictures and Photos
-* [Plex Watch Later / Plex It!](https://support.plex.tv/hc/en-us/sections/200211783-Plex-It-)
+## Currently, PKC supports the following (excerpt)
+* Sync of movies, TV shows, music, home videos, pictures/fotos
+* Instantantly sync your watch state between all Plex clients
 * [Plex Transcoding](https://support.plex.tv/hc/en-us/articles/200250377-Transcoding-Media)
-* Instant watched state/resume status sync: This is a 2-way synchronisation. Any watched state or resume status will be instantly (within seconds) reflected to or from Kodi and the Plex media server
 * [Plex Companion](https://support.plex.tv/hc/en-us/sections/200276908-Plex-Companion): fling Plex media (or anything else) from other Plex devices to PlexKodiConnect
 * Direct play directly from network paths (e.g. "\\\\server\\Plex\\movie.mkv" or "smb://server/Plex/movie.mkv") instead of slow HTTP (e.g. "192.168.1.1:32400"). Do have a look at [direct paths](https://github.com/croneter/PlexKodiConnect/wiki/Direct-Paths-Explained).
