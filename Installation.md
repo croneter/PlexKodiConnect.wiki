@@ -32,7 +32,7 @@ This method allows for an easier installation and - above all - automatic update
 2. [Install the PlexKodiConnect repository from ZIP file](Install-PKC-Repository)
 3. [Finally install PlexKodiConnect from the new repository](Install-PKC-from-PKC-Repo)
 
-> Why is PKC not "officially" available via the standard Kodi repository? PKC messes with your Kodi databases, something the [Kodi devs don't want to support](Is-PKC-a-hack). 
+> Why is PKC not "officially" available via the standard Kodi repository? PKC directly interacts with your Kodi databases, something the [Kodi developers don't support](Is-PKC-a-hack). 
 
 
 ### Manual Installation (not recommended)
