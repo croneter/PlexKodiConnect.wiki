@@ -13,10 +13,9 @@ The idea of PlexKodiConnect (PKC) is that you make all changes on the Plex side 
 * A [Plex Media Server](https://plex.tv/downloads) or access to a friend's PMS
 * [Kodi](https://kodi.tv/) or a derivative like [LibreELEC](https://libreelec.tv/) for the Raspberry Pi
 * Compatibility considerations:
-    - It is advisable to uninstall everything else Plex-related first, e.g. **PlexBMC** and **PlexBMC Helper**
-    - PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
     - Don't use PKC together with **Emby for Kodi**
     - PKC is not and never will be compatible to Kodi **MySQL databases**
+    - PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
 
 ### Automatic Installation (highly recommended)
 
