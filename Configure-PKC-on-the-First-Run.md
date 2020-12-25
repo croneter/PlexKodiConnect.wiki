@@ -15,11 +15,6 @@ You may change any of these settings later. However, it might be necessary to re
 8. If you have several **Plex users**, PKC will ask you to pick one. See [how to set PKC for several users](Several-Plex-Users).
 9. Once you have successfully authenticated, the initial sync will start. Be patient, this can take a long time depending on the size of your library, the power of your PMS server and your network speed.
 
-### Plex Media Server "bug" leads to frequent and slow syncs
-Currently, the Plex Media Server has an issue that leads to PKC needing to sync the entire library frequently, daily in my case. If you're unlucky (like me), the sync will take longer because the PMS will scan every single Plex item anew (which seems quite unnecessary). Keep your fingers crossed that Plex will fix this...
-
-For more info, have a look at the [github issue](https://github.com/croneter/PlexKodiConnect/issues/135)
-
 ### Further tweaking and settings
 
 Be sure to check out the following:
