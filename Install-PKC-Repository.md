@@ -8,10 +8,11 @@
 [[/images/zip04.png]]
 5. Hit Yes:
 [[/images/zip05.png]]
-6. When now installing from ZIP-file, select the PKC source `https://croneter.github.io:443/pkc-source` that you [just enabled before](Enable-PKC-Source). Then select `repository.plexkodiconnect-XX.XX.XX.zip`.
-    * **Alternatively**, if you downloaded the PKC repository ZIP-file directly instead of adding the PKC source, select that ZIP-file
+6. When now installing from ZIP-file, select the PKC source `https://croneter.github.io:443/pkc-source` that you [just enabled before](Enable-PKC-Source). 
 [[/images/zip08.png]]
+7. Select the correct version depending on your Kodi installation - either Kodi Leia or Kodi Matrix. It is recommended to use the **stable** PlexKodiConnect repository.
+    * **Alternatively**: if you downloaded the PKC repository ZIP-file directly instead of adding the PKC source, select that ZIP-file
 [[/images/zip09.png]]
-7. A pop-up will tell you that Kodi installed the new repository successfully:
+8. A pop-up will tell you that Kodi installed the new repository successfully:
 [[/images/zip07.png]]
-8. [Continue now to install the actuall PlexKodiConnect add-on](Install-PKC-from-PKC-Repo)
+9. [Continue now to install the actuall PlexKodiConnect add-on](Install-PKC-from-PKC-Repo)
