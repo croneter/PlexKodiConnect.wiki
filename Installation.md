@@ -56,9 +56,6 @@ You will **not** receive automatic updates of PlexKodiConnect.
 6. Within a few seconds you should be prompted to log into plex.tv. If you are not prompted to log into plex.tv, try to restart Kodi
 
 ### PKC Beta Versions
-If you want to help out testing, you can install the PKC beta version from the PKC beta repository. Get it here:    
-[![beta version](https://img.shields.io/badge/beta_version-latest-red.svg?maxAge=60&style=flat) ](https://github.com/croneter/binary_repo/raw/master/beta/repository.plexkodiconnectbeta/repository.plexkodiconnectbeta-1.0.2.zip)
-
 Some notes on using the beta version:
 * Please report bugs you find [here on Github](How-to-Report-A-Bug)
 * You can only have either the beta version or the regular version installed
