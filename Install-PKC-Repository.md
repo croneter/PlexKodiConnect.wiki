@@ -1,6 +1,6 @@
 1. In Kodi using the left ribbon, navigate to Add-ons. Then go to the small "box" at the top left of the screen (highlighted in light-blue):
 [[/images/install01.png]]
-2. Choose `Install from zip file`:
+2. Choose `Install from zip file`: 
 [[/images/zip02.png]]
 3. A pop-up might appear (or not: continue with step 6), warning you of add-ons from unknown sources. If it does, choose `Settings`:
 [[/images/zip03.png]]
