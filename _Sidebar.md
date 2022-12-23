@@ -1,6 +1,6 @@
 ### [WIKI HOME](https://github.com/croneter/PlexKodiConnect/wiki)
 
-### [Step-by-Step Installation](https://github.com/croneter/PlexKodiConnect/Installation) 
+### [Step-by-Step Installation](https://github.com/croneter/PlexKodiConnect/wiki/Installation) 
 1. [Enable PKC Source](Enable-PKC-Source)
 2. [Install PKC Repository](Install-PKC-Repository)
 3. [Install PKC from PKC Repo](Install-PKC-from-PKC-Repo)
