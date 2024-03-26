@@ -10,7 +10,7 @@
 [[/images/zip05.png]]
 6. When now installing from ZIP-file, select the PKC source `https://croneter.github.io:443/pkc-source` that you [just enabled before](Enable-PKC-Source). 
 [[/images/zip08.png]]
-7. Select the correct version depending on your Kodi installation - either Kodi Leia or Kodi Matrix. It is recommended to use the **stable** PlexKodiConnect repository.
+7. Select the correct version depending on your Kodi installation - either Kodi Leia, Kodi Matrix or Kodi Nexus. It is recommended to use the **stable** PlexKodiConnect repository.
 [[/images/zip09.png]]
 8. A pop-up will tell you that Kodi installed the new repository successfully:
 [[/images/zip07.png]]
