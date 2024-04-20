@@ -15,8 +15,8 @@ The idea of PlexKodiConnect (PKC) is that you make all changes on the Plex side 
     - Please use the latest stable version for the best experience. Do NOT use nightly versions. 
 * Compatibility considerations:
     - Don't use PKC together with **Emby for Kodi**
-    - PKC is not and never will be compatible to Kodi **MySQL databases**
-    - PKC is not yet compatible to the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
+    - PKC is not and never will be compatible with Kodi **MySQL databases**
+    - PKC is not yet compatible with the Kodi plugin **Video Extras**. Video Extras will cause videos to start randomly
 
 ### Automatic Installation (highly recommended)
 
