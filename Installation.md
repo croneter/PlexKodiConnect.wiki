@@ -29,6 +29,8 @@ This method allows for an easier installation and - above all - automatic update
         - Remote path: `pkc-source`
         - Port: `443`
     - **Alternatively** to adding the PKC source, download the repository ZIP-file directly by pushing the button below. Put the file somewhere you can find it again. Select that file in step 2.   
+
+
 [![Kodi Omega stable version](https://img.shields.io/badge/Kodi_Omega_STABLE-latest-blue.svg?maxAge=60&style=flat) ](https://croneter.github.io/pkc-source/repository.plexkodiconnect.Kodi-Omega.STABLE.zip)
 [![Kodi Omega beta version](https://img.shields.io/badge/Kodi_Omega_BETA-latest-red.svg?maxAge=60&style=flat) ](https://croneter.github.io/pkc-source/repository.plexkodiconnect.Kodi-Omega.BETA.zip)  
 
