@@ -17,7 +17,8 @@ Make sure that all paths are exactly spelled as you created them.
             * Library _Music_ (Music library) is accessible under `smb://myNas/music`
 4. For each of your Plex libraries, note the new network path. Our example Plex library here:
     * **Windows Server**:
-        * Library _My Movies_ is accessible under `\\myNas\movies` 
+        * Library _My Movies_ is accessible under `\\myNas\movies`
+        * Especially if you have a set-up with several Plex libraries per library kind (e.g. 2 movie libraries), use UNC Paths! Ex: `\\myNas\movies` instead of `C:\data\movies`!
     * **Linux/Mac Server**:
         * Library _My Movies_ (Movie library) is accessible under `smb://myNas/movies`
 5. Unfortunately, Plex needs your network resources mounted on Linux and Mac:
