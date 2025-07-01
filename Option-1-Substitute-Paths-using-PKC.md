@@ -3,6 +3,7 @@ This approach will work for about 90% of the Plex/Kodi setups out there.
 Be aware that all paths are potentially case-sensitive, even when using Windows.
 Make sure that all paths are exactly spelled as you created them.
 ```
+If you have several different movie or TV show library locations, this method might not work as PKC can replace paths only **ONCE** per library type. If that's the case, try [Option 2-Substitute Paths on the PMS](Option-2-Substitute-Paths-on-the-PMS)!
 
 ## Setup of the Shares
 If [your media is accessible](Set-up-Direct-Paths) as follows, then this approach should work for you:
